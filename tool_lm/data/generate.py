@@ -79,36 +79,156 @@ OOD_REGEX_TARGETS = ("semver tag", "uuid v4", "phone number", "cron field")
 # --- Unambiguous RAT slash command phrasings (ID vs OOD) ---
 
 COMMAND_PHRASES_ID: dict[str, tuple[str, ...]] = {
-    "/status": ("show status", "check status", "agents and quota at a glance"),
-    "/diff": ("show diff", "see what changed", "print the last diff"),
-    "/undo": ("undo last turn", "revert last edit", "roll back the last changes"),
-    "/review": ("review the diff", "check current diff for bugs", "code review my changes"),
-    "/commit": ("write a commit message", "draft commit message from staged diff", "commit msg please"),
-    "/prdraft": ("draft a pr", "write pr title and body", "prepare pull request description"),
-    "/health": ("check chat health", "how healthy is this context", "context health status"),
-    "/trim": ("trim old tool output", "drop old tool output", "shrink chat tool logs"),
-    "/rewind": ("rewind last turn", "remove the last turn", "step back one turn"),
-    "/handoff": ("handoff this chat", "summarize into a fresh chat", "start fresh handoff"),
-    "/doctor": ("run chat doctor", "fix stuck chat", "diagnose looping chat"),
-    "/verify": ("verify last answer", "check last reply with ollama", "triple check last answer"),
-    "/quota": ("check quota", "how much quota is left", "show quota resets"),
-    "/ps": ("list running chats", "show active agent processes", "what is running now"),
-    "/log": ("show earlier turns", "read the chat log", "view previous turns"),
-    "/history": ("show run history", "last 10 runs across projects", "recent run history"),
-    "/cost": ("show daily cost", "how much did I spend", "token spend report"),
-    "/cancel": ("cancel running turn", "stop current turn", "abort the active run"),
-    "/retry": ("retry last prompt", "send last prompt again", "rerun previous message"),
-    "/new": ("new chat", "start a fresh chat", "open a new conversation"),
-    "/clear": ("clear screen", "wipe the terminal screen", "clear terminal"),
-    "/help": ("show help", "list commands", "how do I use rat"),
-    "/quit": ("quit rat", "exit the shell", "close rat"),
-    "/open": ("open changed file", "open last file in editor", "launch editor on file"),
-    "/f": ("find a project file", "fuzzy find file", "locate file in repo"),
-    "/pin": ("pin files to prompt", "attach notes to next turn", "select pinned files"),
-    "/diet": ("show tokens saved", "token diet stats", "check diet savings"),
-    "/allow": ("allow blocked action", "approve what agy blocked", "grant blocked tool"),
-    "/why": ("show unverified claims", "why was that flagged", "check backed claims"),
-    "/check": ("run post-build check", "show last check command", "run test check"),
+    "/status": (
+        "show status", "check status", "agents and quota at a glance",
+        "current session status", "print rat status", "how are agents doing",
+        "show runtime status", "give me status",
+    ),
+    "/diff": (
+        "show diff", "see what changed", "print the last diff",
+        "show git diff", "what lines changed", "display local diff",
+        "check my changes", "view uncommitted diff",
+    ),
+    "/undo": (
+        "undo last turn", "revert last edit", "roll back the last changes",
+        "undo previous edit", "revert what you just changed", "undo my last change",
+        "roll back last turn", "restore previous files",
+    ),
+    "/review": (
+        "review the diff", "check current diff for bugs", "code review my changes",
+        "review my diff", "look over my changes", "check diff for issues",
+        "run a code review", "review latest edits",
+    ),
+    "/commit": (
+        "write a commit message", "draft commit message from staged diff", "commit msg please",
+        "make a commit message", "propose a commit msg", "help write commit message",
+        "commit message for staged changes", "draft git commit msg",
+    ),
+    "/prdraft": (
+        "draft a pr", "write pr title and body", "prepare pull request description",
+        "draft pull request", "write a pr description", "create pr title and summary",
+        "help me draft a pr", "pr description please",
+    ),
+    "/health": (
+        "check chat health", "how healthy is this context", "context health status",
+        "is context full", "check context usage", "session health check",
+        "show context health", "how big is this chat",
+    ),
+    "/trim": (
+        "trim old tool output", "drop old tool output", "shrink chat tool logs",
+        "clean up old tool outputs", "shorten tool logs", "cut old tool output",
+        "reduce tool output size", "trim verbose logs",
+    ),
+    "/rewind": (
+        "rewind last turn", "remove the last turn", "step back one turn",
+        "go back one turn", "drop the last message", "delete last turn",
+        "rewind conversation", "back up one turn",
+    ),
+    "/handoff": (
+        "handoff this chat", "summarize into a fresh chat", "start fresh handoff",
+        "hand off session", "move summary to new chat", "create chat handoff",
+        "wrap up and handoff", "pass context to fresh session",
+    ),
+    "/doctor": (
+        "run chat doctor", "fix stuck chat", "diagnose looping chat",
+        "troubleshoot this chat", "check why chat is stuck", "run diagnostics on chat",
+        "debug stuck session", "fix broken chat loop",
+    ),
+    "/verify": (
+        "verify last answer", "check last reply with ollama", "triple check last answer",
+        "double check that answer", "verify previous reply", "check your last claim",
+        "validate last output", "run local verification",
+    ),
+    "/quota": (
+        "check quota", "how much quota is left", "show quota resets",
+        "check remaining quota", "quota status", "how many requests left",
+        "show usage quota", "when does my quota reset",
+    ),
+    "/ps": (
+        "list running chats", "show active agent processes", "what is running now",
+        "show running jobs", "list active processes", "any jobs running",
+        "check running agents", "show background tasks",
+    ),
+    "/log": (
+        "show earlier turns", "read the chat log", "view previous turns",
+        "print chat log", "show conversation log", "open chat transcript",
+        "read earlier messages", "view session log",
+    ),
+    "/history": (
+        "show run history", "last 10 runs across projects", "recent run history",
+        "list recent runs", "show past runs", "project run history",
+        "print execution history", "view recent run log",
+    ),
+    "/cost": (
+        "show daily cost", "how much did I spend", "token spend report",
+        "check today's cost", "show api spend", "cost summary today",
+        "total tokens spent", "how expensive was today",
+    ),
+    "/cancel": (
+        "cancel running turn", "stop current turn", "abort the active run",
+        "stop generating", "cancel the current task", "abort right now",
+        "cancel this run", "stop the agent",
+    ),
+    "/retry": (
+        "retry last prompt", "send last prompt again", "rerun previous message",
+        "try that again", "run last prompt again", "retry previous turn",
+        "resend last message", "run my last request again",
+    ),
+    "/new": (
+        "new chat", "start a fresh chat", "open a new conversation",
+        "start over in new chat", "fresh session please", "open new chat",
+        "begin a new chat", "create a new chat",
+    ),
+    "/clear": (
+        "clear screen", "wipe the terminal screen", "clear terminal",
+        "clean the screen", "clear stdout", "wipe screen",
+        "clear console", "clear this terminal",
+    ),
+    "/help": (
+        "show help", "list commands", "how do I use rat",
+        "print help menu", "what commands exist", "show available commands",
+        "rat help", "list slash commands",
+    ),
+    "/quit": (
+        "quit rat", "exit the shell", "close rat",
+        "exit rat", "shut down rat", "close this session",
+        "bye quit rat", "exit session",
+    ),
+    "/open": (
+        "open changed file", "open last file in editor", "launch editor on file",
+        "open file in editor", "open edited file", "show changed file in editor",
+        "jump to changed file", "edit last changed file",
+    ),
+    "/f": (
+        "find a project file", "fuzzy find file", "locate file in repo",
+        "find file", "search files in project", "quick open file",
+        "look up a file", "fuzzy search repo",
+    ),
+    "/pin": (
+        "pin files to prompt", "attach notes to next turn", "select pinned files",
+        "pin a file", "add pinned context", "attach file to prompt",
+        "pin notes for next prompt", "keep these files pinned",
+    ),
+    "/diet": (
+        "show tokens saved", "token diet stats", "check diet savings",
+        "show diet report", "token savings stats", "check token compression",
+        "show prompt savings", "diet stats please",
+    ),
+    "/allow": (
+        "allow blocked action", "approve what agy blocked", "grant blocked tool",
+        "approve blocked action", "allow that action", "permit blocked tool",
+        "let the blocked command run", "allow last blocked step",
+    ),
+    "/why": (
+        "show unverified claims", "why was that flagged", "check backed claims",
+        "explain that warning", "why did it flag that", "show flagged claims",
+        "list unverified statements", "explain claim check",
+    ),
+    "/check": (
+        "run post-build check", "show last check command", "run test check",
+        "run configured check", "check build status", "execute post-build check",
+        "show check result", "run verification check",
+    ),
 }
 
 COMMAND_PHRASES_OOD: dict[str, tuple[str, ...]] = {
@@ -544,16 +664,31 @@ def generate_splits(
     rng = random.Random(seed)
     seen_all: set[str] = set()
 
-    id_total = n_train + n_val + n_test_id
+    # Ensure every bare literal slash command is present in train without leaking to val/test.
+    literal_rows: list[dict[str, Any]] = []
+    if n_train >= len(SLASH_COMMANDS) * 4:
+        for cmd in SLASH_COMMANDS:
+            seen_all.add(_normalize(cmd))
+            literal_rows.append(
+                {
+                    "input": cmd,
+                    "target": canonicalize_decision("command", "light", "local", command=cmd),
+                    "bucket": "command",
+                }
+            )
+
+    n_train_rem = n_train - len(literal_rows)
+    id_total = n_train_rem + n_val + n_test_id
     id_rows = _generate_unique_pool(rng, id_total, ood=False, seen=seen_all, include_abstain=include_abstain)
     rng.shuffle(id_rows)
 
     if len(id_rows) < id_total:
         raise RuntimeError(f"ID pool exhausted: generated {len(id_rows)} unique prompts, need {id_total}.")
 
-    train_rows = id_rows[:n_train]
-    val_rows = id_rows[n_train : n_train + n_val]
-    test_id_rows = id_rows[n_train + n_val : n_train + n_val + n_test_id]
+    train_rows = literal_rows + id_rows[:n_train_rem]
+    rng.shuffle(train_rows)
+    val_rows = id_rows[n_train_rem : n_train_rem + n_val]
+    test_id_rows = id_rows[n_train_rem + n_val : n_train_rem + n_val + n_test_id]
 
     ood_rows = _generate_unique_pool(rng, n_test_ood, ood=True, seen=seen_all, include_abstain=include_abstain)
     if len(ood_rows) < n_test_ood:
