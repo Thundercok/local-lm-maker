@@ -1,0 +1,115 @@
+{
+  "seed": 42,
+  "include_abstain": true,
+  "leakage_overlap": 0,
+  "splits": {
+    "train": {
+      "n": 2400,
+      "buckets": {
+        "abstain": 496,
+        "command": 488,
+        "route_cheap": 323,
+        "route_complex": 333,
+        "route_local": 379,
+        "route_routine": 381
+      },
+      "actions": {
+        "abstain": 496,
+        "command": 488,
+        "route": 1416
+      },
+      "tiers": {
+        "complex": 462,
+        "light": 1433,
+        "routine": 505
+      },
+      "lanes": {
+        "cheap": 323,
+        "cloud": 714,
+        "escalate": 496,
+        "local": 867
+      }
+    },
+    "val": {
+      "n": 300,
+      "buckets": {
+        "abstain": 57,
+        "command": 59,
+        "route_cheap": 46,
+        "route_complex": 43,
+        "route_local": 48,
+        "route_routine": 47
+      },
+      "actions": {
+        "abstain": 57,
+        "command": 59,
+        "route": 184
+      },
+      "tiers": {
+        "complex": 57,
+        "light": 181,
+        "routine": 62
+      },
+      "lanes": {
+        "cheap": 46,
+        "cloud": 90,
+        "escalate": 57,
+        "local": 107
+      }
+    },
+    "test_id": {
+      "n": 300,
+      "buckets": {
+        "abstain": 47,
+        "command": 53,
+        "route_cheap": 51,
+        "route_complex": 44,
+        "route_local": 53,
+        "route_routine": 52
+      },
+      "actions": {
+        "abstain": 47,
+        "command": 53,
+        "route": 200
+      },
+      "tiers": {
+        "complex": 51,
+        "light": 186,
+        "routine": 63
+      },
+      "lanes": {
+        "cheap": 51,
+        "cloud": 96,
+        "escalate": 47,
+        "local": 106
+      }
+    },
+    "test_ood": {
+      "n": 300,
+      "buckets": {
+        "abstain": 60,
+        "command": 60,
+        "route_cheap": 42,
+        "route_complex": 42,
+        "route_local": 48,
+        "route_routine": 48
+      },
+      "actions": {
+        "abstain": 60,
+        "command": 60,
+        "route": 180
+      },
+      "tiers": {
+        "complex": 57,
+        "light": 180,
+        "routine": 63
+      },
+      "lanes": {
+        "cheap": 42,
+        "cloud": 90,
+        "escalate": 60,
+        "local": 108
+      }
+    }
+  }
+}

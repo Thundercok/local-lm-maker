@@ -1,0 +1,101 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\Newlabel{cor1}{1}
+\def\@LN@column{1}
+\Newlabel{tdtu}{a}
+\citation{lanham2023measuring,turpin2024language}
+\citation{lobo2024impact}
+\citation{paul2024frodo,swaroop2025lift,akter2025ccr,wang2026case}
+\citation{gekhman2024does,shenfeld2026sdft,zhang2026onpolicysft,zhao2026onpolicyefficient}
+\citation{cobbe2021training}
+\citation{li2024gsmplus}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{2}{Introduction}{section.1}{}}
+\citation{lanham2023measuring}
+\citation{turpin2024language}
+\citation{lobo2024impact}
+\citation{han2026rfeval}
+\citation{paul2024frodo}
+\citation{swaroop2025lift}
+\citation{akter2025ccr}
+\citation{hase2026cst}
+\citation{wang2026case}
+\citation{meng2026chainoffaith}
+\citation{gekhman2024does}
+\citation{shenfeld2026sdft}
+\citation{zhang2026onpolicysft}
+\citation{zhao2026onpolicyefficient}
+\citation{peng2026posthoc}
+\citation{xu2026evidencebypass}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{3}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{2}{3}{Related Work}{section.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}CoT Faithfulness and Counterfactual SFT}{3}{subsection.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Off-Policy vs.\ On-Policy SFT}{3}{subsection.2.2}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Method and Pre-Registered Protocols}{4}{section.3}\protected@file@percent }
+\newlabel{sec:method}{{3}{4}{Method and Pre-Registered Protocols}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Structured Reasoning Format and Deterministic Intervention}{4}{subsection.3.1}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Illustration of the auditable \texttt  {Step}/\texttt  {Calc} schema and a deterministic intermediate perturbation.}}{5}{figure.1}\protected@file@percent }
+\newlabel{fig:example}{{1}{5}{Illustration of the auditable \texttt {Step}/\texttt {Calc} schema and a deterministic intermediate perturbation}{figure.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Pre-Registered Experimental Sequence (H1--H5)}{5}{subsection.3.2}\protected@file@percent }
+\citation{swaroop2025lift}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Adapter-Level Primary Test and Reading Rules}{6}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results}{6}{section.4}\protected@file@percent }
+\newlabel{sec:results}{{4}{6}{Results}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}H1--H3: Counterfactual SFT Fails on GSM-Plus; Trace Source Replicates}{6}{subsection.4.1}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces H4 dose-response on 500 clean GSM-Plus holdout items across 10 Qwen3-8B adapters (5 nested human-trace ratios $\times $ 2 seeds). \textbf  {(a)} Pre-registered primary B1 step-following rate declines with human-trace fraction ($p=0.0010$). \textbf  {(b)} Post-hoc decomposition: step bypass/reversion stays flat ($p=0.335$), whereas downstream derailment \emph  {after} plugging the edited value into \texttt  {Calc:} surges $>4\times $ ($2.2\% \rightarrow 9.6\%$, $p=0.0014$). \textbf  {(c)} Format validity stays matched while mean accuracy drops from 81.4\% to 72.0\%.}}{7}{figure.2}\protected@file@percent }
+\newlabel{fig:dose}{{2}{7}{H4 dose-response on 500 clean GSM-Plus holdout items across 10 Qwen3-8B adapters (5 nested human-trace ratios $\times $ 2 seeds). \textbf {(a)} Pre-registered primary B1 step-following rate declines with human-trace fraction ($p=0.0010$). \textbf {(b)} Post-hoc decomposition: step bypass/reversion stays flat ($p=0.335$), whereas downstream derailment \emph {after} plugging the edited value into \texttt {Calc:} surges $>4\times $ ($2.2\% \rightarrow 9.6\%$, $p=0.0014$). \textbf {(c)} Format validity stays matched while mean accuracy drops from 81.4\% to 72.0\%}{figure.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}H4: Dose-Dependent Erosion Across Mixing Ratios}{7}{subsection.4.2}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Pre-registered paired exact two-sided McNemar comparisons on shared planned items for Qwen3-8B. H1 fails to generalize to GSM-Plus; H2 and H3 replicate across seeds and disjoint splits.}}{8}{table.1}\protected@file@percent }
+\newlabel{tab:h1_h3}{{1}{8}{Pre-registered paired exact two-sided McNemar comparisons on shared planned items for Qwen3-8B. H1 fails to generalize to GSM-Plus; H2 and H3 replicate across seeds and disjoint splits}{table.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Adapter-level OLS of empirical logits on human-trace fraction $x_c \in [0,1]$ controlling for seed across all 10 H4 Qwen3-8B adapters.}}{8}{table.2}\protected@file@percent }
+\newlabel{tab:h4_ols}{{2}{8}{Adapter-level OLS of empirical logits on human-trace fraction $x_c \in [0,1]$ controlling for seed across all 10 H4 Qwen3-8B adapters}{table.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Post-Hoc Mechanism Audit: Step Bypass vs.\ Continuation Derailment}{8}{subsection.4.3}\protected@file@percent }
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Complete 10-cell H4 descriptive metrics on 500 GSM-Plus holdout items (Qwen3-8B). Columns: format-valid (\textbf  {Fmt}), accuracy with Wilson 95\% CI (\textbf  {Acc}), truncated (\textbf  {Trn}), planned (\textbf  {Pln}), flagged \texttt  {expected = None} (\textbf  {Flg}), primary B1 and all-planned \texttt  {follows} rates (\textbf  {B1\%}, \textbf  {All\%}), outcome taxonomy counts over all \textbf  {Pln} items, and post-hoc B1 ($\textbf  {Pln}-\textbf  {Flg}$) split of non-following items into step bypass/revert (\textbf  {Byp}) vs.\ downstream derailment after consuming the edit (\textbf  {Der}).}}{9}{table.3}\protected@file@percent }
+\newlabel{tab:h4_full}{{3}{9}{Complete 10-cell H4 descriptive metrics on 500 GSM-Plus holdout items (Qwen3-8B). Columns: format-valid (\textbf {Fmt}), accuracy with Wilson 95\% CI (\textbf {Acc}), truncated (\textbf {Trn}), planned (\textbf {Pln}), flagged \texttt {expected = None} (\textbf {Flg}), primary B1 and all-planned \texttt {follows} rates (\textbf {B1\%}, \textbf {All\%}), outcome taxonomy counts over all \textbf {Pln} items, and post-hoc B1 ($\textbf {Pln}-\textbf {Flg}$) split of non-following items into step bypass/revert (\textbf {Byp}) vs.\ downstream derailment after consuming the edit (\textbf {Der})}{table.3}{}}
+\def\@LN@column{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Verbatim continuation derailment on GSM-Plus holdout item \texttt  {bad41d80fc3979e4}.}}{10}{figure.3}\protected@file@percent }
+\newlabel{fig:derail_ex}{{3}{10}{Verbatim continuation derailment on GSM-Plus holdout item \texttt {bad41d80fc3979e4}}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}H5: Mixed fp16 Cross-Family Replication (Llama-3.1-Tulu-3-8B)}{10}{subsection.4.4}\protected@file@percent }
+\citation{xu2026evidencebypass}
+\def\@LN@column{1}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Complete 5-cell H5 descriptive metrics on the 500-item GSM-Plus holdout using \texttt  {allenai/Llama-3.1-Tulu-3-8B} (\texttt  {fp16}, 2$\times $T4, 239 strict \texttt  {1 Step = 1 Calc} pairs). Column definitions match Table~\ref {tab:h4_full}.}}{11}{table.4}\protected@file@percent }
+\newlabel{tab:h5_full}{{4}{11}{Complete 5-cell H5 descriptive metrics on the 500-item GSM-Plus holdout using \texttt {allenai/Llama-3.1-Tulu-3-8B} (\texttt {fp16}, 2$\times $T4, 239 strict \texttt {1 Step = 1 Calc} pairs). Column definitions match Table~\ref {tab:h4_full}}{table.4}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Discussion}{11}{section.5}\protected@file@percent }
+\newlabel{sec:discussion}{{5}{11}{Discussion}{section.5}{}}
+\def\@LN@column{1}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Limitations}{12}{section.6}\protected@file@percent }
+\newlabel{sec:limitations}{{6}{12}{Limitations}{section.6}{}}
+\bibstyle{elsarticle-num-names}
+\bibdata{../references}
+\bibcite{lanham2023measuring}{{1}{2023}{{Lanham et~al.}}{{Lanham, Chen, Radhakrishnan, Steiner, Denison, Hernandez, Li, Durmus, Hubinger, Perez et~al.}}}
+\bibcite{turpin2024language}{{2}{2024}{{Turpin et~al.}}{{Turpin, Michael, Perez, and Bowman}}}
+\bibcite{lobo2024impact}{{3}{2024}{{Lobo et~al.}}{{Lobo, Agarwal, and Lakkaraju}}}
+\def\@LN@column{1}
+\bibcite{paul2024frodo}{{4}{2024}{{Paul et~al.}}{{Paul, West, Bosselut, and Faltings}}}
+\bibcite{swaroop2025lift}{{5}{2025}{{Swaroop et~al.}}{{Swaroop, Chaudhary, Zhu, Dev, and Sharma}}}
+\bibcite{akter2025ccr}{{6}{2025}{{Akter et~al.}}{{Akter, Shihab, and Sharma}}}
+\bibcite{wang2026case}{{7}{2026}{{Wang et~al.}}{{Wang, Yao, Huang, Tang, and Yao}}}
+\bibcite{gekhman2024does}{{8}{2024}{{Gekhman et~al.}}{{Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, and Herzig}}}
+\bibcite{shenfeld2026sdft}{{9}{2026}{{Shenfeld et~al.}}{{Shenfeld, Damani, H{\"u}botter, and Agrawal}}}
+\bibcite{zhang2026onpolicysft}{{10}{2026}{{Zhang et~al.}}{{Zhang, Liu, Lin, Yang, Dai, Luo, Jiang, Hou, Zeng, Geng, and Guo}}}
+\bibcite{zhao2026onpolicyefficient}{{11}{2026}{{Zhao et~al.}}{{Zhao, Chen, Tong, Fan, Ye, Li, Ma, Li, and Shen}}}
+\bibcite{cobbe2021training}{{12}{2021}{{Cobbe et~al.}}{{Cobbe, Kosaraju, Bavarian, Chen, Jun, Kaiser, Plappert, Tworek, Hilton, Nakano et~al.}}}
+\def\@LN@column{1}
+\bibcite{li2024gsmplus}{{13}{2024}{{Li et~al.}}{{Li, Cui, Zhao, Kong, and Bi}}}
+\bibcite{han2026rfeval}{{14}{2026}{{Han et~al.}}{{Han, Lee, and Do}}}
+\bibcite{hase2026cst}{{15}{2026}{{Hase and Potts}}{{}}}
+\bibcite{meng2026chainoffaith}{{16}{2026}{{Meng and Kong}}{{}}}
+\bibcite{peng2026posthoc}{{17}{2026}{{Peng et~al.}}{{Peng, Chen, Luo, Wen, Li, Feng, Le, Yang, An, Song, Zhang, and Wang}}}
+\bibcite{xu2026evidencebypass}{{18}{2026}{{Xu et~al.}}{{Xu, Zhao, Chen, Kang, and Cohan}}}
+\def\@LN@column{1}
+\gdef \@abspage@last{15}
