@@ -35,8 +35,25 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
   - `tool_lm/generate.py` — greedy/sampling inference, optional `--constrain-json` (decodes only schema-valid decisions), interactive CLI.
   - `tool_lm/tests/` — unit tests for tokenizer, schema, dataset, model, and metrics.
   - `tool_lm/README.md` — exact commands to generate, test, train, and evaluate.
+- `tool_lm/loop/` — learn-from-corrections loop v0 (decode, stream, correctors, run, sweep, report).
 - `s5/` & `tests/test_s5_data.py` — $S_5$ state-tracking benchmark (first hard reasoning stress test).
 - `archive/h1_h7_20261221/` — archived legacy H1–H7 code, docs, papers, audits, and adapters (nothing deleted).
+
+## Learn-from-corrections loop (v0)
+
+`tool_lm/loop/` simulates a model that improves by working and being corrected, all offline on CPU:
+
+- Round 0: random init + a small stratified labelled seed (`--seed-size`, default 300).
+- Each round: a drifting work stream (generator, growing share of new-domain requests) is decoded with schema-constrained batched decoding; three simulated correctors label the log (C1 outcome signal, C2 noisy teacher with k-vote agreement, C3 human oracle with a decaying budget plus teacher audits); a short fine-tune with replay makes a candidate; a gate (anchor = `val` drop ≤ 1pp, recent externally-labelled holdout not worse) promotes it or rolls back. `test_id`/`test_ood` are report-only.
+- Modes: `loop`, `teacher_only`, `oracle`, `static`.
+
+```bash
+.venv/bin/python -m tool_lm.loop.run --out-dir runs/loop/demo --mode loop --seed 0
+.venv/bin/python -m tool_lm.loop.sweep --out-root runs/loop_v0 --workers 2 --threads 2   # main grid + seed-size ablation
+.venv/bin/python -m tool_lm.loop.report --out-root runs/loop_v0                          # curves.csv, summary.md, curves.tex
+```
+
+Correctors are simulated in v0 (ground truth is used only to simulate them and to score). A real local teacher (e.g. via Ollama) is planned for v1.
 
 ## Setup
 
