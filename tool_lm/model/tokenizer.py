@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import unicodedata
 from pathlib import Path
 from typing import Protocol, runtime_checkable
 
@@ -24,6 +25,28 @@ SPECIAL_TOKENS: tuple[str, ...] = (
 
 # Printable ASCII 32 (' ') through 126 ('~') covers JSON syntax, digits, letters, and punctuation.
 PRINTABLE_ASCII: tuple[str, ...] = tuple(chr(c) for c in range(32, 127))
+
+
+def _vietnamese_letters() -> tuple[str, ...]:
+    """Precomposed (NFC) Vietnamese letters that are not already printable ASCII.
+
+    12 base vowels x 6 tones (incl. no tone), upper and lower case, plus d-stroke.
+    """
+    bases = "a\u0103\u00e2e\u00eaio\u00f4\u01a1u\u01b0y"  # a ă â e ê i o ô ơ u ư y
+    tones = ("", "\u0300", "\u0301", "\u0309", "\u0303", "\u0323")  # none, grave, acute, hook, tilde, dot
+    out: list[str] = []
+    for base in bases:
+        for tone in tones:
+            lower = unicodedata.normalize("NFC", base + tone)
+            for ch in (lower, lower.upper()):
+                if len(ch) == 1 and ch not in PRINTABLE_ASCII and ch not in out:
+                    out.append(ch)
+    for ch in ("\u0111", "\u0110"):  # đ Đ
+        out.append(ch)
+    return tuple(out)
+
+
+VIETNAMESE_LETTERS: tuple[str, ...] = _vietnamese_letters()
 
 
 @runtime_checkable
@@ -51,11 +74,16 @@ class TokenizerProtocol(Protocol):
 
 
 class CharTokenizer:
-    """Deterministic character-level tokenizer over printable ASCII + special tokens."""
+    """Deterministic character-level tokenizer over printable ASCII, Vietnamese letters and special tokens.
+
+    Input is NFC-normalized before lookup so decomposed Vietnamese (base + combining
+    mark) maps to the same precomposed id. Older checkpoints keep their own saved
+    ``tokenizer.json`` vocabulary, so extending the default vocab does not change them.
+    """
 
     def __init__(self, tokens: list[str] | None = None) -> None:
         if tokens is None:
-            tokens = list(SPECIAL_TOKENS) + list(PRINTABLE_ASCII)
+            tokens = list(SPECIAL_TOKENS) + list(PRINTABLE_ASCII) + list(VIETNAMESE_LETTERS)
         self.itos: list[str] = list(tokens)
         self.stoi: dict[str, int] = {tok: i for i, tok in enumerate(self.itos)}
         for tok in SPECIAL_TOKENS:
@@ -94,7 +122,7 @@ class CharTokenizer:
     def encode(self, text: str) -> list[int]:
         unk = self.unk_id
         stoi = self.stoi
-        return [stoi.get(ch, unk) for ch in text]
+        return [stoi.get(ch, unk) for ch in unicodedata.normalize("NFC", text)]
 
     def decode(self, ids: list[int], skip_special: bool = False) -> str:
         out: list[str] = []
