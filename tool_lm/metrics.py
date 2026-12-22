@@ -194,3 +194,35 @@ def compute_metrics(
         "error_counts": error_counts,
     }
     return metrics, failures
+
+
+# Approved eval gates for raw unconstrained outputs.
+EVAL_GATES: dict[str, dict[str, float]] = {
+    "test_id": {
+        "schema_validity_pct": 99.0,
+        "exact_match_pct": 95.0,
+        "tier_accuracy_pct": 96.0,
+        "escalation_precision": 0.90,
+        "escalation_recall": 0.88,
+    },
+    "test_ood": {
+        "schema_validity_pct": 95.0,
+        "exact_match_pct": 85.0,
+        "tier_accuracy_pct": 90.0,
+        "escalation_precision": 0.90,
+        "escalation_recall": 0.88,
+    },
+}
+
+
+def check_gates(split_name: str, metrics: dict[str, Any]) -> dict[str, Any]:
+    thresholds = EVAL_GATES.get(split_name, {})
+    checks: dict[str, dict[str, Any]] = {}
+    all_pass = True
+    for key, target in thresholds.items():
+        actual = float(metrics.get(key) or 0.0)
+        passed = actual >= target
+        if not passed:
+            all_pass = False
+        checks[key] = {"actual": actual, "target": target, "pass": passed}
+    return {"pass": all_pass, "checks": checks}

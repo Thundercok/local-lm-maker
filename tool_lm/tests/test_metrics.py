@@ -1,7 +1,7 @@
 """Unit tests for RAT routing/command metrics and eval gate checks."""
 
 from tool_lm.data.schema import canonicalize_decision
-from tool_lm.eval import check_gates
+from tool_lm.metrics import check_gates
 from tool_lm.metrics import compute_metrics
 
 

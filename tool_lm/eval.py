@@ -7,39 +7,9 @@ import json
 from pathlib import Path
 from typing import Any
 
+from tool_lm.data.generate import DEFAULT_DATA_DIR
 from tool_lm.generate import generate_one, load_checkpoint, select_device
-from tool_lm.metrics import compute_metrics
-
-# Approved eval gates for raw unconstrained outputs.
-EVAL_GATES: dict[str, dict[str, float]] = {
-    "test_id": {
-        "schema_validity_pct": 99.0,
-        "exact_match_pct": 95.0,
-        "tier_accuracy_pct": 96.0,
-        "escalation_precision": 0.90,
-        "escalation_recall": 0.88,
-    },
-    "test_ood": {
-        "schema_validity_pct": 95.0,
-        "exact_match_pct": 85.0,
-        "tier_accuracy_pct": 90.0,
-        "escalation_precision": 0.90,
-        "escalation_recall": 0.88,
-    },
-}
-
-
-def check_gates(split_name: str, metrics: dict[str, Any]) -> dict[str, Any]:
-    thresholds = EVAL_GATES.get(split_name, {})
-    checks: dict[str, dict[str, Any]] = {}
-    all_pass = True
-    for key, target in thresholds.items():
-        actual = float(metrics.get(key) or 0.0)
-        passed = actual >= target
-        if not passed:
-            all_pass = False
-        checks[key] = {"actual": actual, "target": target, "pass": passed}
-    return {"pass": all_pass, "checks": checks}
+from tool_lm.metrics import EVAL_GATES, check_gates, compute_metrics  # noqa: F401  (re-exported)
 
 
 def _load_jsonl(path: Path) -> list[dict[str, Any]]:
@@ -97,7 +67,7 @@ def _format_row(label: str, m: dict[str, Any]) -> str:
 def main() -> None:
     p = argparse.ArgumentParser(description="Evaluate a tool_lm checkpoint on test_id and test_ood.")
     p.add_argument("--checkpoint", type=str, required=True)
-    p.add_argument("--data-dir", type=str, default="tool_lm/data/splits")
+    p.add_argument("--data-dir", type=str, default=DEFAULT_DATA_DIR)
     p.add_argument("--out-dir", type=str, required=True)
     p.add_argument("--limit", type=int, default=0, help="Evaluate at most N items per split (0 = all).")
     p.add_argument("--max-new-tokens", type=int, default=160)

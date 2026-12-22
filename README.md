@@ -2,7 +2,7 @@
 
 Ultra-light, verifiable, from-scratch **decoder-only Transformer** (~1M–12M params) in pure PyTorch for **Agent P and RAT**.
 
-Maps short natural-language requests to **strict JSON tool calls** with **built-in honest abstention** (`missing_argument`, `ambiguous_request`, `unsupported_task`, `conflicting_instructions`).
+Maps short natural-language requests to one **strict JSON front-door decision** for RAT: `action ∈ {route, command, abstain}` plus `tier`, `lane`, `command` (30 slash commands) and `reason`, with **honest abstention** (`missing_argument`, `ambiguous_request`, `unsupported_task`, `needs_cloud_tools`).
 
 ## Research Tracks (2-Minute Map)
 
@@ -25,29 +25,39 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
 ## Layout
 
 - `tool_lm/` — primary package:
-  - `tool_lm/data/schema.py` — 5 typed tools + `abstain`, canonical JSON, strict validator.
+  - `tool_lm/data/schema.py` — decision schema (`route` / `command` / `abstain`), canonical JSON, strict validator.
   - `tool_lm/data/generate.py` — deterministic synthetic dataset generator with zero train/OOD leakage.
-  - `tool_lm/model/tokenizer.py` — character-level tokenizer (swappable for BPE).
+  - `tool_lm/data/splits_v3/` — committed default splits (reproduced byte-exactly by the generator; checked by a test). `splits/` (v1) and `splits_v2/` are frozen for older runs.
+  - `tool_lm/model/tokenizer.py` — character-level tokenizer: printable ASCII + Vietnamese letters (NFC), swappable for BPE.
   - `tool_lm/model/transformer.py` — RMSNorm + RoPE + causal SDPA + SwiGLU (`tiny`, `small`, `medium`).
   - `tool_lm/train.py` — minimal training loop with prompt loss masking, warmup/cosine, checkpointing.
   - `tool_lm/eval.py` — 9-metric evaluation harness + categorized `failures.jsonl`.
-  - `tool_lm/generate.py` — greedy/sampling inference + optional `--constrain-json` + interactive CLI.
+  - `tool_lm/generate.py` — greedy/sampling inference, optional `--constrain-json` (decodes only schema-valid decisions), interactive CLI.
   - `tool_lm/tests/` — unit tests for tokenizer, schema, dataset, model, and metrics.
   - `tool_lm/README.md` — exact commands to generate, test, train, and evaluate.
 - `s5/` & `tests/test_s5_data.py` — $S_5$ state-tracking benchmark (first hard reasoning stress test).
 - `archive/h1_h7_20261221/` — archived legacy H1–H7 code, docs, papers, audits, and adapters (nothing deleted).
 
+## Setup
+
+```bash
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+```
+
 ## Quick check
 
 ```bash
-.venv/bin/python -m pytest -q
-.venv/bin/python -m pytest tool_lm/tests -q
+.venv/bin/python -m pytest -q   # full suite: tests/ + tool_lm/tests/
 ```
 
 ## Quick start
 
+Train and eval read the committed `tool_lm/data/splits_v3` by default. Regenerating data writes to `runs/data/` (git-ignored) and refuses to overwrite a non-empty directory unless `--force` is given.
+
 ```bash
-.venv/bin/python -m tool_lm.data.generate --out-dir tool_lm/data/splits --seed 42
-.venv/bin/python -m tool_lm.train --data-dir tool_lm/data/splits --out-dir runs/tool_lm_small --preset small --batch-size 32 --epochs 8 --lr 6e-4 --mask-prompt true --seed 42
-.venv/bin/python -m tool_lm.eval --checkpoint runs/tool_lm_small/best.pt --data-dir tool_lm/data/splits --out-dir runs/tool_lm_small/eval --compare-constrained
+.venv/bin/python -m tool_lm.train --out-dir runs/tool_lm_small --preset small --batch-size 32 --epochs 8 --lr 6e-4 --mask-prompt true --seed 42
+.venv/bin/python -m tool_lm.eval --checkpoint runs/tool_lm_small/best.pt --out-dir runs/tool_lm_small/eval --compare-constrained
+# optional: regenerate data elsewhere, e.g. a bigger OOD test (pool supports up to 400)
+.venv/bin/python -m tool_lm.data.generate --out-dir runs/data_ood400 --n-test-ood 400
 ```

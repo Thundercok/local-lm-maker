@@ -1,0 +1,5 @@
+# Pinned versions the test suite was last run against (Python 3.13, CPU).
+# CI installs torch from the CPU wheel index; see .github/workflows/ci.yml.
+torch==2.16.0
+numpy==2.5.5
+pytest==9.2.0
