@@ -1,0 +1,103 @@
+{
+  "note": "exploratory, post hoc (written 2026-12-24 after all results were known); not pre-registered",
+  "seed": 20261224,
+  "reps": 20000,
+  "alpha": 0.05,
+  "tests": {
+    "H3_4bit_s0": {
+      "n": 140,
+      "only_x": 18,
+      "only_y": 6,
+      "diff": 0.0857,
+      "p_stored": 0.022655844688415527,
+      "p_recomputed": 0.022655844688415527,
+      "p_matches": true
+    },
+    "H3_4bit_s1": {
+      "n": 144,
+      "only_x": 19,
+      "only_y": 5,
+      "diff": 0.0972,
+      "p_stored": 0.006610751152038574,
+      "p_recomputed": 0.006610751152038574,
+      "p_matches": true
+    },
+    "H5_llama_fp16_seed0": {
+      "n": 101,
+      "only_x": 13,
+      "only_y": 3,
+      "diff": 0.099,
+      "p_stored": 0.021270751953125,
+      "p_recomputed": 0.021270751953125,
+      "p_matches": true
+    },
+    "H5_llama_fp16_seed1": {
+      "n": 110,
+      "only_x": 3,
+      "only_y": 6,
+      "diff": -0.0273,
+      "p_stored": 0.5078125,
+      "p_recomputed": 0.5078125,
+      "p_matches": true
+    },
+    "H6_qwen_fp16_194_seed0": {
+      "n": 92,
+      "only_x": 3,
+      "only_y": 6,
+      "diff": -0.0326,
+      "p_stored": 0.5078125,
+      "p_recomputed": 0.5078125,
+      "p_matches": true
+    },
+    "H6_qwen_fp16_194_seed1": {
+      "n": 79,
+      "only_x": 4,
+      "only_y": 5,
+      "diff": -0.0127,
+      "p_stored": 1.0,
+      "p_recomputed": 1.0,
+      "p_matches": true
+    },
+    "H7_qwen_fp16_229_seed0": {
+      "n": 93,
+      "only_x": 8,
+      "only_y": 2,
+      "diff": 0.0645,
+      "p_stored": 0.109375,
+      "p_recomputed": 0.109375,
+      "p_matches": true
+    },
+    "H7_qwen_fp16_229_seed1": {
+      "n": 78,
+      "only_x": 2,
+      "only_y": 4,
+      "diff": -0.0256,
+      "p_stored": 0.6875,
+      "p_recomputed": 0.6875,
+      "p_matches": true
+    }
+  },
+  "all_stored_p_recompute": true,
+  "eval_item_overlap": {
+    "n_H3_4bit": 500,
+    "n_H5_llama_fp16": 500,
+    "n_H6_H7_qwen_fp16": 319,
+    "H3_4bit&H5_llama_fp16": 0,
+    "H3_4bit&H6_H7_qwen_fp16": 0,
+    "H5_llama_fp16&H6_H7_qwen_fp16": 0
+  },
+  "h3_4bit_pattern": {
+    "discordant_rate": 0.169,
+    "share_favouring_self": 0.7708
+  },
+  "fp16_qwen_discordant_rate": 0.0994,
+  "power_if_4bit_pattern_held": {
+    "78": 0.40755,
+    "79": 0.42085,
+    "92": 0.49125,
+    "93": 0.5007,
+    "140": 0.71055,
+    "200": 0.87125,
+    "300": 0.9733
+  }
+}
