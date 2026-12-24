@@ -46,6 +46,7 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
 - Round 0: random init + a small stratified labelled seed (`--seed-size`, default 300).
 - Each round: a drifting work stream (generator, growing share of new-domain requests) is decoded with schema-constrained batched decoding; three simulated correctors label the log (C1 outcome signal, C2 noisy teacher with k-vote agreement, C3 human oracle with a decaying budget plus teacher audits); a short fine-tune with replay makes a candidate; a gate (anchor = `val` drop ≤ 1pp, recent externally-labelled holdout not worse) promotes it or rolls back. `test_id`/`test_ood` are report-only.
 - Modes: `loop`, `teacher_only`, `oracle`, `static`.
+- Gates: `--gate anchor` (v0 default) or `--gate work_mix`: candidate score = (1−w)·`val` + w·recent holdout, w = the round's new-domain share, with `val` allowed to drop at most `--anchor-floor-pp` (default 5); the recent holdout pools the last `--recent-window` rounds (default 3) and stays out of replay. Thresholds are untuned. Known bias in both gates: externally labelled items concentrate on the champion's own errors, so the recent holdout scores the champion low.
 
 ```bash
 .venv/bin/python -m tool_lm.loop.run --out-dir runs/loop/demo --mode loop --seed 0

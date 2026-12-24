@@ -11,7 +11,7 @@ from tool_lm.data.schema import ABSTAIN_REASONS, SLASH_COMMANDS
 from tool_lm.generate import generate_one
 from tool_lm.loop.correctors import HumanOracle, OutcomeSignal, SimulatedTeacher
 from tool_lm.loop.decode import decode_batch
-from tool_lm.loop.run import LoopConfig, correct_round, run
+from tool_lm.loop.run import LoopConfig, correct_round, gate_decision, run
 from tool_lm.loop.stream import WorkStream, load_split, select_seed
 from tool_lm.model.tokenizer import CharTokenizer
 from tool_lm.model.transformer import ModelConfig, ToolTransformer
@@ -82,3 +82,35 @@ def test_end_to_end_smoke(tmp_path: Path):
     assert (tmp_path / "champion.pt").exists()
     lines = (tmp_path / "rounds.jsonl").read_text().splitlines()
     assert len(lines) == 2 and json.loads(lines[1])["accepted"] >= 0
+
+
+def test_gate_anchor_matches_v0_rule():
+    kw = dict(new_share=0.6, max_drop_pp=1.0, floor_pp=5.0)
+    # the seed-1000 round-8 case from loop_v0: val -7pp, recent +41.7pp -> v0 rolls back
+    assert not gate_decision("anchor", champ_anchor=89.33, cand_anchor=82.33, champ_recent=16.67, cand_recent=58.33, **kw)[0]
+    assert gate_decision("anchor", champ_anchor=89.33, cand_anchor=88.5, champ_recent=None, cand_recent=None, **kw)[0]
+
+
+def test_gate_work_mix_weights_current_traffic_and_keeps_a_floor():
+    kw = dict(max_drop_pp=1.0, floor_pp=5.0)
+    ok, info = gate_decision("work_mix", champ_anchor=89.33, cand_anchor=86.67, champ_recent=44.44, cand_recent=55.56,
+                             new_share=0.5, **kw)
+    assert ok and info["candidate_mix"] > info["champion_mix"]
+    # same gain, but val falls past the floor -> rolled back
+    assert not gate_decision("work_mix", champ_anchor=89.33, cand_anchor=82.33, champ_recent=16.67, cand_recent=58.33,
+                             new_share=0.6, **kw)[0]
+    # no new-domain traffic -> it is the anchor rule on val alone
+    assert not gate_decision("work_mix", champ_anchor=80.0, cand_anchor=78.5, champ_recent=10.0, cand_recent=90.0,
+                             new_share=0.0, **kw)[0]
+    # no recent labels -> falls back to the v0 rule
+    assert gate_decision("work_mix", champ_anchor=80.0, cand_anchor=79.5, champ_recent=None, cand_recent=None,
+                         new_share=0.5, **kw)[0]
+
+
+def test_end_to_end_smoke_work_mix(tmp_path: Path):
+    cfg = LoopConfig(rounds=2, stream_per_round=24, seed_size=40, seed_min_steps=5, seed_epochs=1,
+                     update_steps=5, report_limit=10, threads=2, gate="work_mix", recent_window=2)
+    log = run(cfg, tmp_path)
+    assert [r["round"] for r in log] == [0, 1, 2]
+    assert all(r["gate"] == "work_mix" for r in log[1:])
+    assert log[2]["recent_n"] >= log[1]["recent_n"]

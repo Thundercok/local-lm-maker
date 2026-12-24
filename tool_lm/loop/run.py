@@ -36,6 +36,7 @@ from tool_lm.model.transformer import ModelConfig, ToolTransformer
 from tool_lm.train import ToolCallDataset, _collate, build_optimizer
 
 MODES = ("loop", "teacher_only", "oracle", "static")
+GATES = ("anchor", "work_mix")
 
 
 @dataclass
@@ -76,6 +77,13 @@ class LoopConfig:
     holdout_frac: float = 0.2
     # gate
     anchor_max_drop_pp: float = 1.0
+    # "anchor" (v0): val may drop <= anchor_max_drop_pp and the recent holdout may not get worse.
+    # "work_mix": score = (1 - w) * val + w * recent, w = this round's new-domain share; the candidate's
+    # mix may drop <= anchor_max_drop_pp and val may drop <= anchor_floor_pp. The recent set is the
+    # held-out external labels of the last recent_window rounds, kept out of the replay buffer.
+    gate: str = "anchor"
+    anchor_floor_pp: float = 5.0
+    recent_window: int = 3
     # reporting
     report_limit: int = 0  # 0 = full test_id / test_ood
     extra: dict[str, Any] = field(default_factory=dict)
@@ -112,6 +120,21 @@ def train_steps(model: ToolTransformer, tok: CharTokenizer, rows: list[dict[str,
             step += 1
     model.eval()
     return last
+
+
+def gate_decision(gate: str, *, champ_anchor: float, cand_anchor: float, champ_recent: float | None,
+                  cand_recent: float | None, new_share: float, max_drop_pp: float, floor_pp: float) -> tuple[bool, dict[str, Any]]:
+    """Promote or roll back. Pure: scores are exact-match percentages on the same item sets."""
+    if gate == "anchor" or champ_recent is None or cand_recent is None:
+        recent_ok = cand_recent is None or champ_recent is None or cand_recent >= champ_recent
+        return cand_anchor >= champ_anchor - max_drop_pp and recent_ok, {}
+    if gate != "work_mix":
+        raise ValueError(f"gate must be one of {GATES}")
+    w = min(max(new_share, 0.0), 1.0)
+    champ_mix = (1.0 - w) * champ_anchor + w * champ_recent
+    cand_mix = (1.0 - w) * cand_anchor + w * cand_recent
+    ok = cand_mix >= champ_mix - max_drop_pp and cand_anchor >= champ_anchor - floor_pp
+    return ok, {"mix_weight": round(w, 3), "champion_mix": round(champ_mix, 2), "candidate_mix": round(cand_mix, 2)}
 
 
 def _majority(labels: list[str]) -> tuple[str, int]:
@@ -176,6 +199,8 @@ def correct_round(cfg: LoopConfig, items: list[dict[str, Any]], preds: list[Any]
 def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     if cfg.mode not in MODES:
         raise ValueError(f"mode must be one of {MODES}")
+    if cfg.gate not in GATES:
+        raise ValueError(f"gate must be one of {GATES}")
     torch.set_num_threads(cfg.threads)
     torch.manual_seed(cfg.seed)
     rng = random.Random(cfg.seed)
@@ -202,6 +227,7 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     audit_state = {"audited": 0, "teacher_right": 0}
     buffer: list[dict[str, Any]] = [dict(r) for r in seed_rows]
     budget_boost = 1.0
+    recent_rounds: list[list[dict[str, Any]]] = []  # work_mix: held-out labels per round, never trained on
 
     champion_anchor = exact_match(model, tok, anchor, device=device)
     log: list[dict[str, Any]] = []
@@ -247,8 +273,13 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
             # champion's own prediction, so it would bias the comparison toward the champion.
             external = [a for a in accepted if a["source"] != "c1_ok"]
             n_hold = int(cfg.holdout_frac * len(external))
-            holdout = external[:n_hold]
-            held = {id(a) for a in holdout}
+            held_now = external[:n_hold]
+            held = {id(a) for a in held_now}
+            if cfg.gate == "work_mix":
+                recent_rounds = (recent_rounds + [held_now])[-max(cfg.recent_window, 1):]
+                holdout = [a for rnd in recent_rounds for a in rnd]
+            else:
+                holdout = held_now
             fresh = [a for a in accepted if id(a) not in held]
             n_replay = min(len(buffer), int(cfg.replay_ratio * len(fresh)))
             batch_rows = fresh + rng.sample(buffer, n_replay)
@@ -261,13 +292,17 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
                 cand_recent = exact_match(candidate, tok, holdout, device=device)
             else:
                 champ_recent = cand_recent = None
-            recent_ok = cand_recent is None or cand_recent >= champ_recent
-            promoted = cand_anchor >= champion_anchor - cfg.anchor_max_drop_pp and recent_ok
+            promoted, gate_info = gate_decision(cfg.gate, champ_anchor=champion_anchor, cand_anchor=cand_anchor,
+                                                champ_recent=champ_recent, cand_recent=cand_recent, new_share=new_share,
+                                                max_drop_pp=cfg.anchor_max_drop_pp, floor_pp=cfg.anchor_floor_pp)
             if promoted:
                 model, champion_anchor = candidate, cand_anchor
-            buffer.extend({"input": a["input"], "target": a["target"]} for a in accepted)
+            keep_out = held if cfg.gate == "work_mix" else set()
+            buffer.extend({"input": a["input"], "target": a["target"]} for a in accepted if id(a) not in keep_out)
+            recent_n = len(holdout)
         else:
             champ_recent = cand_recent = None
+            gate_info, recent_n = {}, 0
 
         teacher_prec_est = (audit_state["teacher_right"] / audit_state["audited"]) if audit_state["audited"] else None
         if cfg.mode == "loop":
@@ -287,6 +322,9 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
             "recent_candidate": round(cand_recent, 2) if cand_recent is not None else None,
             "candidate_anchor": round(cand_anchor, 2),
             "promoted": promoted,
+            "gate": cfg.gate,
+            "recent_n": recent_n,
+            **gate_info,
             "teacher_precision_est": round(teacher_prec_est, 4) if teacher_prec_est is not None else None,
             "buffer_size": len(buffer),
         })
