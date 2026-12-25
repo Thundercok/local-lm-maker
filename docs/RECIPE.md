@@ -5,7 +5,7 @@ Hardware: one Apple M1, 16 GB.
 - Teacher: Qwen3-8B-4bit (MLX). Used only during training.
 - Student: a linear n-gram classifier (`tool_lm/distill/linear.py`), trained from scratch on CPU.
 
-Evidence: stages 1–11 under `runs/distill_s*/`; this file summarises them. All numbers are raw exact match.
+Evidence: stages 1–11. Code: [`tool_lm/distill/`](../tool_lm/distill/). Each stage's `RESULTS.md`, metrics JSON and data stay local in the gitignored `runs/` folder; this file summarises them. All numbers are raw exact match.
 
 ## The recipe
 
@@ -87,5 +87,5 @@ Label budget (stage 11, held-out v2, mean of 3 draws):
 
 ## Reproduce
 
-See each stage's `RESULTS.md` (`runs/distill_s1_qwen3_8b` … `runs/distill_s11_replicate`).
+Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage11.py`, `stage10_para.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
 The final student is the `final` arm of `python -m tool_lm.distill.stage11 final --rewrites pooled4`.
