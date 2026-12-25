@@ -3,15 +3,17 @@
 from __future__ import annotations
 
 import argparse
+import json
 import time
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
 import torch
 import torch.nn.functional as F
 
-from tool_lm.data.schema import validate_tool_call
+from tool_lm.data.schema import ABSTAIN_REASONS, ACTIONS, LANES, SLASH_COMMANDS, TIERS, validate_tool_call
 from tool_lm.model.tokenizer import CharTokenizer
 from tool_lm.model.transformer import ModelConfig, ToolTransformer
 
@@ -26,71 +28,91 @@ def select_device(requested: str = "auto") -> torch.device:
     return torch.device("cpu")
 
 
-class _JsonPrefixFilter:
-    """Minimal state-machine filter preventing obvious malformed JSON tokens.
+def all_valid_decisions() -> tuple[str, ...]:
+    """Every canonical decision string the schema accepts (finite: 384 strings)."""
+    return _valid_decisions_cached()
 
-    Tracks brace/bracket nesting and string quoting. Kept strictly optional
-    (off by default) so raw model capability is measured honestly.
+
+@lru_cache(maxsize=1)
+def _valid_decisions_cached() -> tuple[str, ...]:
+    out: list[str] = []
+    for action in ACTIONS:
+        for tier in TIERS:
+            for lane in LANES:
+                for command in (None, *SLASH_COMMANDS):
+                    for reason in (None, *ABSTAIN_REASONS):
+                        payload = {"action": action, "tier": tier, "lane": lane, "command": command, "reason": reason}
+                        text = json.dumps(payload, ensure_ascii=True, separators=(",", ":"))
+                        if validate_tool_call(text).valid_schema:
+                            out.append(text)
+    return tuple(sorted(out))
+
+
+@lru_cache(maxsize=1)
+def _decision_prefix_table() -> dict[str, tuple[frozenset[str], bool]]:
+    """prefix -> (allowed next characters, prefix is a complete decision)."""
+    nexts: dict[str, set[str]] = {}
+    complete = set(_valid_decisions_cached())
+    for text in complete:
+        for i in range(len(text)):
+            nexts.setdefault(text[:i], set()).add(text[i])
+        nexts.setdefault(text, set())
+    return {k: (frozenset(v), k in complete) for k, v in nexts.items()}
+
+
+MAX_DECISION_CHARS: int = max(len(t) for t in _valid_decisions_cached())
+
+
+class _SchemaTrieFilter:
+    """Schema-constrained decoding over the finite set of valid canonical decisions.
+
+    The output space is enumerable, so instead of a generic JSON grammar the mask only
+    allows characters that keep the prefix inside the set of schema-valid canonical
+    strings, and forces ``<eos>`` once a full decision is emitted. Any completed
+    generation is therefore valid JSON *and* valid schema. Kept strictly optional
+    (off by default) so raw model capability is still measured honestly.
     """
 
     def __init__(self, tokenizer: CharTokenizer) -> None:
         self.tok = tokenizer
-        self.in_string = False
-        self.escape = False
-        self.stack: list[str] = []
-        self.started = False
-        self.finished = False
+        self.table = _decision_prefix_table()
+        self.prefix = ""
+        missing = {ch for ch in "".join(_valid_decisions_cached()) if ch not in tokenizer.stoi}
+        if missing:
+            raise ValueError(f"Tokenizer cannot express schema characters: {sorted(missing)}")
 
     def feed(self, ch: str) -> None:
-        if self.finished:
-            return
-        if self.in_string:
-            if self.escape:
-                self.escape = False
-            elif ch == "\\":
-                self.escape = True
-            elif ch == '"':
-                self.in_string = False
-            return
-        if ch == "{":
-            self.started = True
-            self.stack.append("}")
-        elif ch == "[":
-            self.started = True
-            self.stack.append("]")
-        elif ch == '"':
-            self.in_string = True
-        elif ch in ("}", "]"):
-            if self.stack and self.stack[-1] == ch:
-                self.stack.pop()
-                if self.started and not self.stack:
-                    self.finished = True
+        self.prefix += ch
+
+    def allowed_ids(self) -> list[int]:
+        allowed_chars, is_complete = self.table.get(self.prefix, (frozenset(), False))
+        ids = [self.tok.stoi[ch] for ch in allowed_chars]
+        if is_complete:
+            ids.append(self.tok.eos_id)
+        return ids
 
     def allowed_mask(self, vocab_size: int, device: torch.device) -> torch.Tensor:
         mask = torch.zeros(vocab_size, dtype=torch.bool, device=device)
-        if not self.started:
-            mask[self.tok.stoi["{"]] = True
-            return mask
-        if self.finished:
-            mask[self.tok.eos_id] = True
-            return mask
-        if self.in_string:
-            for tid, ch in enumerate(self.tok.itos):
-                if tid in self.tok._special_ids:
-                    continue
-                if len(ch) == 1:
-                    mask[tid] = True
-            return mask
-        # Outside string while inside object/array: allow JSON structural chars, digits, and literals.
-        for ch in '{}"[],:truefalsn0123456789-':
-            if ch in self.tok.stoi:
-                mask[self.tok.stoi[ch]] = True
-        if self.stack:
-            # Only allow the matching closer.
-            for closer in ("}", "]"):
-                if closer != self.stack[-1] and closer in self.tok.stoi:
-                    mask[self.tok.stoi[closer]] = False
+        ids = self.allowed_ids()
+        if ids:
+            mask[torch.tensor(ids, dtype=torch.long, device=device)] = True
         return mask
+
+
+def fit_prompt_ids(tokenizer: CharTokenizer, prompt_text: str, max_ctx: int, reserve: int) -> tuple[list[int], bool]:
+    """Encode ``<bos><user>{request}<sep>`` so it always ends in ``<sep>`` and leaves ``reserve`` slots.
+
+    Over-long requests are cut from the end of the request text (never the special tokens).
+    Returns ``(ids, truncated)``.
+    """
+    req_ids = tokenizer.encode(prompt_text)
+    budget = max_ctx - 3 - reserve
+    if budget < 1:
+        raise ValueError(f"max_seq_len={max_ctx} too small for reserve={reserve}")
+    truncated = len(req_ids) > budget
+    if truncated:
+        req_ids = req_ids[:budget]
+    return [tokenizer.bos_id, tokenizer.user_id, *req_ids, tokenizer.sep_id], truncated
 
 
 @dataclass(frozen=True)
@@ -103,6 +125,7 @@ class GenerationResult:
     mean_logprob: float
     min_logprob: float
     num_tokens: int
+    prompt_truncated: bool = False
 
 
 @torch.no_grad()
@@ -119,13 +142,13 @@ def generate_one(
 ) -> GenerationResult:
     """Generate one tool-call completion for ``prompt_text``."""
     model.eval()
-    prompt_ids = tokenizer.encode_prompt(prompt_text)
     max_ctx = model.cfg.max_seq_len
-    if len(prompt_ids) >= max_ctx:
-        prompt_ids = prompt_ids[: max_ctx - 1]
+    # Reserve room for a full decision + <eos> so long prompts never starve the output.
+    reserve = min(max_new_tokens, MAX_DECISION_CHARS + 1)
+    prompt_ids, truncated = fit_prompt_ids(tokenizer, prompt_text, max_ctx, reserve)
     ids = torch.tensor([prompt_ids], dtype=torch.long, device=device)
 
-    prefix_filter = _JsonPrefixFilter(tokenizer) if constrain_json else None
+    prefix_filter = _SchemaTrieFilter(tokenizer) if constrain_json else None
     gen_ids: list[int] = []
     logprobs: list[float] = []
 
@@ -175,6 +198,7 @@ def generate_one(
         mean_logprob=mean_lp,
         min_logprob=min_lp,
         num_tokens=len(gen_ids),
+        prompt_truncated=truncated,
     )
 
 
@@ -198,7 +222,7 @@ def main() -> None:
     p.add_argument("--max-new-tokens", type=int, default=160)
     p.add_argument("--temperature", type=float, default=0.0)
     p.add_argument("--top-k", type=int, default=0)
-    p.add_argument("--constrain-json", action="store_true", help="Enable optional JSON prefix filter (off by default).")
+    p.add_argument("--constrain-json", action="store_true", help="Constrain decoding to schema-valid decisions (off by default).")
     args = p.parse_args()
 
     device = select_device(args.device)

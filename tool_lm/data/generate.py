@@ -27,6 +27,12 @@ from tool_lm.data.schema import (
     canonicalize_decision,
 )
 
+# Committed splits that train/eval use by default. `splits/` (v1) and `splits_v2/` are kept
+# frozen for reproducing older runs; v2 reproduces byte-exactly from commit d24912b's generator.
+DEFAULT_DATA_DIR = "tool_lm/data/splits_v3"
+# Where `python -m tool_lm.data.generate` writes when no --out-dir is given (git-ignored).
+DEFAULT_GENERATE_OUT_DIR = "runs/data"
+
 # --- Disjoint entity / topic / file pools (ID vs OOD) ---
 
 ID_TOPICS = (
@@ -55,6 +61,8 @@ OOD_FILES = (
     "pkg/scheduler.py", "pkg/ledger.py", "internal/metrics.go", "services/billing.ts",
     "modules/indexer.rs", "tests/test_scheduler.py", "tests/test_billing.py",
     "docs/architecture.md", "rat/watcher.py", "rat/worktree.py", "config/prod.yaml",
+    "pkg/notifier.py", "internal/cache_ring.go", "services/auth_proxy.ts",
+    "modules/encoder.rs", "tests/test_ledger.py",
 )
 
 ID_MODULES = (
@@ -65,6 +73,7 @@ ID_MODULES = (
 OOD_MODULES = (
     "billing pipeline", "quota tracker", "stream decoder", "lock manager",
     "audit logger", "event dispatcher", "state machine", "rate governor",
+    "retry scheduler", "payment hook", "feature flag service", "notification queue",
 )
 
 ID_LANGS = ("Spanish", "French", "Vietnamese", "Japanese", "German")
@@ -90,9 +99,9 @@ COMMAND_PHRASES_ID: dict[str, tuple[str, ...]] = {
         "check my changes", "view uncommitted diff",
     ),
     "/undo": (
-        "undo last turn", "revert last edit", "roll back the last changes",
+        "undo last file edit", "revert last edit", "roll back the last changes",
         "undo previous edit", "revert what you just changed", "undo my last change",
-        "roll back last turn", "restore previous files",
+        "roll back last file edits", "restore previous files",
     ),
     "/review": (
         "review the diff", "check current diff for bugs", "code review my changes",
@@ -232,36 +241,36 @@ COMMAND_PHRASES_ID: dict[str, tuple[str, ...]] = {
 }
 
 COMMAND_PHRASES_OOD: dict[str, tuple[str, ...]] = {
-    "/status": ("overview of runtimes and usage", "status summary please"),
-    "/diff": ("display working tree changes", "inspect modified lines"),
-    "/undo": ("take back previous file edits", "discard last turn modifications"),
-    "/review": ("spot bugs in the current patch", "audit my uncommitted changes"),
-    "/commit": ("generate git commit msg from staged", "suggest commit message for diff"),
-    "/prdraft": ("compose pull request summary", "generate pr body for this branch"),
-    "/health": ("is my context window overloaded", "inspect conversation health"),
-    "/trim": ("prune verbose tool outputs", "strip old tool results from context"),
-    "/rewind": ("pop the latest turn from history", "undo the last turn in memory"),
-    "/handoff": ("compact session and continue fresh", "carry summary to new chat"),
-    "/doctor": ("repair this broken session", "heal looping conversation"),
-    "/verify": ("cross-check prior response locally", "re-verify answer via ollama"),
-    "/quota": ("remaining usage limits", "when does quota reset"),
-    "/ps": ("running background agent jobs", "show live worker processes"),
-    "/log": ("dump past messages in full", "inspect transcript turns"),
-    "/history": ("past executions log", "recent runs across repos"),
-    "/cost": ("dollar usage breakdown", "daily model spend"),
-    "/cancel": ("halt in-flight generation", "kill current turn"),
-    "/retry": ("re-submit my last request", "repeat previous prompt"),
-    "/new": ("create blank chat session", "begin another thread"),
-    "/clear": ("reset terminal display", "blank the screen"),
-    "/help": ("display command reference", "show keyboard shortcuts and help"),
-    "/quit": ("terminate rat session", "leave the app"),
-    "/open": ("edit the modified file", "open source file in $EDITOR"),
-    "/f": ("search repo filenames", "browse for a file here"),
-    "/pin": ("include reference notes next turn", "manage pinned context"),
-    "/diet": ("how many tokens were saved", "report compression savings"),
-    "/allow": ("unblock denied tool call", "permit the blocked command"),
-    "/why": ("inspect unsupported statements", "list claims without evidence"),
-    "/check": ("execute configured check cmd", "verify build command result"),
+    "/status": ("overview of runtimes and usage", "status summary please", "what is rat doing right now", "summarize agent state"),
+    "/diff": ("display working tree changes", "inspect modified lines", "which hunks did you touch", "print pending modifications"),
+    "/undo": ("take back previous file edits", "discard the last file modifications", "put the files back how they were", "reverse the edits you just applied"),
+    "/review": ("spot bugs in the current patch", "audit my uncommitted changes", "critique this patch", "look for mistakes in my edits"),
+    "/commit": ("generate git commit msg from staged", "suggest commit message for diff", "summarize staged work as a commit msg", "compose a commit subject line"),
+    "/prdraft": ("compose pull request summary", "generate pr body for this branch", "outline a merge request description", "prepare the pr writeup"),
+    "/health": ("is my context window overloaded", "inspect conversation health", "how close are we to the context limit", "measure chat bloat"),
+    "/trim": ("prune verbose tool outputs", "strip old tool results from context", "discard stale command output", "slim down tool noise"),
+    "/rewind": ("pop the latest turn from history", "forget the last exchange", "erase my previous message from the chat", "take the conversation back one step"),
+    "/handoff": ("compact session and continue fresh", "carry summary to new chat", "move on to a clean chat with a recap", "continue in a new session with notes"),
+    "/doctor": ("repair this broken session", "heal looping conversation", "the chat keeps repeating itself, fix it", "unstick this conversation"),
+    "/verify": ("cross-check prior response locally", "re-verify answer via ollama", "sanity check your previous answer", "confirm the last response is right"),
+    "/quota": ("remaining usage limits", "when does quota reset", "how much allowance is left", "am i near my usage cap"),
+    "/ps": ("running background agent jobs", "show live worker processes", "which agents are busy", "list active background tasks"),
+    "/log": ("dump past messages in full", "inspect transcript turns", "print the raw conversation", "show every message so far"),
+    "/history": ("past executions log", "recent runs across repos", "what ran earlier this week", "timeline of previous sessions"),
+    "/cost": ("dollar usage breakdown", "daily model spend", "how much money did this cost", "billing total for today"),
+    "/cancel": ("halt in-flight generation", "kill current turn", "abort the running answer", "stop generating immediately"),
+    "/retry": ("re-submit my last request", "repeat previous prompt", "run that request again", "give it another attempt"),
+    "/new": ("create blank chat session", "begin another thread", "open an empty conversation", "spin up a fresh chat"),
+    "/clear": ("reset terminal display", "blank the screen", "wipe the console view", "clean the terminal output"),
+    "/help": ("display command reference", "show keyboard shortcuts and help", "what can i type here", "usage guide for rat"),
+    "/quit": ("terminate rat session", "leave the app", "end the program", "log out of rat"),
+    "/open": ("edit the modified file", "open source file in $EDITOR", "bring the touched file up in my editor", "load the changed file for editing"),
+    "/f": ("search repo filenames", "browse for a file here", "where is that file in the tree", "lookup filename by pattern"),
+    "/pin": ("include reference notes next turn", "manage pinned context", "stick this doc into context", "keep a file attached to prompts"),
+    "/diet": ("how many tokens were saved", "report compression savings", "token reduction summary", "show context compression stats"),
+    "/allow": ("unblock denied tool call", "permit the blocked command", "approve the refused step", "let that denied call through"),
+    "/why": ("inspect unsupported statements", "list claims without evidence", "which statements lack backing", "reason for the claim warning"),
+    "/check": ("execute configured check cmd", "verify build command result", "rerun the post build check", "show output of the build check"),
 }
 
 
@@ -726,7 +735,8 @@ def generate_splits(
 
 def main() -> None:
     p = argparse.ArgumentParser(description="Generate deterministic zero-leakage RAT routing/command datasets.")
-    p.add_argument("--out-dir", type=str, default="tool_lm/data/splits")
+    p.add_argument("--out-dir", type=str, default=DEFAULT_GENERATE_OUT_DIR)
+    p.add_argument("--force", action="store_true", help="Overwrite an existing non-empty --out-dir.")
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--n-train", type=int, default=2400)
     p.add_argument("--n-val", type=int, default=300)
@@ -735,8 +745,14 @@ def main() -> None:
     p.add_argument("--no-abstain", action="store_true")
     args = p.parse_args()
 
+    out_dir = Path(args.out_dir)
+    if out_dir.exists() and any(out_dir.iterdir()) and not args.force:
+        raise SystemExit(
+            f"Refusing to overwrite non-empty {out_dir} (committed splits live under tool_lm/data/). "
+            "Pass --force to overwrite or choose another --out-dir."
+        )
     manifest = generate_splits(
-        Path(args.out_dir),
+        out_dir,
         seed=args.seed,
         n_train=args.n_train,
         n_val=args.n_val,

@@ -2,7 +2,7 @@
 
 Ultra-light, verifiable, from-scratch **decoder-only Transformer** (~1M–12M params) in pure PyTorch for **Agent P and RAT**.
 
-Maps short natural-language requests to **strict JSON tool calls** with **built-in honest abstention** (`missing_argument`, `ambiguous_request`, `unsupported_task`, `conflicting_instructions`).
+Maps short natural-language requests to one **strict JSON front-door decision** for RAT: `action ∈ {route, command, abstain}` plus `tier`, `lane`, `command` (30 slash commands) and `reason`, with **honest abstention** (`missing_argument`, `ambiguous_request`, `unsupported_task`, `needs_cloud_tools`).
 
 ## Research Tracks (2-Minute Map)
 
@@ -25,29 +25,57 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
 ## Layout
 
 - `tool_lm/` — primary package:
-  - `tool_lm/data/schema.py` — 5 typed tools + `abstain`, canonical JSON, strict validator.
+  - `tool_lm/data/schema.py` — decision schema (`route` / `command` / `abstain`), canonical JSON, strict validator.
   - `tool_lm/data/generate.py` — deterministic synthetic dataset generator with zero train/OOD leakage.
-  - `tool_lm/model/tokenizer.py` — character-level tokenizer (swappable for BPE).
+  - `tool_lm/data/splits_v3/` — committed default splits (reproduced byte-exactly by the generator; checked by a test). `splits/` (v1) and `splits_v2/` are frozen for older runs.
+  - `tool_lm/model/tokenizer.py` — character-level tokenizer: printable ASCII + Vietnamese letters (NFC), swappable for BPE.
   - `tool_lm/model/transformer.py` — RMSNorm + RoPE + causal SDPA + SwiGLU (`tiny`, `small`, `medium`).
   - `tool_lm/train.py` — minimal training loop with prompt loss masking, warmup/cosine, checkpointing.
   - `tool_lm/eval.py` — 9-metric evaluation harness + categorized `failures.jsonl`.
-  - `tool_lm/generate.py` — greedy/sampling inference + optional `--constrain-json` + interactive CLI.
+  - `tool_lm/generate.py` — greedy/sampling inference, optional `--constrain-json` (decodes only schema-valid decisions), interactive CLI.
   - `tool_lm/tests/` — unit tests for tokenizer, schema, dataset, model, and metrics.
   - `tool_lm/README.md` — exact commands to generate, test, train, and evaluate.
+- `tool_lm/loop/` — learn-from-corrections loop v0 (decode, stream, correctors, run, sweep, report).
 - `s5/` & `tests/test_s5_data.py` — $S_5$ state-tracking benchmark (first hard reasoning stress test).
 - `archive/h1_h7_20261221/` — archived legacy H1–H7 code, docs, papers, audits, and adapters (nothing deleted).
+
+## Learn-from-corrections loop (v0)
+
+`tool_lm/loop/` simulates a model that improves by working and being corrected, all offline on CPU:
+
+- Round 0: random init + a small stratified labelled seed (`--seed-size`, default 300).
+- Each round: a drifting work stream (generator, growing share of new-domain requests) is decoded with schema-constrained batched decoding; three simulated correctors label the log (C1 outcome signal, C2 noisy teacher with k-vote agreement, C3 human oracle with a decaying budget plus teacher audits); a short fine-tune with replay makes a candidate; a gate (anchor = `val` drop ≤ 1pp, recent externally-labelled holdout not worse) promotes it or rolls back. `test_id`/`test_ood` are report-only.
+- Modes: `loop`, `teacher_only`, `oracle`, `static`.
+- Gates: `--gate anchor` (v0 default) or `--gate work_mix`: candidate score = (1−w)·`val` + w·recent holdout, w = the round's new-domain share, with `val` allowed to drop at most `--anchor-floor-pp` (default 5); the recent holdout pools the last `--recent-window` rounds (default 3) and stays out of replay. Thresholds are untuned. Known bias in both gates: externally labelled items concentrate on the champion's own errors, so the recent holdout scores the champion low.
+
+```bash
+.venv/bin/python -m tool_lm.loop.run --out-dir runs/loop/demo --mode loop --seed 0
+.venv/bin/python -m tool_lm.loop.sweep --out-root runs/loop_v0 --workers 2 --threads 2   # main grid + seed-size ablation
+.venv/bin/python -m tool_lm.loop.report --out-root runs/loop_v0                          # curves.csv, summary.md, curves.tex
+```
+
+Correctors are simulated in v0 (ground truth is used only to simulate them and to score). A real local teacher (e.g. via Ollama) is planned for v1.
+
+## Setup
+
+```bash
+python -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+```
 
 ## Quick check
 
 ```bash
-.venv/bin/python -m pytest -q
-.venv/bin/python -m pytest tool_lm/tests -q
+.venv/bin/python -m pytest -q   # full suite: tests/ + tool_lm/tests/
 ```
 
 ## Quick start
 
+Train and eval read the committed `tool_lm/data/splits_v3` by default. Regenerating data writes to `runs/data/` (git-ignored) and refuses to overwrite a non-empty directory unless `--force` is given.
+
 ```bash
-.venv/bin/python -m tool_lm.data.generate --out-dir tool_lm/data/splits --seed 42
-.venv/bin/python -m tool_lm.train --data-dir tool_lm/data/splits --out-dir runs/tool_lm_small --preset small --batch-size 32 --epochs 8 --lr 6e-4 --mask-prompt true --seed 42
-.venv/bin/python -m tool_lm.eval --checkpoint runs/tool_lm_small/best.pt --data-dir tool_lm/data/splits --out-dir runs/tool_lm_small/eval --compare-constrained
+.venv/bin/python -m tool_lm.train --out-dir runs/tool_lm_small --preset small --batch-size 32 --epochs 8 --lr 6e-4 --mask-prompt true --seed 42
+.venv/bin/python -m tool_lm.eval --checkpoint runs/tool_lm_small/best.pt --out-dir runs/tool_lm_small/eval --compare-constrained
+# optional: regenerate data elsewhere, e.g. a bigger OOD test (pool supports up to 400)
+.venv/bin/python -m tool_lm.data.generate --out-dir runs/data_ood400 --n-test-ood 400
 ```

@@ -16,6 +16,7 @@ import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Dataset
 
+from tool_lm.data.generate import DEFAULT_DATA_DIR
 from tool_lm.generate import generate_one, select_device
 from tool_lm.metrics import compute_metrics
 from tool_lm.model.tokenizer import CharTokenizer
@@ -142,7 +143,7 @@ def _save_ckpt(path: Path, model: ToolTransformer, opt: torch.optim.Optimizer, t
 
 def main() -> None:
     p = argparse.ArgumentParser(description="Train tool_lm from scratch.")
-    p.add_argument("--data-dir", type=str, default="tool_lm/data/splits")
+    p.add_argument("--data-dir", type=str, default=DEFAULT_DATA_DIR)
     p.add_argument("--out-dir", type=str, required=True)
     p.add_argument("--preset", type=str, default="small", choices=["tiny", "small", "medium"])
     p.add_argument("--max-seq-len", type=int, default=256)

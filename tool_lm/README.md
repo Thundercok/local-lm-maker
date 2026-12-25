@@ -1,30 +1,26 @@
 # `tool_lm`
 
-Small, verifiable, tool-calling decoder-only Transformer built from scratch in pure PyTorch.
+Small, verifiable decoder-only Transformer (pure PyTorch) that maps a request to one RAT front-door decision.
 
-## 1. Run unit tests
+## 1. Run tests
 
 ```bash
-.venv/bin/python -m pytest tool_lm/tests -q
+.venv/bin/python -m pytest -q
 ```
 
-## 2. Generate datasets (zero train/OOD leakage)
+## 2. Data
+
+Committed default: `tool_lm/data/splits_v3` (seed 42). Regenerate to a scratch directory (never over committed data):
 
 ```bash
-.venv/bin/python -m tool_lm.data.generate --out-dir tool_lm/data/splits --seed 42
-```
-
-For the no-abstention ablation:
-
-```bash
-.venv/bin/python -m tool_lm.data.generate --out-dir tool_lm/data/splits_no_abstain --seed 42 --no-abstain
+.venv/bin/python -m tool_lm.data.generate --out-dir runs/data --seed 42
+.venv/bin/python -m tool_lm.data.generate --out-dir runs/data_no_abstain --seed 42 --no-abstain
 ```
 
 ## 3. Train (`small`, ~6M params)
 
 ```bash
 .venv/bin/python -m tool_lm.train \
-  --data-dir tool_lm/data/splits \
   --out-dir runs/tool_lm_small \
   --preset small \
   --batch-size 32 \
@@ -34,12 +30,13 @@ For the no-abstention ablation:
   --seed 42
 ```
 
-## 4. Evaluate (raw greedy vs optional `--constrain-json`)
+## 4. Evaluate (raw greedy vs `--constrain-json`)
+
+`--constrain-json` restricts decoding to the finite set of schema-valid canonical decisions, so every completed output parses and validates. Gates are measured on raw output.
 
 ```bash
 .venv/bin/python -m tool_lm.eval \
   --checkpoint runs/tool_lm_small/best.pt \
-  --data-dir tool_lm/data/splits \
   --out-dir runs/tool_lm_small/eval \
   --compare-constrained
 ```
@@ -47,6 +44,8 @@ For the no-abstention ablation:
 ## 5. Interactive or single-prompt generation
 
 ```bash
-.venv/bin/python -m tool_lm.generate --checkpoint runs/tool_lm_small/best.pt --prompt "open src/main.py lines 1 to 20"
+.venv/bin/python -m tool_lm.generate --checkpoint runs/tool_lm_small/best.pt --prompt "show diff" --constrain-json
 .venv/bin/python -m tool_lm.generate --checkpoint runs/tool_lm_small/best.pt
 ```
+
+Prompts longer than the context are cut at the end of the request text; `<sep>` and room for a full decision are always kept.
