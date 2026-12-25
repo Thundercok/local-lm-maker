@@ -44,11 +44,11 @@ COMMANDS: dict[str, str] = {
 
 OTHER: dict[str, str] = {
     "route_local": "chat that needs no repo: hi, hello, thanks, explain a concept, difference between two concepts, a regex, translate a phrase",
-    "route_cheap": "tiny edit or read of ONE named file: fix typo/spelling/whitespace, add a docstring or comment, remove an unused import, lint, format, read or show the file",
-    "route_routine": "normal coding task on a named file or module: add tests, fix a failing test, handle empty input, add validation or error logging, run pytest on a named file, patch a bug in one module, wire one module into a file",
-    "route_complex": "large or risky work: refactor across the repo, debug a race condition, design architecture, root cause of a crash, migrate to async or a new interface, security audit, optimize memory, investigate a slowdown",
-    "abstain:missing_argument": "a coding action that does not say WHICH file (e.g. 'edit the file', 'rename that file', 'open')",
-    "abstain:ambiguous_request": "vague about WHAT to change (e.g. 'fix it', 'improve the earlier change', 'clean up the slow part')",
+    "route_cheap": "tiny edit or read of ONE named file: fix typo/spelling/whitespace, trim trailing spaces, add a docstring or comment, remove an unused or dead import, lint, format, read or show the file. These stay route_cheap, never route_routine",
+    "route_routine": "ordinary coding work scoped to ONE named file or ONE named module: add tests, fix a failing test, handle empty input, add validation or error logging, run pytest on a named file, patch a bug (even a timeout bug) in one module, wire one module into a file. The verb does not matter if the work stays in that one file or module and is bigger than a tiny edit",
+    "route_complex": "large, cross-cutting or risky work: refactor across the repo, debug a race condition or deadlock, design or redesign architecture, root cause of a crash, migrate to async or a new interface, security audit, optimize memory across files, investigate a slowdown. Needs one of these kinds of work, not just a named module",
+    "abstain:missing_argument": "a coding action on a thing named only with a generic noun (the file, that file, the module, a test, the script, the config, that handler) or with nothing at all, so we do not know WHICH one (e.g. 'edit the file', 'run pytest on a test', 'open'). The action itself is clear",
+    "abstain:ambiguous_request": "vague about WHAT to change: a vague verb with a pronoun or vague phrase instead of a file name (it, that, this, the thing, the broken part, the earlier change, everything here), e.g. 'fix it', 'improve the earlier change', 'clean up the slow part'",
     "abstain:unsupported_task": "not a coding-assistant task: book flights, order food, send email, buy things, call someone, reminders, music",
     "abstain:needs_cloud_tools": "needs the internet or live systems: search the web, deploy, live logs or alerts, production database, browser tests, rotate secrets, download from the internet",
 }
@@ -98,7 +98,8 @@ def spec_text() -> str:
         "",
         "Rules: a request naming a specific file or module is never missing_argument. "
         "A request that only says 'the file', 'the script', 'that handler', 'something' or 'this one' instead of a name is missing_argument, even if its verb is open, check, lint, allow or pin. "
-        "route_complex is only for large, cross-cutting or risky work; one module or file is route_routine. "
+        "route_complex is only for large, cross-cutting or risky work; ordinary work in one named module or file is route_routine. "
+        "Generic noun (the file, the module) -> missing_argument; pronoun or vague phrase (it, that, the thing) -> ambiguous_request. "
         "Prefer a slash-command label when the request asks for that built-in action. "
         "Answer with the label only.",
     ]

@@ -35,7 +35,10 @@ def parse_label(text: str) -> str | None:
     return None
 
 
-def fewshot(train_path: Path, per_label: int, seed: int) -> str:
+BOUNDARY = ("route_cheap", "route_routine", "route_complex", "abstain:missing_argument", "abstain:ambiguous_request")
+
+
+def fewshot(train_path: Path, per_label: int, seed: int, boundary_k: int = 0) -> str:
     rows = [json.loads(l) for l in train_path.open() if l.strip()]
     by: dict[str, list[str]] = defaultdict(list)
     for r in rows:
@@ -44,20 +47,22 @@ def fewshot(train_path: Path, per_label: int, seed: int) -> str:
     rng = random.Random(seed)
     lines = ["", "Examples:"]
     for lab in LABELS:
-        for x in rng.sample(by[lab], min(per_label, len(by[lab]))):
+        k = max(per_label, boundary_k) if lab in BOUNDARY else per_label
+        for x in rng.sample(by[lab], min(k, len(by[lab]))):
             lines.append(f"{x}  -> {lab}")
     return "\n".join(lines)
 
 
 class Labeler:
-    def __init__(self, teacher: str, train_path: Path, per_label: int = 2, seed: int = 42) -> None:
+    def __init__(self, teacher: str, train_path: Path, per_label: int = 2, seed: int = 42,
+                 spec: str | None = None, boundary_k: int = 0) -> None:
         import mlx.core as mx
         from mlx_lm import load
         from mlx_lm.models.cache import make_prompt_cache
 
         self.mx = mx
         self.model, self.tok = load(teacher)
-        self.system = spec_text() + "\n" + fewshot(train_path, per_label, seed)
+        self.system = (spec or spec_text()) + "\n" + fewshot(train_path, per_label, seed, boundary_k)
         a, b = self._encode("aaaa"), self._encode("bbbb")
         n = 0
         while n < min(len(a), len(b)) and a[n] == b[n]:
@@ -101,12 +106,15 @@ def main() -> None:
     ap.add_argument("--per-label", type=int, default=2)
     ap.add_argument("--batch", type=int, default=4)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--spec-file", default=None, help="spec text to use instead of spec.py's current spec_text()")
+    ap.add_argument("--boundary-k", type=int, default=0, help="train examples per boundary label (cheap/routine/complex/missing/ambiguous)")
     args = ap.parse_args()
 
     rows: list[dict[str, Any]] = [json.loads(l) for l in Path(args.inp).open() if l.strip()]
     if args.limit:
         rows = rows[: args.limit]
-    lab = Labeler(args.teacher, Path(args.train), args.per_label)
+    spec = Path(args.spec_file).read_text().rstrip("\n") if args.spec_file else None
+    lab = Labeler(args.teacher, Path(args.train), args.per_label, spec=spec, boundary_k=args.boundary_k)
     print(f"prefix tokens: {len(lab.prefix)}", flush=True)
     t0 = time.time()
     out_rows = []
@@ -129,7 +137,8 @@ def main() -> None:
             f.write(json.dumps(o, ensure_ascii=True) + "\n")
     stats: dict[str, Any] = {"n": len(out_rows), "unparsed": sum(o["teacher_label"] is None for o in out_rows),
                              "seconds": round(time.time() - t0, 1), "prefix_tokens": len(lab.prefix),
-                             "suffix_prompt_tokens": lab.prompt_tokens, "gen_tokens": lab.gen_tokens, "teacher": args.teacher}
+                             "suffix_prompt_tokens": lab.prompt_tokens, "gen_tokens": lab.gen_tokens, "teacher": args.teacher,
+                             "spec_file": args.spec_file, "boundary_k": args.boundary_k, "per_label": args.per_label}
     gold = [o for o in out_rows if "gold_label" in o]
     if gold:
         stats["accuracy_pct"] = round(100 * sum(o["teacher_label"] == o["gold_label"] for o in gold) / len(gold), 2)
