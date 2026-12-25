@@ -38,6 +38,7 @@ def main() -> None:
     ap.add_argument("--max-rounds", type=int, default=8)
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--exclude", action="append", default=[], help="jsonl of earlier pools; their inputs are not repeated")
     args = ap.parse_args()
 
     import mlx.core as mx
@@ -49,6 +50,8 @@ def main() -> None:
     load = lambda s: [json.loads(l) for l in (data / f"{s}.jsonl").open() if l.strip()]
     train = load("train")
     taken = {r["input"].strip().lower() for s in ("train", "val", "test_id", "test_ood") for r in load(s)}
+    for f in args.exclude:
+        taken |= {json.loads(l)["input"].strip().lower() for l in Path(f).open() if l.strip()}
     by: dict[str, list[str]] = defaultdict(list)
     for r in train:
         if not r["input"].startswith("/"):
