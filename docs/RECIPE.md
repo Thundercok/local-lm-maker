@@ -64,7 +64,7 @@ Label budget (stage 11, held-out v2, mean of 3 draws):
 - **30 human labels + rewrites ≈ 90 human labels alone** (73.83 vs 74.00; no draw differs, p ≥ 0.51).
 - 60 + rewrites beat 90 alone (+4.8, p < 0.01 in 2 of 3 draws).
 - Neither curve has flattened at 90.
-- Figure: `runs/distill_s11_replicate/budget_curve.png`.
+![Label budget curve](distill_budget_curve.png)
 
 ## Levers that failed
 
