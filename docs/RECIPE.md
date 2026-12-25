@@ -18,6 +18,7 @@ Evidence: stages 1–11. Code: [`tool_lm/distill/`](../tool_lm/distill/). Each s
 7. **Train the student** on seed + step-2 paraphrases + step-3 pool + human items + their rewrites. Pick the weight decay on val only.
 8. **Before scoring, freeze a template-disjoint test** (new names, new leading verbs, sha256). Score it once per arm, pair against the previous recipe with McNemar, and report the raw numbers.
 9. **Look at the errors by kind, label ~20 more items for the weakest kind, rewrite them (step 6), retrain.** Check the result on a new frozen test (step 8).
+10. **On real traffic, use logged outcomes as labels instead of a human.** A turn whose agent changed files is repo work, and the size of the diff gives the tier. An explicit slash command is its own label. Freeze the sample (sha256) before scoring. Measure with these labels before you trust any synthetic test: here they show a large gap (stage 12, below).
 
 ## Cost (one M1 16 GB laptop)
 
@@ -75,11 +76,30 @@ Label budget (stage 11, held-out v2, mean of 3 draws):
 | Uncertainty selection of what to label | unc90 = a0 (78.33), rnd90 80.0, hand-written 90 82.5 on held-out v1 (stage 8); in stage 3 uncertainty ≈ random (+0.7–1.0 at small k, within noise) | Picks cluster on a few templates of a pool the student already gets 92% right; variety at the boundary matters more than student doubt. |
 | More teacher-labelled pool data past ~1,500 | old test_ood 73 → 74 for 3× data (stage 4) | The student copies the teacher, so it stops at the teacher's own boundary errors. |
 
+## Real traffic (automatic signals)
+
+Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was scored once. The labels are proxies only: no human labelled anything.
+
+| Signal | n | `a0` (no human labels) | `final` (recipe) | Teacher | `final` vs `a0` |
+|---|---|---|---|---|---|
+| Agent changed files: routed to repo | 35 | 17.1 | 20.0 | 20.0 | 1/0, p = 1.0 |
+| Agent changed files: exact tier | 35 | 11.4 | 14.3 | 11.4 | 1/0, p = 1.0 |
+| Same, all 1,161 eligible prompts: repo | 275 | 22.6 | 32.0 | | 29/3, p = 2.6e-6 |
+| Explicit slash commands (5 not in train) | 22 | 90.9 | 86.4 | | 0/1, p = 1.0 |
+| Agreement with teacher majority (≥ 4/5 samples) | 127 | 33.9 | 34.6 | | 5/4, p = 1.0 |
+| Coverage at the val-chosen τ (the rest escalated) | 150 | 6.0% | 8.0% | | |
+| Agreement on covered prompts | 9 / 11 | 33.3 | 36.4 | | |
+
+- The diff signal labels 23% of the frozen 150 (35 prompts). 106 had no diff, which does not mean "not repo work".
+- On the 1,161-prompt pool, `final` predicts repo more often: 293 prompts against 210 for `a0`. In both cases about 30% of those turns produced a diff. The gain there is a shift toward predicting repo, not better precision.
+- On val, τ sends 5% of prompts to escalation; on real traffic it sends 92–94%. The prompts it keeps agree with the teacher no more often than the ones it escalates.
+- `final`'s agreement with the teacher is lowest on offered options (2/18) and long prompts (21/55). Offered options make up 52% of eligible traffic but were capped at 25 of 150 in the sample.
+
 ## Caveats
 
 - **The annotator was simulated.** Every "human" label (the boundary set, the top-up, all tests) was written by Claude Code following the generator's rules. Real annotators will disagree with each other and with the rules some of the time, and cost more than the "≈ 1 h per 90" estimate.
 - **The tests were written by the same process as the labels.** Held-out v1/v2/v3 are template-disjoint, use new names and verbs, and were frozen before scoring. But the same agent, with the same idea of each boundary, wrote both the training items and the test items. Shared blind spots would not show up.
-- **There is no real traffic.** All requests are synthetic and generator-style. The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. Only the paired differences are evidence.
+- **Steps 1–9 use synthetic requests only.** The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. The real-traffic check (stage 12) uses proxy labels only, and it finds that the synthetic gains do not transfer.
 - **Held-out v2 has been scored many times** (stages 9, 10 and about 35 arms in stage 11), and the final arm's rewrite choice was made on it. Only held-out v3 (80 items, frozen before use, scored once per arm) is clean, and it is small: it cannot show the top-up's separate effect (p = 0.45).
 - The boundary set was designed after looking at the fresh-test errors (stage 6). The later tests were not, but the kinds of work they cover are the same.
 - One student family (linear n-gram) and one teacher (Qwen3-8B-4bit). Amplification costs about 1 regression item in 40 on held-out v2 (not significant; not seen on v3).
@@ -87,5 +107,5 @@ Label budget (stage 11, held-out v2, mean of 3 draws):
 
 ## Reproduce
 
-Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage11.py`, `stage10_para.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
+Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage12.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
 The final student is the `final` arm of `python -m tool_lm.distill.stage11 final --rewrites pooled4`.
