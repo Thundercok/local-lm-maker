@@ -88,3 +88,15 @@ def test_val_hard_disjoint_and_generator_unchanged():
         assert not set(pool["vhard"]) & (set(pool["test"]) | set(pool["train"]) | set(pool["val"]))
     fw = lambda rs: {S.first_word(r["input"]) for r in rs}
     assert fw(vh) & fw(d["test"]) <= {"on", "tomorrow", "today"} | set(S.DAYS)
+
+
+def test_stage19_nested_pool_and_arm_sizes():
+    from tool_lm.distill import stage19 as B
+
+    assert B.arm_sizes(5000) == [0, 170, 335, 670, 1340, 2680]
+    assert B.arm_sizes(2500) == [0, 170, 335, 670, 1340, 2500]
+    old = [{"input": f"o{i}"} for i in range(30)]
+    new = [{"input": f"n{i}"} for i in range(20)]
+    p1, p2 = B.ordered_pool(old, new), B.ordered_pool(old, new)
+    assert p1 == p2 and len(p1) == 50 and {r["pool"] for r in p1} == {"s16", "s19"}
+    assert {r["input"] for r in p1} == {r["input"] for r in old + new}

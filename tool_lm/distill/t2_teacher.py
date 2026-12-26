@@ -41,8 +41,12 @@ def add_cost(key: str, secs: float) -> None:
     p.write_text(json.dumps(c, indent=2))
 
 
+EXTRA_HELD: list[Path] = []  # stage 19: also keep val_hard out of teacher data
+PRIOR: set[str] = set()  # stage 19: inputs of an earlier teacher pool, never repeated
+
+
 def held_out() -> set[str]:
-    return {r["input"].strip().lower() for p in (DATA / "val.jsonl", TEST, DATA / "boundary.jsonl") for r in rows(p)}
+    return {r["input"].strip().lower() for p in (DATA / "val.jsonl", TEST, DATA / "boundary.jsonl", *EXTRA_HELD) for r in rows(p)}
 
 
 def specifics(text: str) -> set[str]:
@@ -188,7 +192,7 @@ def _para_job(name: str, sources: list[dict], k: int, batch: int, temp: float, s
     held = held_out()
     prog, done = resumable(name)
     outp, rejp = TD / outname, TD / f"{name}_rejects.jsonl"
-    seen = {r["input"].lower() for r in rows(DATA / "train.jsonl")} | {r["input"].lower() for r in (rows(outp) if outp.exists() else [])}
+    seen = {r["input"].lower() for r in rows(DATA / "train.jsonl")} | {r["input"].lower() for r in (rows(outp) if outp.exists() else [])} | PRIOR
     todo = [r for r in sources if r["input"] not in done]
     for i in range(0, len(todo), batch):
         ch, t0 = todo[i:i + batch], time.time()
@@ -218,10 +222,10 @@ def _para_job(name: str, sources: list[dict], k: int, batch: int, temp: float, s
         print(f"{name} {i + len(ch)}/{len(todo)} +{len(kept)}", flush=True)
 
 
-def job_para(n_sources: int, batch: int, seed: int) -> None:
+def job_para(n_sources: int, batch: int, seed: int, offset: int = 0, shuffle_seed: int | None = None) -> None:
     src = rows(DATA / "train.jsonl")
-    random.Random(seed).shuffle(src)
-    _para_job("para", src[:n_sources], 6, batch, 0.8, seed, "", "para.jsonl")
+    random.Random(seed if shuffle_seed is None else shuffle_seed).shuffle(src)
+    _para_job("para", src[offset:offset + n_sources], 6, batch, 0.8, seed, "", "para.jsonl")
 
 
 def job_rewrites(batch: int, seed: int) -> None:
@@ -247,14 +251,14 @@ NEW_SYS = ("You write realistic requests that users type to a local desktop assi
            "wants to {desc}. Use varied wording and concrete, varied names. Output one request per line, no numbering, no quotes, nothing else.")
 
 
-def job_new(per_kind_prompts: int, batch: int, seed: int) -> None:
+def job_new(per_kind_prompts: int, batch: int, seed: int, offset: int = 0) -> None:
     t = Teacher(seed)
     held = held_out()
     gp, done = resumable("new_gen")
     candp = TD / "new_candidates.jsonl"
-    jobs = [f"{kind}#{j}" for kind in NEW_DESC for j in range(per_kind_prompts)]
+    jobs = [f"{kind}#{j}" for kind in NEW_DESC for j in range(offset, offset + per_kind_prompts)]
     todo = [j for j in jobs if j not in done]
-    seen = {r["input"].lower() for r in rows(DATA / "train.jsonl")} | {r["input"].lower() for r in (rows(candp) if candp.exists() else [])}
+    seen = {r["input"].lower() for r in rows(DATA / "train.jsonl")} | {r["input"].lower() for r in (rows(candp) if candp.exists() else [])} | PRIOR
     for i in range(0, len(todo), batch):
         ch, t0 = todo[i:i + batch], time.time()
         texts = t.gen([t.chat(NEW_SYS.format(k=8, desc=NEW_DESC[j.split("#")[0]]), f"Batch {j.split('#')[1]}: write 8 requests.") for j in ch], 260, 0.9)
@@ -312,11 +316,23 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--n-sources", type=int, default=220)
     ap.add_argument("--per-kind", type=int, default=7, help="generation prompts per kind for `new` (8 requests each)")
+    ap.add_argument("--out-dir", type=Path, default=None, help="write teacher files here instead of the stage 16 folder")
+    ap.add_argument("--offset", type=int, default=0, help="para: skip this many shuffled sources; new: first prompt index")
+    ap.add_argument("--shuffle-seed", type=int, default=None, help="para: source shuffle seed (default: --seed)")
+    ap.add_argument("--prior-dir", type=Path, default=None, help="earlier teacher folder whose inputs must not repeat")
+    ap.add_argument("--extra-held", type=Path, action="append", default=[], help="more held-out files (e.g. val_hard)")
     a = ap.parse_args()
     assert a.batch <= 8, "batch <= 8 on the 16 GB M1"
+    global TD
+    if a.out_dir is not None:
+        TD = a.out_dir
+    EXTRA_HELD.extend(a.extra_held)
+    if a.prior_dir is not None:
+        PRIOR.update(r["input"].lower() for f in ("para.jsonl", "new_candidates.jsonl", "rewrites.jsonl") if (a.prior_dir / f).exists() for r in rows(a.prior_dir / f))
     TD.mkdir(parents=True, exist_ok=True)
-    {"val": lambda: job_val(a.batch, a.seed), "test": lambda: job_val(a.batch, a.seed, "test"), "para": lambda: job_para(a.n_sources, a.batch, a.seed),
-     "new": lambda: job_new(a.per_kind, a.batch, a.seed), "rewrites": lambda: job_rewrites(a.batch, a.seed)}[a.job]()
+    {"val": lambda: job_val(a.batch, a.seed), "test": lambda: job_val(a.batch, a.seed, "test"),
+     "para": lambda: job_para(a.n_sources, a.batch, a.seed, a.offset, a.shuffle_seed),
+     "new": lambda: job_new(a.per_kind, a.batch, a.seed, a.offset), "rewrites": lambda: job_rewrites(a.batch, a.seed)}[a.job]()
 
 
 if __name__ == "__main__":
