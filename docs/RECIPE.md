@@ -127,6 +127,17 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 - The 3-class size target (none/small/large): 80.2 accuracy vs 80.6 for majority.
 - **Not added to the recipe yet.** The logged target gives a usable ranking score (AUROC 0.75), but not a classifier that beats the majority rule.
 
+**A cost-based threshold on the edit score (stage 15).** Thresholds were chosen on val to catch about 70% of edits; no model was refit. This was the second use of the stage-14 test.
+
+| Score | Flags | Recall | Precision |
+|---|---|---|---|
+| Linear student, prompt + context | 47.1% | 74.5 | 30.7 |
+| Stage-11 `final`, mapped | 73.0% | 76.5 | 20.3 |
+| Keyword rule (fixed) | 60.8% | 70.6 | 22.5 |
+
+- Precision gain over `final`: +10.3 points, 95% CI +5.6 to +15.8. That is about a third fewer flags for the same recall.
+- Lift over the 19.4% base rate is only 1.6×. Use it as a cheap pre-filter, such as warming up an edit-capable agent, not as the route.
+
 ## Caveats
 
 - **The annotator was simulated.** Every "human" label (the boundary set, the top-up, all tests) was written by Claude Code following the generator's rules. Real annotators will disagree with each other and with the rules some of the time, and cost more than the "≈ 1 h per 90" estimate.
@@ -139,5 +150,5 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 
 ## Reproduce
 
-Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage14.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
+Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage15.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
 The final student is the `final` arm of `python -m tool_lm.distill.stage11 final --rewrites pooled4`.
