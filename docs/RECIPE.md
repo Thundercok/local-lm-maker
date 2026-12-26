@@ -18,7 +18,7 @@ Evidence: stages 1–11. Code: [`tool_lm/distill/`](../tool_lm/distill/). Each s
 7. **Train the student** on seed + step-2 paraphrases + step-3 pool + human items + their rewrites. Pick the weight decay on val only.
 8. **Before scoring, freeze a template-disjoint test** (new names, new leading verbs, sha256). Score it once per arm, pair against the previous recipe with McNemar, and report the raw numbers.
 9. **Look at the errors by kind, label ~20 more items for the weakest kind, rewrite them (step 6), retrain.** Check the result on a new frozen test (step 8).
-10. **On real traffic, use logged outcomes as labels instead of a human.** A turn whose agent changed files is repo work, and the size of the diff gives the tier. An explicit slash command is its own label. Freeze the sample (sha256) before scoring. Measure with these labels before you trust any synthetic test: here they show a large gap (stage 12, below).
+10. **On real traffic, use logged outcomes as labels instead of a human.** A turn whose agent changed files is repo work, and the size of the diff gives the tier. An explicit slash command is its own label. Freeze the sample (sha256) before scoring. Measure with these labels before you trust any synthetic test: here they show a large gap (stage 12, below). Do not yet train on them in place of the generator. Here outcomes label only about a quarter of prompts, and filling the rest with teacher votes did not beat the recipe (stage 13, below).
 
 ## Cost (one M1 16 GB laptop)
 
@@ -95,11 +95,27 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 - On val, τ sends 5% of prompts to escalation; on real traffic it sends 92–94%. The prompts it keeps agree with the teacher no more often than the ones it escalates.
 - `final`'s agreement with the teacher is lowest on offered options (2/18) and long prompts (21/55). Offered options make up 52% of eligible traffic but were capped at 25 of 150 in the sample.
 
+**Training on real traffic (stage 13).** 1,403 real prompts were split by time into train 872, val 128 and test 281 (frozen before any fit). Labels came from slash commands, diffs and escalations first, then from teacher votes (≥ 4/5) where no outcome existed. Offered-option replies (53.7% of prompts) were routed by a rule and kept out of the students.
+
+| Arm, 128 labelled test items | Train rows | Exact | Repo recall (29) | Agrees with teacher (99) | Exact vs `final` |
+|---|---|---|---|---|---|
+| `a0` | 11,372 | 25.0 | 10.3 | 31.3 | 3/3, p = 1.0 |
+| `final` | 13,722 | 25.0 | 13.8 | 31.3 | n/a |
+| `real` (real only) | 348 | 28.1 | 3.4 | 36.4 | 22/18, p = 0.64 |
+| `real_syn` (final data + real) | 14,070 | 27.3 | 10.3 | 34.3 | 8/5, p = 0.58 |
+
+- The two label sources agree on only 22.1% of the 104 items that have both. On repo work identified by a diff, the teacher says repo only 16.9% of the time.
+- Training labels were 76% teacher labels, so `real` learns the teacher's blind spot and almost never predicts repo.
+- No arm reaches 90% accuracy on covered real-val items at any threshold; `a0` and `final` cover 2.3% and 1.6% of test at 0% accuracy.
+- The test has 0 slash items, because all slash inputs come before the test period. Escalation notes appear only in test.
+- With 5 prompts over 200 characters, the truncation effect cannot be measured.
+- **The recipe keeps the generator:** `real` does not win.
+
 ## Caveats
 
 - **The annotator was simulated.** Every "human" label (the boundary set, the top-up, all tests) was written by Claude Code following the generator's rules. Real annotators will disagree with each other and with the rules some of the time, and cost more than the "≈ 1 h per 90" estimate.
 - **The tests were written by the same process as the labels.** Held-out v1/v2/v3 are template-disjoint, use new names and verbs, and were frozen before scoring. But the same agent, with the same idea of each boundary, wrote both the training items and the test items. Shared blind spots would not show up.
-- **Steps 1–9 use synthetic requests only.** The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. The real-traffic check (stage 12) uses proxy labels only, and it finds that the synthetic gains do not transfer.
+- **Steps 1–9 use synthetic requests only.** The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. The real-traffic check (stages 12–13) uses proxy labels only. It finds that the synthetic gains do not transfer, and that training on automatic real labels does not fix this.
 - **Held-out v2 has been scored many times** (stages 9, 10 and about 35 arms in stage 11), and the final arm's rewrite choice was made on it. Only held-out v3 (80 items, frozen before use, scored once per arm) is clean, and it is small: it cannot show the top-up's separate effect (p = 0.45).
 - The boundary set was designed after looking at the fresh-test errors (stage 6). The later tests were not, but the kinds of work they cover are the same.
 - One student family (linear n-gram) and one teacher (Qwen3-8B-4bit). Amplification costs about 1 regression item in 40 on held-out v2 (not significant; not seen on v3).
@@ -107,5 +123,5 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 
 ## Reproduce
 
-Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage12.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
+Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage13.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
 The final student is the `final` arm of `python -m tool_lm.distill.stage11 final --rewrites pooled4`.

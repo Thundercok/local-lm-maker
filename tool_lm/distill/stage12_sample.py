@@ -61,7 +61,7 @@ def corpus_keys() -> set[str]:
     return keys
 
 
-def collect(state_dir: Path, rat_repo: Path, reply_chars: int = 400) -> tuple[list[dict], list[dict], Counter, int]:
+def collect(state_dir: Path, rat_repo: Path, reply_chars: int = 400, exclude_v1: bool = True) -> tuple[list[dict], list[dict], Counter, int]:
     """Every eligible distinct prompt (filters, exclusions, redaction), in log order."""
     sys.path.insert(0, str(rat_repo))
     from rat.secret_guard import find_secrets, redact
@@ -86,7 +86,7 @@ def collect(state_dir: Path, rat_repo: Path, reply_chars: int = 400) -> tuple[li
             why["duplicate"] += 1
             continue
         seen.add(k)
-        if k in v1_keys or r["turn_id"] in v1_turns:
+        if exclude_v1 and (k in v1_keys or r["turn_id"] in v1_turns):
             why["in_real_v1_test"] += 1
             continue
         if k in corp:

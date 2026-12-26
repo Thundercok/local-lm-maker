@@ -48,3 +48,16 @@ def test_heldout3_and_topup_shapes():
     assert len(v3) == 80 and sum(r["part"] == "boundary" for r in v3) == 64
     assert len(top) == 20 and all(r["kind"] == "routine_file" for r in top)
     assert not {first_word(r["input"]) for r in top} & {first_word(r["input"]) for r in v3 if r["part"] == "boundary"}
+
+
+def test_stage13_outcome_labels_and_tau() -> None:
+    from tool_lm.distill.stage13 import outcome_label, pick_tau, tier_of
+
+    assert tier_of(1, 10) == "route_cheap" and tier_of(1, 11) == "route_routine" and tier_of(4, 1) == "route_complex"
+    base = {"source": "routing", "files": 0, "lines": 0, "escalated": False, "prompt": "x"}
+    assert outcome_label(base) == (None, "none")
+    assert outcome_label({**base, "escalated": True}) == ("route_routine", "escalated")
+    assert outcome_label({**base, "files": 1, "lines": 2, "escalated": True}) == ("route_routine", "diff")
+    assert outcome_label({**base, "source": "history", "prompt": "/log 5"}) == ("/log", "slash")
+    assert pick_tau([0.9, 0.8, 0.5, 0.4], [1, 1, 0, 1]) == 0.8
+    assert pick_tau([0.5], [0]) is None
