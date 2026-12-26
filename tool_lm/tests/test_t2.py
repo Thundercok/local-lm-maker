@@ -1,0 +1,90 @@
+import json
+
+from tool_lm.distill import t2_spec as S
+
+
+def test_generator_valid_aligned_and_template_disjoint():
+    d = S.generate(seed=42, n_train=600, n_val=100, n_test=150)
+    seen = set()
+    for split, rows in d.items():
+        for r in rows:
+            assert S.validate(r["target"]).valid_schema
+            o = json.loads(r["target"])
+            if o["tool"] != "abstain":
+                assert S.align(r["input"], o["args"]) is not None
+            assert r["input"].lower() not in seen
+            seen.add(r["input"].lower())
+    tr = {S.first_word(r["input"]) for r in d["train"]}
+    te = {S.first_word(r["input"]) for r in d["test"]}
+    assert tr & te <= {"on", "tomorrow", "today"} | set(S.DAYS) | {t for s in S.TIMES.values() for t in s}
+
+
+def test_value_pools_disjoint():
+    for pool in (S.STEMS, S.FOLDERS, S.QUERIES, S.TITLES, S.APPS, S.TEXTS):
+        assert not set(pool["train"]) & set(pool["test"])
+        assert not set(pool["val"]) & set(pool["test"])
+
+
+def test_validate_and_assemble():
+    assert S.validate('{"tool":"set_timer","args":{"minutes":5}}').valid_schema
+    assert not S.validate('{"tool":"set_timer","args":{"minutes":"5"}}').valid_schema
+    assert not S.validate('{"tool":"move_file","args":{"path":"a.pdf"}}').valid_schema
+    assert S.validate('{"tool":"move_file"').valid_json is False
+    text = "move budget.pdf to Taxes"
+    tags = S.align(text, {"path": "budget.pdf", "folder": "Taxes"})
+    assert S.assemble("move_file", S.decode_spans(text, tags)) == S.canon("move_file", {"path": "budget.pdf", "folder": "Taxes"})
+    t2 = "convert 3.5 km to miles"
+    sp = S.decode_spans(t2, S.align(t2, {"value": 3.5, "from_unit": "km", "to_unit": "miles"}))
+    assert json.loads(S.assemble("convert_units", sp))["args"]["value"] == 3.5
+
+
+def test_boundary_items_and_scoring():
+    from tool_lm.distill.stage16 import mcnemar, score
+
+    b = S.boundary_items()
+    assert len(b) == 30 and all(S.validate(r["target"]).valid_schema for r in b)
+    g = [S.canon("set_timer", {"minutes": 5, "label": "tea"}), S.abstain("out_of_scope")]
+    m, ex = score(g, [S.canon("set_timer", {"minutes": 5}), "not json"])
+    assert ex == [False, False] and m["tool_acc"] == 50.0 and m["per_slot"] == 50.0 and m["valid_json"] == 50.0
+    assert mcnemar([False] * 6, [True] * 6) == {"fixed": 6, "broken": 0, "p": 0.031}
+
+
+def test_teacher_guard():
+    from tool_lm.distill.t2_teacher import guard
+
+    src = {"input": "move it to Archive", "target": S.abstain("missing_argument")}
+    assert guard(src, "move it into Archive") is None
+    assert guard(src, "move budget.pdf to Archive") == "new_specific"
+    call = {"input": "set a timer for 10 minutes", "target": S.canon("set_timer", {"minutes": 10})}
+    assert guard(call, "start a 10 minute timer") is None
+    assert guard(call, "start a ten minute timer") == "lost_value"
+
+
+def test_span_student_copies_unseen_values():
+    from tool_lm.distill import t2_span as P
+
+    d = S.generate(seed=1, n_train=400, n_val=60, n_test=10)
+    st = P.SpanBiLSTM(seed=0, hid=32, epochs=4, patience=4).fit(d["train"], d["val"])
+    out = st.predict(["move zz_unseen.pdf to Qqfolder", "do the usual"])
+    assert all(S.validate(o).valid_json for o in out)
+    assert st.n_params() > 0 and P.latency_ms(st, ["open budget.pdf"], 1) > 0
+
+
+def test_rich_feats_window():
+    from tool_lm.distill.t2_span import rich_feats
+
+    f = rich_feats(["move", "a.pdf", "to", "Taxes"], 0)
+    assert "w+3:taxes" in f and "w-3:<pad>" in f
+
+
+def test_val_hard_disjoint_and_generator_unchanged():
+    d = S.generate(seed=42, n_train=300, n_val=50, n_test=100)
+    vh = S.generate_val_hard(seed=18, n=120, exclude={r["input"].lower() for s in d.values() for r in s})
+    assert all(S.validate(r["target"]).valid_schema for r in vh)
+    for D in (S.TPL, S.MISSING, S.OPT):
+        for v in D.values():
+            assert not set(v["vhard"]) & (set(v["test"]) | set(v["train"]))
+    for pool in (S.STEMS, S.FOLDERS, S.QUERIES, S.TITLES, S.APPS, S.TEXTS, S.TIMES):
+        assert not set(pool["vhard"]) & (set(pool["test"]) | set(pool["train"]) | set(pool["val"]))
+    fw = lambda rs: {S.first_word(r["input"]) for r in rs}
+    assert fw(vh) & fw(d["test"]) <= {"on", "tomorrow", "today"} | set(S.DAYS)

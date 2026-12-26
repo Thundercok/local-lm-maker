@@ -135,6 +135,51 @@ All labels in this section are automatic proxies. No human labelled anything, an
 | **As run (steps 1–9)** | **≈ 12,700 s ≈ 3.5 h** | **110 train + 280 test** |
 | Lean version | ≈ 6,700 s ≈ 1.9 h | 30 train + a test set |
 
+## Second task (stages 16–18, synthetic only)
+
+A tool call with argument slots: 10 tools, required and optional slots, and 3 abstain reasons (`tool_lm/distill/t2_spec.py`). Step 0 could not run: there are no Agent P tool-call logs on this machine. Test: 400 items, frozen (sha256) before training, with new verbs, templates and slot values. Student chosen on val: linear classifier + slot tagger, 77.67 exact, against 23.33 for the 1.3 M Transformer and 22.00 for the 6.0 M Transformer (raw greedy).
+
+| Arm (frozen test, 400) | Exact | Valid JSON | Tool acc | Arg exact (302) | Per-slot (505) | vs previous | Teacher GPU min |
+|---|---|---|---|---|---|---|---|
+| baseline | 32.50 | 100.0 | 51.50 | 34.11 | 50.10 | — | 0 |
+| + 983 paraphrases + 357 new requests | 25.00 | 100.0 | 50.50 | 19.21 | 34.46 | 23/53, p = 0.00076 | 57.8 |
+| + 30 rule-labelled boundary items | 25.50 | 100.0 | 51.50 | 18.21 | 33.86 | 7/5, p = 0.77 | 0 |
+| + 151 rewrites | 24.00 | 100.0 | 48.75 | 18.87 | 32.28 | 6/12, p = 0.24 | 2.2 |
+| teacher (Qwen3-8B, few-shot) | 87.25 | 100.0 | 91.00 | 94.04 | 97.82 | vs baseline 237/18 | 25.8 |
+
+- Final arm vs baseline: 24/58, p = 0.00022.
+- Teacher vs rules on val: 92.33; all 23 errors are abstain-boundary items.
+- Student / teacher on test: 37% (task 1: 93%).
+
+Details: `runs/distill_s16_task2/RESULTS.md`.
+
+**Copying student (stage 17).** The student is a char+word BiLSTM that copies slot values (2.53 M params, chosen on val: 98.33). It uses the same arms, teacher data and frozen test.
+
+| Arm (frozen test, 400) | Exact | Valid JSON | Tool acc | Arg exact | Per-slot | vs previous | vs stage-16 linear | CPU ms/request |
+|---|---|---|---|---|---|---|---|---|
+| baseline | 20.00 | 100.0 | 32.75 | 17.22 | 25.94 | — | 39/89, p = 1.2e-05 | 2.45 |
+| + teacher data | 59.75 | 100.0 | 73.50 | 58.61 | 65.74 | 174/15, p = 1.7e-35 | 153/14, p = 1.0e-30 | 2.85 |
+| + 30 boundary items | 59.25 | 100.0 | 65.50 | 59.27 | 65.15 | 38/40, p = 0.91 | 158/23, p = 5.8e-26 | 2.54 |
+| + 151 rewrites (early-stopped at epoch 3) | 49.50 | 100.0 | 65.25 | 49.01 | 64.16 | 32/71, p = 0.00015 | 123/21, p = 9.6e-19 | 2.44 |
+
+- Best arm / teacher: 59.75 / 87.25 = 68%.
+- Final arm vs baseline: 149/31, p = 1.1e-19.
+- Details: `runs/distill_s17_span/RESULTS.md`.
+
+**Template-disjoint selection set (stage 18).** Same student, with early stopping on `val_hard`: 300 items, new verbs, templates and values, frozen with sha256. Each arm was run with 3 seeds; the frozen test was scored once per run.
+
+| Arm (frozen test, 400) | Exact, mean ± sd [min–max] | Tool acc | Arg exact | Per-slot | Valid JSON | vs previous (pooled over 3 seeds) |
+|---|---|---|---|---|---|---|
+| baseline | 25.00 ± 1.41 [24.0–27.0] | 41.50 | 20.53 | 32.15 | 100.0 | — |
+| + teacher data | 58.42 ± 7.57 [47.75–64.5] | 66.25 | 57.39 | 59.60 | 100.0 | 463/62, p = 7e-77 (each seed p ≤ 1.3e-15) |
+| + 30 boundary items | 53.00 ± 3.61 [49.0–57.75] | 62.58 | 54.41 | 61.32 | 100.0 | 131/196, p = 0.00039 |
+| + 151 rewrites | 56.67 ± 3.68 [52.25–61.25] | 67.00 | 55.41 | 61.06 | 100.0 | 160/116, p = 0.0095 |
+
+- Correlation with test over 12 runs: val_hard r = 0.94, old val r = −0.43. On arm means: 0.995 vs −0.86.
+- Best arm mean / teacher: 58.42 / 87.25 = 67%.
+- Pooled p sums the discordant pairs over seeds that share the same test items.
+- Details: `runs/distill_s18_valhard/RESULTS.md`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.
