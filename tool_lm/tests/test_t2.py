@@ -100,3 +100,22 @@ def test_stage19_nested_pool_and_arm_sizes():
     p1, p2 = B.ordered_pool(old, new), B.ordered_pool(old, new)
     assert p1 == p2 and len(p1) == 50 and {r["pool"] for r in p1} == {"s16", "s19"}
     assert {r["input"] for r in p1} == {r["input"] for r in old + new}
+
+
+def test_stage20_vote_and_prob_average():
+    import torch
+
+    from tool_lm.distill import stage20 as E
+
+    a, b = S.canon("open_app", {"app": "Notes"}), S.abstain("missing_argument")
+    assert E.vote([a, b, a], [1, 0, 2]) == a
+    assert E.vote([a, b, "x"], [1, 0, 2]) == b  # no majority -> best val_hard seed
+    labels = list(S.LABELS)
+    tags = ["O"] + [f"{p}-{s}" for s in S.SLOTS for p in "BI"]
+    text = "open Notes"
+    n = len(S.tokens(text))
+    pc_good = torch.zeros(len(labels)); pc_good[labels.index("open_app")] = 0.6
+    pc_bad = torch.zeros(len(labels)); pc_bad[labels.index("abstain:missing_argument")] = 0.9
+    pt = torch.zeros(n, len(tags)); pt[0, 0] = 1; pt[1, tags.index("B-app")] = 1
+    # one confident wrong seed is outvoted by two moderately right ones
+    assert E.avg_decode(text, [(pc_good, pt), (pc_good, pt), (pc_bad, pt)], labels, tags) == a

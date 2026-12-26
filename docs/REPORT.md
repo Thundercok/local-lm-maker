@@ -199,6 +199,22 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Cost: 76.0 min new teacher GPU, 31.4 min student CPU for 18 runs. Plot: `docs/distill_t2_budget_curve.png`.
 - Details: `runs/distill_s19_t2budget/RESULTS.md`.
 
+**3-seed ensemble (stage 20).** The 18 stage 19 checkpoints reused; no teacher calls, no training. Method chosen on val_hard: majority vote over the 3 decoded JSON outputs (45.11) beat probability averaging (42.11). Frozen test scored once per arm.
+
+| n teacher | Ensemble exact | Single mean / best | % of teacher | Latency single / ens. (ms, shared CPU) |
+|---|---|---|---|---|
+| 0 | 28.75 | 25.00 / 27.0 | 33.0 | 7.6 / 36.7 |
+| 170 | 47.25 | 43.17 / 48.75 | 54.2 | 6.2 / 19.6 |
+| 335 | 56.25 | 49.67 / 52.0 | 64.5 | 5.3 / 13.7 |
+| 670 | 53.75 | 52.92 / 55.25 | 61.6 | 6.0 / 19.2 |
+| 1340 | 58.50 | 53.33 / 55.25 | 67.0 | 5.5 / 14.3 |
+| 2670 | 65.00 | 59.75 / 65.25 | 74.5 | 7.6 / 21.7 |
+
+- Of 18 ensemble-vs-seed McNemar tests, 10 favour the ensemble at p < 0.05; none favour the seed.
+- Ensemble @1340: 58.50, for 72.9 min (67.2 teacher GPU + 5.7 student CPU). Single @2670: 59.75 ± 4.83, for 136.2 min. Against the three 2670 seeds: p = 0.057 (ensemble better), 0.47, 0.008 (seed better).
+- Cost of the ensemble: 2.6–4.8× latency and 3× parameters.
+- Details: `runs/distill_s20_ensemble/RESULTS.md`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.
