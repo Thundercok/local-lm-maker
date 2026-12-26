@@ -61,3 +61,11 @@ def test_stage13_outcome_labels_and_tau() -> None:
     assert outcome_label({**base, "source": "history", "prompt": "/log 5"}) == ("/log", "slash")
     assert pick_tau([0.9, 0.8, 0.5, 0.4], [1, 1, 0, 1]) == 0.8
     assert pick_tau([0.5], [0]) is None
+
+
+def test_stage14_metrics_and_size() -> None:
+    from tool_lm.distill.stage14 import auroc, macro_f1, size_of
+
+    assert size_of(0, 0) == "none" and size_of(3, 99) == "small" and size_of(4, 1) == "large" and size_of(1, 100) == "large"
+    assert auroc([0.9, 0.8, 0.1], [1, 1, 0]) == 1.0 and auroc([0.5, 0.5], [1, 0]) == 0.5 and auroc([1.0], [1]) is None
+    assert macro_f1(["a", "a"], ["a", "b"]) == round(100 * (2 / 3 + 0) / 2, 2)

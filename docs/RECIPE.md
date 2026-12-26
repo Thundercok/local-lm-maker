@@ -111,11 +111,27 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 - With 5 prompts over 200 characters, the truncation effect cannot be measured.
 - **The recipe keeps the generator:** `real` does not win.
 
+**Predicting the logged outcome (stage 14).** The inputs are the same as stage 13 (same frozen test); only the target changed. The new target is whether the agent edited files, taken from logs only. Test: 263 prompts, 51 of them edits.
+
+| Model | Acc | Macro-F1 | AUROC (95% CI) |
+|---|---|---|---|
+| Always "no edit" | 80.6 | 44.6 | 0.50 |
+| Keyword rule | 47.1 | 45.0 | 0.56 |
+| Stage-11 `final`, mapped (repo → edit) | 64.6 | 52.2 | 0.58 |
+| Linear student, prompt only | 80.6 | 44.6 | 0.69 (0.61–0.77) |
+| Linear student, prompt + previous reply + offered flag | 80.2 | 62.4 | 0.75 (0.67–0.82) |
+
+- The best student vs always "no": 15/16, p = 1.0. It is no better on accuracy.
+- The best student vs the mapped `final`: 63/22, p = 9.8e-6.
+- The val-chosen threshold covers 52.9% of test at 90.6% accuracy, but always "no" is 91.4% accurate on those same prompts.
+- The 3-class size target (none/small/large): 80.2 accuracy vs 80.6 for majority.
+- **Not added to the recipe yet.** The logged target gives a usable ranking score (AUROC 0.75), but not a classifier that beats the majority rule.
+
 ## Caveats
 
 - **The annotator was simulated.** Every "human" label (the boundary set, the top-up, all tests) was written by Claude Code following the generator's rules. Real annotators will disagree with each other and with the rules some of the time, and cost more than the "≈ 1 h per 90" estimate.
 - **The tests were written by the same process as the labels.** Held-out v1/v2/v3 are template-disjoint, use new names and verbs, and were frozen before scoring. But the same agent, with the same idea of each boundary, wrote both the training items and the test items. Shared blind spots would not show up.
-- **Steps 1–9 use synthetic requests only.** The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. The real-traffic check (stages 12–13) uses proxy labels only. It finds that the synthetic gains do not transfer, and that training on automatic real labels does not fix this.
+- **Steps 1–9 use synthetic requests only.** The tests also use rare leading verbs on purpose, so the absolute levels (75–89%) are not estimates of production accuracy. The real-traffic check (stages 12–13) uses proxy labels only. It finds that the synthetic gains do not transfer, and that training on automatic real labels does not fix this. Predicting the logged edit outcome gives a ranking signal only (stage 14).
 - **Held-out v2 has been scored many times** (stages 9, 10 and about 35 arms in stage 11), and the final arm's rewrite choice was made on it. Only held-out v3 (80 items, frozen before use, scored once per arm) is clean, and it is small: it cannot show the top-up's separate effect (p = 0.45).
 - The boundary set was designed after looking at the fresh-test errors (stage 6). The later tests were not, but the kinds of work they cover are the same.
 - One student family (linear n-gram) and one teacher (Qwen3-8B-4bit). Amplification costs about 1 regression item in 40 on held-out v2 (not significant; not seen on v3).
@@ -123,5 +139,5 @@ Stage 12 used 150 real RAT prompts, frozen (sha256) before scoring. Each arm was
 
 ## Reproduce
 
-Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage13.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
+Code for every stage is in [`tool_lm/distill/`](../tool_lm/distill/) (`stage3.py` … `stage14.py`, `stage10_para.py`, `stage12_sample.py`, `heldout*.py`); each runs as `python -m tool_lm.distill.<name>` (`--help` lists its options). Per-stage `RESULTS.md` files and run outputs are written to the gitignored `runs/` folder, so they are not on GitHub.
 The final student is the `final` arm of `python -m tool_lm.distill.stage11 final --rewrites pooled4`.
