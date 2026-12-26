@@ -1,0 +1,151 @@
+# Distilling a small local specialist from a local teacher: a recipe and its limits on real traffic
+
+*tool-lm, distillation study, stages 1–14 (2026-12-24 → 12-26). Code: [`tool_lm/distill/`](../tool_lm/distill/). Per-stage `RESULTS.md` files and metrics stay in the git-ignored `runs/` folder; every number below is copied from them. Raw exact match unless stated.*
+
+## 1. Problem and goal
+
+A company wants its own small specialist model that is local, cheap and trained from scratch, without sending data to a cloud model. A large model can run locally as a teacher during training, but the deployed model must be tiny. **The deliverable is the method**: a recipe with costs and evidence for each step. The model trained here is only the test case.
+
+## 2. Setup
+
+| Item | Choice |
+|---|---|
+| Task | RAT router: one request → 1 of 38 JSON decisions (8 route/abstain + 30 slash commands), `tool_lm/distill/spec.py` |
+| Seed data | ~2,400 rule-generated training examples (`tool_lm/data/generate.py`, `splits_v2`) |
+| Teacher | Qwen3-8B-4bit via MLX, local. Used only in training (paraphrase, write, label, rewrite) |
+| Students | Stages 1–2: char Transformer, `tiny` preset, 1.29 M params. Stage 3 on: linear word/char n-gram softmax (`linear.py`), 1.8–2.5 M params, CPU |
+| Hardware | One Apple M1, 16 GB; one GPU job at a time |
+| "Human" labels | Written by Claude Code from the generator's rules, standing in for an annotator (see §6) |
+
+**Evaluation discipline:**
+- Tests are frozen with sha256 before scoring. Later tests are template- and verb-disjoint and use new names.
+- Every choice (weight decay, thresholds, which arm to report) is made on val.
+- Each frozen test is scored once per arm.
+- Arms are paired with an exact two-sided McNemar test (fixed/broken, p).
+- Raw numbers are always reported, with no constrained decoding.
+
+## 3. Results by stage
+
+### 3.1 What worked
+
+| Step | Test (n) | Before → after | Paired test (stage) |
+|---|---|---|---|
+| Teacher paraphrases (800 sources → 4,722, k = 6) | old test_ood (300) | 60.67 → 67.33 | 35/15, p = 0.0066 (3) |
+| Teacher-written, double-labelled requests (+1,439) | old test_ood | 67.33 → 73.33 | 25/7, p = 0.0021 (3) |
+| Same, scaled to 4,250 | old test_ood | 73.00 (1,500) → 74.00 (4,250); flat after ~1,500 | (4) |
+| Linear student instead of Transformer (same data) | old test_ood | 45.33 → 67.33 | seed 42 (1) |
+| 90 human boundary labels | held-out v2 (200) | 66.50 → 74.00 | 15/0, p = 6.1e-5 (9) |
+| Teacher rewrites of the 90 (1 pass, mean of 4 passes) | held-out v2 | 74.00 → 82.25 (81.0–83.0) | each p ≤ 0.0013 (11) |
+| 4 rewrite passes pooled + 20-item top-up | held-out v2 | 82.50 → 89.00 | 15/2, p = 0.0023 (11) |
+| **Full recipe vs plain 90 labels** | **held-out v3 (80, fresh)** | **75.00 → 87.50** | **12/2, p = 0.013** (11, primary) |
+| Full recipe vs no human labels | held-out v3 | 72.50 → 87.50 | 15/3, p = 0.0075 (11) |
+
+**The teacher's ceiling.** The student at 4,250 pool items reaches 74.0 on old test_ood, while the teacher labelling the same test reaches 79.67. The student is at 93% of the teacher, so more teacher-labelled data cannot pass the teacher's own boundary errors. That is why human labels at the boundary are the next lever (stage 4).
+
+**Label budget** (stage 11, held-out v2, mean of 3 draws):
+
+| Human labels | 15 | 30 | 45 | 60 | 90 |
+|---|---|---|---|---|---|
+| plain | 67.67 | 68.67 | 70.00 | 71.50 | 74.00 |
+| + teacher rewrites | 70.50 | **73.83** | 75.33 | **78.83** | 82.50 |
+
+30 labels + rewrites ≈ 90 labels alone (73.83 vs 74.00, p ≥ 0.51 in every draw). Neither curve has flattened at 90.
+
+![Teacher-data scaling](distill_scaling_curve.png)
+![Label budget](distill_budget_curve.png)
+
+**Final student:** 2,484,250 parameters, 0.10 ms per request on CPU, fitted in 29 s. Its output is always one of the 38 decisions: it is a classifier, not free generation.
+
+### 3.2 What failed
+
+| Lever | Result | Reason (one line) |
+|---|---|---|
+| Char Transformer student (1.29 M) | old test_ood 45.33 vs linear 67.33 on the same data (stage 1); 3-seed OOD 40.67–43.78, seed sd 8.08 (stage 2) | Too little data for a from-scratch sequence model; the n-gram classifier is stronger, stable and 0.1 ms. |
+| Uncertainty selection of what to label | Stage 3: within +0.7–1.0 of random at k = 50–200 (noise). Stage 8 held-out v1: unc90 78.33 = no labels; random 90 80.00; hand-written 90 82.50 | Picks cluster on a few templates the student already gets right; variety at the boundary matters more. |
+| Rewriting the label rules (spec v3) | Teacher val 94.00 → 91.33; fresh 84.67 → 82.67 (stage 5) | An 8B teacher's prior ("a named module is big work") beats written rules; fixing one boundary broke another. |
+| Teacher few-shot, 8 boundary examples per label | Fresh 84.67 → 84.67; routine 24 → 26 of 48 (stage 6) | Examples did not move the same prior. |
+| More teacher pool past ~1,500 | 73 → 74 for 3× the data (stage 4) | The student copies the teacher's boundary errors. |
+| Training on real traffic with automatic labels | Exact 28.1 (`real`) vs 25.0 (`final`), p = 0.64 (stage 13) | Outcome and teacher labels disagree (22% agreement), so the labels are noise. |
+| Outcome prediction as a classifier | 80.2 vs 80.6 for "always no", p = 1.0 (stage 14) | 19% positives; the signal is enough to rank but not to beat the majority rule. |
+
+![Selection vs random](distill_selection_curve.png)
+
+## 4. Real traffic (stages 12–14)
+
+All labels in this section are automatic proxies. No human labelled anything, and no prompt text appears here.
+
+**Stage 12: the stage-11 students on 150 real RAT prompts** (frozen, stratified):
+
+| Signal | n | `a0` | `final` | Teacher |
+|---|---|---|---|---|
+| Agent changed files → routed to repo | 35 | 17.1 | 20.0 | 20.0 |
+| Agreement with teacher majority (≥ 4/5 samples) | 127 | 33.9 | 34.6 | n/a |
+| Coverage at the val-chosen escalate threshold | 150 | 6.0% | 8.0% | n/a |
+
+- `final` vs `a0`: p = 1.0 on both paired comparisons.
+- On val the threshold escalates 5% of prompts; on real prompts it escalates 92–94%.
+
+**Stage 13: training on real traffic.** 1,403 prompts, split by time into train 872, val 128 and test 281 (frozen).
+- **The spec does not match reality.** On the 104 items with both labels, outcome labels and teacher labels agree on 22.1%. On repo work identified by a diff, the teacher says repo only 16.9% of the time.
+- Offered-option replies are 53.7% of prompts and have no target in the spec.
+
+| Arm (128 labelled test items) | Exact | Repo recall (29) | vs `final` |
+|---|---|---|---|
+| `final` | 25.0 | 13.8 | n/a |
+| `real` (real only) | 28.1 | 3.4 | 22/18, p = 0.64 |
+| `real_syn` | 27.3 | 10.3 | 8/5, p = 0.58 |
+
+**Stage 14: predict the logged outcome instead** (did the agent edit files?). Same inputs and test; only the target is new. Test: 263 prompts, 51 edits (19.4%).
+
+| Model | Acc | Macro-F1 | AUROC (95% CI) |
+|---|---|---|---|
+| Always "no edit" | 80.6 | 44.6 | 0.50 |
+| Keyword rule | 47.1 | 45.0 | 0.56 |
+| Stage-11 `final`, mapped repo → edit | 64.6 | 52.2 | 0.58 |
+| Linear, prompt only | 80.6 | 44.6 | 0.69 (0.61–0.77) |
+| Linear, prompt + previous reply + offered flag | 80.2 | 62.4 | **0.75 (0.67–0.82)** |
+
+- Best student vs "always no": 15/16, p = 1.0.
+- vs `final` mapped: 63/22, p = 9.8e-6.
+- **It ranks well but does not beat "always no"** on accuracy. The val-chosen threshold covers 52.9% at 90.6% accuracy, but "always no" is 91.4% accurate on those same prompts.
+
+## 5. The recipe
+
+0. **Go/no-go: check the target before distilling.** On a sample of real traffic, measure how often the teacher's labels agree with what your system logged (for example, the agent edited files, or the user typed a command). If agreement is low (here 22%), redefine the target from what the system logs, or the spec, before buying any data.
+1. **Write the label rules and ~2,400 seed examples.**
+2. **Teacher paraphrases** (k = 6 per source, label kept). Guards: names kept, none added, no test duplicates.
+3. **Teacher-written requests per label, labelled twice;** keep only those where both labels agree. Stop at ~1,500.
+4. **Measure the teacher against the rules on val, per label.** Do not fix its boundary errors with prompts or rule text.
+5. **Have a human label 30–90 items at those boundaries,** with varied names and contrast pairs.
+6. **Teacher rewrites each human item 6 ways** (a different main verb each time), keeping the human label. 1–4 passes.
+7. **Train the linear student;** choose weight decay on val.
+8. **Freeze a template-disjoint test (sha256);** score each arm once; McNemar against the previous recipe.
+9. **Label ~20 items for the weakest kind,** rewrite them and retrain; check on a new frozen test.
+
+| Step | Teacher GPU | Human labels |
+|---|---|---|
+| 0. Go/no-go on real logs | ~12 min per 150 prompts × 5 samples (stage 12: 697 s) | 0 |
+| 2. Paraphrases | 3,365 s (56 min) | 0 |
+| 3. New requests (~1,500 enough) | ≈ 40 min (6,764 s for 4,250) | 0 |
+| 4. Teacher vs rules on val | ~535 s | 0 |
+| 5. Boundary labels | 0 | 30–90 (≈ 1 h per 90) |
+| 6. Rewrites | 420–620 s per pass | 0 |
+| 7. Student fit | 0 (CPU, 25–30 s) | 0 |
+| 9. Top-up | 118 s | 20 |
+| **As run (steps 1–9)** | **≈ 12,700 s ≈ 3.5 h** | **110 train + 280 test** |
+| Lean version | ≈ 6,700 s ≈ 1.9 h | 30 train + a test set |
+
+## 6. Limitations
+
+- **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.
+- **Tests written by the same process as the training labels.** Shared blind spots would not show. The synthetic levels (75–89%) are not production estimates; only the paired differences are evidence.
+- **Small real log:** 1,403 prompts over about three weeks. Only 19% of the stage-14 test prompts are edits (51 of 263), and only 29 test items have outcome labels in stage 13.
+- **Truncation:** RAT logs only the first 200 characters of a prompt. Longer prompts were dropped in stage 12; 21 were recovered in full in stage 13, and only 5 of them fall in its test.
+- **Proxy outcomes:** "no diff" does not mean "no edit was needed". The diff-size tiers are a heuristic fixed in stage 12.
+- **One teacher** (Qwen3-8B-4bit), **one task** (RAT routing), **one student family** at the end (linear n-gram). No correction for multiple comparisons across arms. Held-out v2 was scored many times; held-out v3 (80 items) is the clean test.
+
+## 7. Future work
+
+- **Use the ranking score with a cost threshold.** A first check (stage 15, after this report's stages; thresholds from val, second use of the test): at about 75% recall of edits, the context score flags 47.1% of prompts at 30.7% precision, against 73.0% at 20.3% for the mapped `final` student (precision difference +10.3 points, 95% CI +5.6 to +15.8). That makes it useful as a cheap pre-filter, not a router.
+- **More logs and more outcome signals:** a turn that finished without tools (local), a refusal (unsupported), and RAT's real commands outside the spec (`/archive`, `/reload`, `/agent`, `/exit`).
+- **A second task,** to test whether the recipe and the step-0 diagnostic carry over beyond routing.
