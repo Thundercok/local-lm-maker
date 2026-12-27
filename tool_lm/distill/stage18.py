@@ -15,7 +15,7 @@ import json
 import time
 from math import comb
 from pathlib import Path
-from statistics import mean, pstdev
+from statistics import mean, stdev
 from typing import Any
 
 from tool_lm.distill import stage16 as S16
@@ -112,7 +112,7 @@ def cmd_report() -> None:
         rec: dict[str, Any] = {"train_rows": R[(a, SEEDS[0])]["train_rows"]}
         for k in keys:
             v = [R[(a, s)]["test"][k] for s in SEEDS]
-            rec[k] = {"mean": round(mean(v), 2), "sd": round(pstdev(v), 2), "min": min(v), "max": max(v), "per_seed": v}
+            rec[k] = {"mean": round(mean(v), 2), "sd": round(stdev(v), 2) if len(v) > 1 else None, "min": min(v), "max": max(v), "per_seed": v}
         rec["val_hard_exact"] = [R[(a, s)]["val_hard"]["exact"] for s in SEEDS]
         rec["val_exact"] = [R[(a, s)]["val"]["exact"] for s in SEEDS]
         rec["best_epoch"] = [R[(a, s)]["info"]["best_epoch"] for s in SEEDS]
