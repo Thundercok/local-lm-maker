@@ -26,7 +26,7 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
 
 - `tool_lm/` — primary package:
   - `tool_lm/data/schema.py` — decision schema (`route` / `command` / `abstain`), canonical JSON, strict validator.
-  - `tool_lm/data/generate.py` — deterministic synthetic dataset generator with zero train/OOD leakage.
+  - `tool_lm/data/generate.py` — deterministic synthetic dataset generator with zero train/OOD leakage (for the static splits; see the loop v0 caveat below).
   - `tool_lm/data/splits_v3/` — committed default splits (reproduced byte-exactly by the generator; checked by a test). `splits/` (v1) and `splits_v2/` are frozen for older runs.
   - `tool_lm/model/tokenizer.py` — character-level tokenizer: printable ASCII + Vietnamese letters (NFC), swappable for BPE.
   - `tool_lm/model/transformer.py` — RMSNorm + RoPE + causal SDPA + SwiGLU (`tiny`, `small`, `medium`).
@@ -55,6 +55,12 @@ For the full archived methodology, negative results, and audit scripts, see [`ar
 ```
 
 Correctors are simulated in v0 (ground truth is used only to simulate them and to score). A real local teacher (e.g. via Ollama) is planned for v1.
+
+Reading loop v0 numbers:
+- `test_ood` is **not** out-of-distribution for any mode that trains on the stream: the stream's new-domain requests come from the same OOD templates and entity pools (`stream.py` calls the generator with `ood=True`). After the 8 default rounds, most `test_ood` prompts have a close neighbour in the stream (see the audit test `test_loop_stream_does_not_turn_test_ood_into_in_distribution`). Read it as "new-domain adaptation".
+  Open item: a held-out OOD split whose templates and entity pools are disjoint from the stream's (split the OOD pools in `generate.py`, stream from one half, test on the other) is not built yet; that audit test is marked `xfail` until it is.
+- `loop` gets C3 human labels (gold) and `teacher_only` gets none, so `loop` vs `teacher_only` measures the value of those labels plus the routing, not the routing alone.
+- `±` in `summary.md` is the sample sd over seeds; a cell with `n=1` is a single run. No loop results are committed (`runs/` is git-ignored); no loop comparison in this repo is a finding until its `rounds.jsonl` files are committed.
 
 ## Setup
 
