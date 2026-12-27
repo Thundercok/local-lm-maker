@@ -26,13 +26,38 @@ def load(root: Path) -> list[dict]:
     return rows
 
 
+# test_ood_exact keeps its key in rounds.jsonl; the summary names what it measures in the loop (TL-01).
+_LABEL = {"test_ood_exact": "test_ood_exact (new-domain adaptation: shares templates with the stream, not OOD)"}
+
+# two-sided 95% Student t quantiles, df = n - 1
+_T95 = {1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447, 7: 2.365, 8: 2.306, 9: 2.262}
+
+
 def _ms(vals: list[float]) -> str:
+    """mean ± sample sd over seeds, always with n so a single-seed cell cannot pass for a mean."""
     vals = [v for v in vals if v is not None]
     if not vals:
         return "-"
     if len(vals) == 1:
-        return f"{vals[0]:.1f}"
-    return f"{statistics.fmean(vals):.1f} ± {statistics.stdev(vals):.1f}"
+        return f"{vals[0]:.1f} (n=1)"
+    return f"{statistics.fmean(vals):.1f} ± {statistics.stdev(vals):.1f} (n={len(vals)})"
+
+
+def paired_vs(rows: list[dict], mode: str, ref: str, metric: str = "test_ood_exact") -> dict | None:
+    """Final-round per-seed difference mode - ref on the same seed; None unless >= 2 shared seeds."""
+    last = {}
+    for r in rows:
+        if r["run"].startswith("main/") and r["mode"] in (mode, ref):
+            k = (r["mode"], r["seed"])
+            if k not in last or r["round"] > last[k]["round"]:
+                last[k] = r
+    seeds = sorted({s for (m, s) in last if m == mode} & {s for (m, s) in last if m == ref})
+    if len(seeds) < 2:
+        return None
+    d = [last[(mode, s)][metric] - last[(ref, s)][metric] for s in seeds]
+    m, sd = statistics.fmean(d), statistics.stdev(d)
+    half = _T95.get(len(d) - 1, 1.96) * sd / len(d) ** 0.5
+    return {"n": len(d), "diffs": d, "mean": m, "sd": sd, "ci95": (m - half, m + half)}
 
 
 def main() -> None:
@@ -52,12 +77,22 @@ def main() -> None:
             groups[(r["mode"], r["round"])].append(r)
     modes = [m for m in ("loop", "teacher_only", "oracle", "static") if any(k[0] == m for k in groups)]
     rounds = sorted({k[1] for k in groups})
-    md = ["# loop v0 results (mean ± sd over seeds; constrained exact %)", ""]
+    md = ["# loop v0 results (mean ± sample sd over seeds, n = seeds; constrained exact %)", "",
+          "test_ood shares templates and entity pools with the stream's new-domain requests, so for every mode",
+          "that trains on the stream it measures adaptation to the drift, not out-of-distribution generalisation.", ""]
     for metric in ("test_ood_exact", "test_id_exact", "work_error_pct", "human_labels_cum"):
-        md += [f"## {metric}", "", "| round | " + " | ".join(modes) + " |", "|---" * (len(modes) + 1) + "|"]
+        md += [f"## {_LABEL.get(metric, metric)}", "", "| round | " + " | ".join(modes) + " |", "|---" * (len(modes) + 1) + "|"]
         for rd in rounds:
             md.append(f"| {rd} | " + " | ".join(_ms([g.get(metric) for g in groups[(m, rd)]]) for m in modes) + " |")
         md.append("")
+    md += ["## paired final-round difference vs teacher_only (same seeds)", "", "| mode | n | mean diff | 95% t CI |", "|---|---|---|---|"]
+    for m in modes:
+        if m == "teacher_only":
+            continue
+        pv = paired_vs(rows, m, "teacher_only")
+        md.append(f"| {m} | - | - | needs >= 2 shared seeds |" if pv is None else
+                  f"| {m} | {pv['n']} | {pv['mean']:+.1f} | [{pv['ci95'][0]:+.1f}, {pv['ci95'][1]:+.1f}] |")
+    md.append("")
     abl = [r for r in rows if r["run"].startswith("ablation/") or (r["run"].startswith("main/loop_") and r["seed"] == 0)]
     md += ["## seed-size ablation (seed 0)", "", "| run | round 0 ood | final ood | final id | human labels |", "|---|---|---|---|---|"]
     by_run: dict[str, list[dict]] = defaultdict(list)
