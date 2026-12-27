@@ -1,4 +1,4 @@
-"""Audit: train vs eval leakage on the committed splits, and the loop work stream vs test_ood.
+"""Audit: train vs eval leakage on the committed splits, and the loop work stream vs test_ood / test_heldout.
 
 Host-runnable without torch except the last test (importorskip).
 """
@@ -48,23 +48,32 @@ def test_test_ood_is_far_from_train_at_word_level():
     assert _near(ood, train, 0.5) <= 0.10 * len(ood)
 
 
-@pytest.mark.xfail(strict=True, reason="TL-01: the loop stream's new-domain requests use the same OOD templates and "
-                   "entity pools as test_ood; needs a held-out template/entity split in generate.py (open)")
-def test_loop_stream_does_not_turn_test_ood_into_in_distribution():
-    """Loop v0 reports test_ood as OOD. The stream's 'new' domain uses the same OOD samplers
-    (templates + entity pools) as test_ood, so after 8 default rounds the learner has seen
-    near-neighbours of most test_ood prompts. This test fails while that is true (finding TL-01)."""
+def _stream_vs(split: str) -> tuple[int, int, int]:
+    """(n, prompts of `split` with a J>=0.5 neighbour in train, ... in the loop stream after 8 default rounds)."""
     splits = {n: load_split(V3, n) for n in ("train", *EVAL)}
     exclude = {gen._normalize(r["input"]) for n in EVAL for r in splits[n]}
     ws = WorkStream(exclude, random.Random(0), 0.15, 0.6)  # LoopConfig defaults
     stream = [it for r in range(1, 9) for it in ws.sample(r, 200)]
-    ood = [_words(r["input"]) for r in splits["test_ood"]]
-    via_train = _near(ood, (_words(r["input"]) for r in splits["train"]), 0.5)
-    via_stream = _near(ood, {_words(it["input"]) for it in stream}, 0.5)
-    print(json.dumps({"test_ood": len(ood), "neighbour_in_train": via_train, "neighbour_in_stream": via_stream}))
-    assert via_stream <= via_train + 0.05 * len(ood), (
-        f"{via_stream}/{len(ood)} test_ood prompts have a J>=0.5 neighbour in the loop stream "
-        f"vs {via_train} in train: test_ood is not out-of-distribution for the loop")
+    target = [_words(r["input"]) for r in load_split(V3, split)]
+    via_train = _near(target, (_words(r["input"]) for r in splits["train"]), 0.5)
+    via_stream = _near(target, {_words(it["input"]) for it in stream}, 0.5)
+    print(json.dumps({split: len(target), "neighbour_in_train": via_train, "neighbour_in_stream": via_stream}))
+    return len(target), via_train, via_stream
+
+
+def test_loop_stream_does_not_turn_test_heldout_into_in_distribution():
+    """TL-01 fix: the loop's held-out split keeps the OOD property under the stream (the criterion the
+    old xfail test applied to test_ood)."""
+    n, via_train, via_stream = _stream_vs("test_heldout")
+    assert via_stream <= via_train + 0.05 * n, (
+        f"{via_stream}/{n} test_heldout prompts have a J>=0.5 neighbour in the loop stream vs {via_train} in train")
+
+
+def test_test_ood_is_new_domain_not_ood_for_the_loop():
+    """Why the loop reports test_ood.jsonl as test_new_domain: the stream's new-domain requests come from
+    the same OOD samplers, so most of its prompts get a close neighbour in the stream (TL-01)."""
+    n, via_train, via_stream = _stream_vs("test_ood")
+    assert via_stream > via_train + 0.05 * n
 
 
 def test_loop_modes_see_the_same_work_stream(tmp_path: Path, monkeypatch):

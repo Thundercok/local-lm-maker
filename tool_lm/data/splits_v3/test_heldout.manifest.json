@@ -1,0 +1,53 @@
+{
+  "seed": 20261227,
+  "n": 300,
+  "summary": {
+    "n": 300,
+    "buckets": {
+      "abstain": 60,
+      "command": 60,
+      "route_cheap": 42,
+      "route_complex": 42,
+      "route_local": 48,
+      "route_routine": 48
+    },
+    "actions": {
+      "abstain": 60,
+      "command": 60,
+      "route": 180
+    },
+    "tiers": {
+      "complex": 57,
+      "light": 180,
+      "routine": 63
+    },
+    "lanes": {
+      "cheap": 42,
+      "cloud": 90,
+      "escalate": 60,
+      "local": 108
+    }
+  },
+  "disjointness": {
+    "n": 300,
+    "stream_seeds": [
+      0,
+      1,
+      2
+    ],
+    "stream_unique_prompts": 2883,
+    "pool_overlap": [],
+    "exact_overlap": {
+      "train": 0,
+      "val": 0,
+      "test_id": 0,
+      "test_ood": 0,
+      "stream": 0
+    },
+    "neighbour_j": 0.5,
+    "neighbour_in_train": 0,
+    "neighbour_in_stream": 0,
+    "neighbour_in_test_ood": 0,
+    "unseen_token_share": 0.5367
+  }
+}

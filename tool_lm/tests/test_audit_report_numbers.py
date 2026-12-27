@@ -82,7 +82,9 @@ def test_loop_report_plus_minus_is_sample_sd_over_seeds(tmp_path: Path):
     sys.argv = ["report", "--out-root", str(tmp_path)]
     loop_report.main()
     md = (tmp_path / "summary.md").read_text()
-    row8 = next(l for l in md.splitlines() if l.startswith("| 8 |"))
+    # rows written with the pre-held-out key test_ood_exact are reported under test_new_domain_exact
+    section = md.split("## test_new_domain_exact", 1)[1]
+    row8 = next(l for l in section.splitlines() if l.startswith("| 8 |"))
     m = statistics.fmean(vals["loop"])
     s = statistics.stdev(vals["loop"])
     assert f"{m:.1f} ± {s:.1f} (n=3)" in row8

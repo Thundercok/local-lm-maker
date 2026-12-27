@@ -82,6 +82,21 @@ def test_end_to_end_smoke(tmp_path: Path):
     assert (tmp_path / "champion.pt").exists()
     lines = (tmp_path / "rounds.jsonl").read_text().splitlines()
     assert len(lines) == 2 and json.loads(lines[1])["accepted"] >= 0
+    # both test scores, under names that say what they measure for the loop (TL-01)
+    assert all(isinstance(r["test_heldout_exact"], float) and isinstance(r["test_new_domain_exact"], float) for r in log)
+    assert all("test_ood_exact" not in r for r in log)
+
+
+def test_data_dir_without_heldout_split_reports_none(tmp_path: Path):
+    import shutil
+    data = tmp_path / "data"
+    data.mkdir()
+    for n in ("train", "val", "test_id", "test_ood"):
+        shutil.copy(Path(DEFAULT_DATA_DIR) / f"{n}.jsonl", data / f"{n}.jsonl")
+    cfg = LoopConfig(rounds=1, stream_per_round=8, seed_size=20, seed_min_steps=2, seed_epochs=1,
+                     update_steps=2, report_limit=5, threads=1, data_dir=str(data))
+    log = run(cfg, tmp_path / "out")
+    assert [r["test_heldout_exact"] for r in log] == [None, None]
 
 
 def test_gate_anchor_matches_v0_rule():
