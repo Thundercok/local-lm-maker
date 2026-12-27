@@ -204,6 +204,10 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     torch.set_num_threads(cfg.threads)
     torch.manual_seed(cfg.seed)
     rng = random.Random(cfg.seed)
+    # The work stream gets its own RNG so that every mode sees the same requests for a given seed.
+    # Sharing `rng` with correct_round/replay made the stream depend on how many draws the mode used,
+    # so loop vs teacher_only vs static were not paired on their inputs after round 1.
+    stream_rng = random.Random(1_000_003 * (cfg.seed + 1))
     device = torch.device("cpu")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "config.json").write_text(json.dumps(asdict(cfg), indent=2), encoding="utf-8")
@@ -220,7 +224,7 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     t0 = time.perf_counter()
     train_steps(model, tok, seed_rows, steps=seed_steps, lr=6e-4, batch_size=cfg.batch_size, seed=cfg.seed, device=device)
 
-    stream = WorkStream(exclude, rng, cfg.drift_per_round, cfg.drift_max)
+    stream = WorkStream(exclude, stream_rng, cfg.drift_per_round, cfg.drift_max)
     c1 = OutcomeSignal(cfg.c1_detect, cfg.c1_false_alarm, cfg.c1_label_rate, cfg.seed)
     teacher = SimulatedTeacher(cfg.teacher_accuracy, cfg.teacher_k, cfg.seed)
     human = HumanOracle()
