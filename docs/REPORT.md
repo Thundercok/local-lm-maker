@@ -245,6 +245,12 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 | `test_v2` false-abstain top-2 exact recovery | 0 / 36 (0.0%) | **23 / 42 (54.8%)** | fixes `SPANS: {}` collapse |
 | `test_v2` `non_ab_ex%` (if `abstain` suppressed) | 57.99 | **73.26** | +15.27 |
 
+- **Follow-up at `n=7104` (masked, 3 seeds, 15m24s CPU):**
+  - `val_hard`: `vote` 55.00 vs `avg_prob` **55.67** (`avg_prob` beat `vote` at both `n=2670` and `n=7104`).
+  - old test: single mean 63.58 ± 0.42 (vs 61.75 ± 0.61 unmasked); `vote` **68.75** (vs 66.75 unmasked, `p=0.40`), `avg_prob` 68.50 (diagnostic `ab_scale=0.50`: 71.50).
+  - `test_v2`: single mean 54.42 ± 3.68 (vs 52.50 ± 6.86 unmasked); `vote` 59.25 (vs 55.50 unmasked, `p=0.13`), `avg_prob` 59.50 (below masked `n=2670`'s **63.75**; `non_ab_ex%` at `ab_scale=0.0`: 65.28 vs 73.26 at `n=2670`).
+  - False-abstain top-2 tool accuracy rose to **52/61 (85.2%)** on `test_v2` and **59/69 (85.5%)** on old test; exact span recovery on `test_v2` was 17/52 (32.7%) vs 5/56 (8.9%) unmasked.
+  - Likely reason `n=7104` masked trailed `n=2670` masked on `test_v2`: `val_hard` early-stopping stopped seeds 1 and 2 at **`ep=2` and `ep=4`** (vs `ep=17, 13, 12` at `n=2670`).
 - Details: `runs/distill_s22_mask_tags/report.json`. Code: `tool_lm/distill/stage22_mask_tags.py`.
 
 ## 6. Limitations
