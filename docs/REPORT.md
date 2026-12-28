@@ -1,6 +1,6 @@
 # Distilling a small local specialist from a local teacher: a recipe and its limits on real traffic
 
-*tool-lm, distillation study, stages 1–14 (2026-12-24 → 12-26). Code: [`tool_lm/distill/`](../tool_lm/distill/). Per-stage `RESULTS.md` files and metrics stay in the git-ignored `runs/` folder; every number below is copied from them. Raw exact match unless stated.*
+*local-lm-maker (then `tool-lm`), distillation study, stages 1–14 (2026-12-24 → 12-26). Code: [`tool_lm/distill/`](../tool_lm/distill/). Per-stage `RESULTS.md` files and metrics stay in the git-ignored `runs/` folder; every number below is copied from them. Raw exact match unless stated.*
 
 ## 1. Problem and goal
 
