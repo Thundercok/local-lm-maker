@@ -254,6 +254,26 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
   - Likely reason `n=7104` masked trailed `n=2670` masked on `test_v2`: `val_hard` early-stopping stopped seeds 1 and 2 at **`ep=2` and `ep=4`** (vs `ep=17, 13, 12` at `n=2670`).
 - Details: `runs/distill_s22_mask_tags/report.json`. Code: `tool_lm/distill/stage22_mask_tags.py`.
 
+**Confirmation on a fresh `test_v3` (stage 23).** `test_v2` was scored many times in stages 21–22, so it is now a **dev set**. Arms, primary test and decision rules were fixed in `prereg.json` before `test_v3` existed. `test_v3`: 400 items, new verbs, templates, fillers and slot values; disjointness from train, val, old test, `val_hard`, `test_v2` and all 8,679 teacher inputs is asserted in code; frozen with sha256; each arm scored once. Stage 19/22 checkpoints reused: no training, no new teacher labels. Teacher on `test_v3`: 70.75 exact (20.3 GPU min).
+
+| Arm (`test_v3`, 400) | Exact | Tool acc | Arg exact | Valid JSON | % of teacher | Primary vs this arm |
+|---|---|---|---|---|---|---|
+| teacher | 70.75 | 79.25 | 75.95 | 98.75 | 100.0 | 58/107, p = 0.00017 |
+| **primary**: masked n=2670, 3-seed `avg_prob` | **58.50** | 68.00 | 63.23 | 100.0 | **82.7** | — |
+| unmasked n=2670, 3-seed `avg_prob` | 52.50 | 71.00 | 53.95 | 100.0 | 74.2 | 47/23, p = 0.0056 |
+| masked n=7104, 3-seed `avg_prob` | 56.25 | 69.00 | 60.48 | 100.0 | 79.5 | 45/36, p = 0.37 |
+| masked n=2670, 3-seed `vote` | 53.75 | 62.25 | 55.33 | 100.0 | 76.0 | 27/8, p = 0.0019 |
+| masked n=2670, single seeds 42 / 1 / 2 | 53.50 / 42.75 / 56.00 | 63.50 / 52.25 / 70.25 | 56.01 / 41.92 / 58.42 | 100.0 | 71.7 (mean) | 44/24, p = 0.021; 76/13, p = 5.4e-12; 32/22, p = 0.22 |
+
+- **Primary claim holds:** masking gives +6.00 points over unmasked at n=2670 with `avg_prob` (95% paired bootstrap CI +2.00 to +10.00; McNemar above, alpha 0.05).
+- Pre-registered RECIPE rule: `avg_prob` beat `vote` on the masked n=2670 checkpoints, so the ensemble rule is now `avg_prob`.
+- Masked single-seed mean: 50.75, sample sd 7.04. Seed 1 alone is 42.75; the ensemble removes most of that seed risk.
+- n=7104 is not better than n=2670 (p = 0.37), as on `test_v2`.
+- Unmasked keeps higher tool accuracy (71.00 vs 68.00) but loses on argument exact (53.95 vs 63.23): the gain is in the copied spans.
+- Primary / teacher on `test_v3`: 82.7%, close to the stage-22 `test_v2` estimate (83.1%).
+- Only the primary test was confirmatory; no correction across the other comparisons.
+- Details: `runs/distill_s23_confirm/RESULTS.md`, `report.json`, `prereg.json`. Code: `tool_lm/distill/stage23.py`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.

@@ -134,3 +134,27 @@ def test_stage21_test_v2_disjoint_and_pool_extension():
     new = [{"input": f"n{i}"} for i in range(7)]
     p = X.extended_pool(old, new)
     assert p[:5] == old and p == X.extended_pool(old, new) and {r["input"] for r in p[5:]} == {r["input"] for r in new}
+
+
+def test_stage23_test_v3_disjoint_and_bootstrap():
+    from tool_lm.distill import stage23 as Z
+
+    d = S.generate()
+    others = {"train": d["train"], "val": d["val"], "test": d["test"], "val_hard": S.generate_val_hard(n=300),
+              "test_v2": S.generate_test_v2(n=400)}
+    v3 = S.generate_test_v3(n=200)
+    assert v3 == S.generate_test_v3(n=200)
+    assert all(S.validate(r["target"]).valid_schema for r in v3)
+    assert all(json.loads(r["target"])["tool"] == "abstain" or S.align(r["input"], json.loads(r["target"])["args"]) for r in v3)
+    rep = Z.check_disjoint(v3, others, set())
+    assert not rep["leading_words_shared"] and not rep["templates_shared"] and not rep["slot_values_shared"]
+    assert not rep["numbers"]["minutes"] and not rep["numbers"]["value"]
+    # a planted overlap is caught
+    bad = Z.check_disjoint(v3, others, {v3[0]["input"].lower(), "open the vivaldi browser"})
+    assert not bad["ok"] and bad["inputs_shared"] == [v3[0]["input"]] and "vivaldi" in bad["slot_values_in_other_inputs"]
+    assert Z.lead("computer, unhide Tor") == "unhide" and Z.lead("um pen a note titled x") == "pen"
+    a, b = [True] * 50 + [False] * 50, [True] * 60 + [False] * 40
+    ci = Z.paired_bootstrap(a, b, n=2000)
+    assert ci["diff"] == 10.0 and ci["lo"] <= 10.0 <= ci["hi"] and ci["lo"] > 0
+    assert Z.paired_bootstrap(a, a, n=500) == {"diff": 0.0, "lo": 0.0, "hi": 0.0, "resamples": 500, "seed": 23}
+

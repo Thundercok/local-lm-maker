@@ -221,6 +221,8 @@ CITIES = _split(["Paris", "Tokyo", "Hanoi", "Berlin", "Lima", "Oslo", "Seoul", "
 
 
 def minutes(split: str, r: random.Random) -> int:
+    if split == "v3":
+        return r.randint(241, 360)
     if split == "v2":
         return r.randint(181, 240)
     if split == "vhard":
@@ -229,6 +231,8 @@ def minutes(split: str, r: random.Random) -> int:
 
 
 def level(split: str, r: random.Random) -> int:
+    if split == "v3":
+        return r.choice(V3_LEVELS)
     if split == "v2":
         return r.choice(V2_LEVELS)
     if split == "vhard":
@@ -241,6 +245,8 @@ def level(split: str, r: random.Random) -> int:
 
 
 def value(split: str, r: random.Random) -> int | float:
+    if split == "v3":
+        return r.randint(10000, 99999)
     if split == "v2":
         return r.randint(1000, 9999)
     if split == "vhard":
@@ -611,6 +617,79 @@ def generate_test_v2(seed: int = 21, n: int = 400, exclude: set[str] | None = No
         tries += 1
         assert tries < n * 200, "cannot fill test_v2"
         row = make_row(kinds_mix(1, r)[0], "v2", "v2", r)
+        if row["input"].lower() in seen:
+            continue
+        seen.add(row["input"].lower())
+        rows.append(row)
+    return rows
+
+
+# ---------------------------------------------------------------- stage 23: test_v3 (fresh confirmation test; its own
+# verbs, templates, fillers and slot values, disjoint from train, val, old test, val_hard and test_v2; same generator).
+# Volume levels: every integer 0..100 is used by some split; v3 takes non-multiples of 5 that neither frozen test used
+# (stage23.check_disjoint re-derives this list from the two frozen files).
+V3_LEVELS = [2, 4, 7, 8, 9, 13, 14, 16, 17, 19, 24, 26, 27, 31, 34, 37, 42, 43, 44, 46, 52, 53, 56, 59, 61, 62, 66, 67, 72, 76, 77, 87, 93]
+V3_POOLS = [
+    (STEMS, ["dividend_log", "choir_setlist", "kiln_notes", "sublet_terms", "robotics_bom", "hiking_permit", "vaccine_card",
+             "quilt_pattern", "podcast_script", "harvest_plan", "climbing_log", "orchard_map"]),
+    (FOLDERS, ["Hayloft", "Pottery", "Attic", "Sandbox", "Ledger"]),
+    (QUERIES, ["kayak rentals", "choir recordings", "seed catalogs", "boiler manuals", "jury summons", "fossil photos"]),
+    (TITLES, ["pottery workshop", "jury duty", "choir rehearsal", "chess tournament", "tax consultation", "roof inspection"]),
+    (LABELS_T, ["toffee", "brine", "laps", "kiln"]),
+    (TEXTS, ["call my uncle", "pay the phone bill", "buy lightbulbs", "renew the gym membership", "sign the waiver", "sweep the porch"]),
+    (APPS, ["Vivaldi", "Tor", "Shazam", "Stocks", "Reminders", "Krita"]),
+    (TIMES, ["6:05am", "1:55pm", "11:40pm", "3pm", "8:25am"]),
+    (PERSONS, ["Rosa", "Kofi", "Anika"]),
+    (CITIES, ["Bogota", "Kyoto", "Accra"]),
+]
+for _pool, _vals_v3 in V3_POOLS:
+    _pool["v3"] = _vals_v3
+EXTS["v3"] = ["ods", "djvu", "heif", "azw"]
+UNITS["v3"] = [("bushels", "pecks"), ("leagues", "fathoms"), ("carats", "scruples"), ("hands", "cubits")]
+V3_TPL = {
+    "open_file": ["unfold {path}", "peek at {path}", "surface {path}", "read {path} for me"],
+    "search_files": ["scour my disk for {query}", "forage for {query}", "ferret out {query}", "probe my documents for {query}"],
+    "set_timer": ["stopwatch {minutes} minutes", "buzz me in {minutes} minutes", "tick off {minutes} minutes", "chime after {minutes} minutes"],
+    "create_event": ["earmark {title} {day}", "slate {title} for my calendar {day}", "lodge {title} in my calendar {day}", "queue {title} on the calendar {day}"],
+    "set_reminder": ["signal me to {text} {day}", "cue me to {text} {day}", "hound me to {text} {day}"],
+    "create_note": ["pen a note titled {title}", "whip up a note called {title}", "sketch a note named {title}"],
+    "open_app": ["unhide {app}", "spark {app}", "restart {app}", "resume {app}"],
+    "set_volume": ["pump the volume to {level}", "ease the sound down to {level}", "cap the loudness at {level}"],
+    "move_file": ["haul {path} into {folder}", "ferry {path} to {folder}", "rehome {path} under {folder}", "slide {path} into {folder}"],
+    "convert_units": ["tally {value} {from_unit} in {to_unit}", "render {value} {from_unit} as {to_unit}", "restate {value} {from_unit} in {to_unit}"],
+}
+for _k, _v in V3_TPL.items():
+    TPL[_k]["v3"] = _v
+OPT["folder"]["v3"] = [" stored in {folder}", " out of {folder}"]
+OPT["label"]["v3"] = [" nicknamed {label}", " under the name {label}"]
+OPT["time"]["v3"] = [" kicking off {time}", " sharp at {time}"]
+REMIND_LABEL["v3"] = [" to {label}"]
+V3_MISSING = {
+    "open_file": ["unfold the file", "peek at that document"], "search_files": ["scour my disk", "forage through {folder}"],
+    "set_timer": ["stopwatch please", "chime nicknamed {label}"], "create_event": ["lodge {title} in my calendar", "earmark something {day}"],
+    "set_reminder": ["cue me to {text}", "signal me {day}"], "create_note": ["pen a note", "sketch a note stored in {folder}"],
+    "open_app": ["unhide an application", "spark the program"], "set_volume": ["pump the volume", "ease the sound down"],
+    "move_file": ["haul {path} somewhere", "ferry it to {folder}"], "convert_units": ["tally {value} {from_unit}", "restate it in {to_unit}"],
+}
+for _k, _v in V3_MISSING.items():
+    MISSING[_k]["v3"] = _v
+AMBIG["v3"] = ["surprise me", "continue where we stopped", "tidy it up like normal", "wrap up the rest", "replicate the routine from yesterday", "{time} {title}"]
+OOS["v3"] = ["fax {person} the lease", "rent a car in {city}", "tweet my score", "venmo {person} ten dollars", "summarize this podcast",
+             "scout flights to {city}"]
+PREFIX["v3"] = ["", "", "hi, ", "um ", "computer, "]
+SUFFIX["v3"] = ["", "", " if possible", " right away"]
+
+
+def generate_test_v3(seed: int = 23, n: int = 400, exclude: set[str] | None = None) -> list[dict[str, Any]]:
+    """Fresh frozen confirmation test for stage 23: split "v3" templates and values; scored once per pre-registered arm."""
+    r = random.Random(seed)
+    seen = set(exclude or ())
+    rows: list[dict[str, Any]] = []
+    tries = 0
+    while len(rows) < n:
+        tries += 1
+        assert tries < n * 200, "cannot fill test_v3"
+        row = make_row(kinds_mix(1, r)[0], "v3", "v3", r)
         if row["input"].lower() in seen:
             continue
         seen.add(row["input"].lower())

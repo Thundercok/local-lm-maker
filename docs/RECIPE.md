@@ -221,7 +221,10 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Cost of the ensemble: 2.6–4.8× latency and 3× parameters.
 - Details: `runs/distill_s20_ensemble/RESULTS.md`.
 
-- Rule (task 2, synthetic): before doubling the teacher data, ensemble 3 seeds by majority vote. It matched a doubling here (ensemble @1340 58.5 vs single @2670 59.75 ± 4.83) for about half the compute, at 3× serving cost.
+- Rule (task 2, synthetic): before doubling the teacher data, ensemble 3 seeds. It matched a doubling here (vote ensemble @1340 58.5 vs single @2670 59.75 ± 4.83) for about half the compute, at 3× serving cost.
+- Ensemble method (updated in stage 23): average the probabilities (`avg_prob`), not majority vote. `val_hard` preferred `avg_prob` once the BIO loss is masked on abstain items (stage 22, at n=2670 and n=7104). On the fresh, pre-registered `test_v3` it beat vote: 58.50 vs 53.75 (27/8, p = 0.0019).
+- Mask the BIO tag loss on abstain items (`mask_abstain_tags=True`). On `test_v3`, masked beats unmasked at n=2670 with `avg_prob`: 58.50 vs 52.50 (47/23, p = 0.0056; +6.00 points, 95% CI +2.00 to +10.00). That is 82.7% of the teacher (70.75).
+- `test_v2` is now a dev set; `test_v3` is the clean test. Details: `runs/distill_s23_confirm/RESULTS.md`.
 
 ## Caveats
 
