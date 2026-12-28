@@ -16,7 +16,7 @@ import json
 import random
 import time
 from pathlib import Path
-from statistics import mean, pstdev
+from statistics import mean, stdev
 from typing import Any
 
 from tool_lm.distill import stage16 as S16
@@ -121,7 +121,7 @@ def cmd_report() -> None:
         rec: dict[str, Any] = {"n": n, "train_rows": R[(n, SEEDS[0])]["train_rows"]}
         for k in ("exact", "tool_acc", "arg_exact", "per_slot", "valid_json"):
             v = [R[(n, s)]["test"][k] for s in SEEDS]
-            rec[k] = {"mean": round(mean(v), 2), "sd": round(pstdev(v), 2), "min": min(v), "max": max(v), "per_seed": v}
+            rec[k] = {"mean": round(mean(v), 2), "sd": round(stdev(v), 2) if len(v) > 1 else None, "min": min(v), "max": max(v), "per_seed": v}
         rec["pct_of_teacher"] = round(100 * rec["exact"]["mean"] / teacher, 1)
         rec["val_hard_exact"] = [R[(n, s)]["val_hard"]["exact"] for s in SEEDS]
         rec["best_epoch"] = [R[(n, s)]["info"]["best_epoch"] for s in SEEDS]

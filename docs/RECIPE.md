@@ -180,7 +180,8 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 
 - Correlation with test over 12 runs: val_hard r = 0.94, old val r = −0.43. On arm means: 0.995 vs −0.86.
 - Best arm mean / teacher: 58.42 / 87.25 = 67%.
-- Pooled p sums the discordant pairs over seeds that share the same test items.
+- Pooled p sums the discordant pairs over seeds that share the same test items. The 3 seeds score the same 400 items, so the pooled pairs are not independent and the pooled p is too small; use the per-seed p values.
+- sd in this table and in stage 19 is the population sd (ddof = 0) of 3 seeds; the sample sd is 1.22x larger (baseline 1.73, + teacher data 9.27, + 30 boundary 4.42, + 151 rewrites 4.50). Stage 18/19 code now writes the sample sd.
 - Details: `runs/distill_s18_valhard/RESULTS.md`.
 
 **Task 2 budget curve (stage 19).** Same student and rules as stage 18; teacher items added as nested prefixes of one shuffled pool of 2670 (stage 16 pool + a new batch made the same way). 3 seeds per arm; frozen test scored once per run.

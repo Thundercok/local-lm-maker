@@ -28,6 +28,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
 from tool_lm.data.generate import DEFAULT_DATA_DIR, _normalize
+from tool_lm.data.heldout import HELDOUT_SPLIT
 from tool_lm.loop.correctors import HumanOracle, OutcomeSignal, SimulatedTeacher
 from tool_lm.loop.decode import decode_batch, exact_match
 from tool_lm.loop.stream import WorkStream, load_split, select_seed
@@ -85,7 +86,7 @@ class LoopConfig:
     anchor_floor_pp: float = 5.0
     recent_window: int = 3
     # reporting
-    report_limit: int = 0  # 0 = full test_id / test_ood
+    report_limit: int = 0  # 0 = full test_id / test_ood (reported as test_new_domain) / test_heldout
     extra: dict[str, Any] = field(default_factory=dict)
 
 
@@ -204,15 +205,25 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     torch.set_num_threads(cfg.threads)
     torch.manual_seed(cfg.seed)
     rng = random.Random(cfg.seed)
+    # The work stream gets its own RNG so that every mode sees the same requests for a given seed.
+    # Sharing `rng` with correct_round/replay made the stream depend on how many draws the mode used,
+    # so loop vs teacher_only vs static were not paired on their inputs after round 1.
+    stream_rng = random.Random(1_000_003 * (cfg.seed + 1))
     device = torch.device("cpu")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "config.json").write_text(json.dumps(asdict(cfg), indent=2), encoding="utf-8")
 
     tok = CharTokenizer()
     splits = {n: load_split(cfg.data_dir, n) for n in ("train", "val", "test_id", "test_ood")}
+    # test_ood shares templates and entity pools with the stream's new-domain requests (TL-01), so the
+    # loop reports it as test_new_domain. test_heldout (tool_lm/data/heldout.py) uses a third template and
+    # word-pool family the stream never draws from; older data dirs without it report None.
+    heldout_path = Path(cfg.data_dir) / f"{HELDOUT_SPLIT}.jsonl"
+    splits[HELDOUT_SPLIT] = load_split(cfg.data_dir, HELDOUT_SPLIT) if heldout_path.exists() else []
     anchor = splits["val"]
-    report = {n: (splits[n][: cfg.report_limit] if cfg.report_limit else splits[n]) for n in ("test_id", "test_ood")}
-    exclude = {_normalize(r["input"]) for n in ("val", "test_id", "test_ood") for r in splits[n]}
+    report = {n: (splits[n][: cfg.report_limit] if cfg.report_limit else splits[n])
+              for n in ("test_id", "test_ood", HELDOUT_SPLIT)}
+    exclude = {_normalize(r["input"]) for n in ("val", "test_id", "test_ood", HELDOUT_SPLIT) for r in splits[n]}
 
     model = ToolTransformer(ModelConfig.from_preset(cfg.preset, vocab_size=tok.vocab_size, max_seq_len=cfg.max_seq_len)).to(device)
     seed_rows = select_seed(splits["train"], cfg.seed_size, rng)
@@ -220,7 +231,7 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
     t0 = time.perf_counter()
     train_steps(model, tok, seed_rows, steps=seed_steps, lr=6e-4, batch_size=cfg.batch_size, seed=cfg.seed, device=device)
 
-    stream = WorkStream(exclude, rng, cfg.drift_per_round, cfg.drift_max)
+    stream = WorkStream(exclude, stream_rng, cfg.drift_per_round, cfg.drift_max)
     c1 = OutcomeSignal(cfg.c1_detect, cfg.c1_false_alarm, cfg.c1_label_rate, cfg.seed)
     teacher = SimulatedTeacher(cfg.teacher_accuracy, cfg.teacher_k, cfg.seed)
     human = HumanOracle()
@@ -239,7 +250,9 @@ def run(cfg: LoopConfig, out_dir: Path) -> list[dict[str, Any]]:
             "seed": cfg.seed,
             "seed_size": cfg.seed_size,
             "test_id_exact": round(exact_match(model, tok, report["test_id"], device=device), 2),
-            "test_ood_exact": round(exact_match(model, tok, report["test_ood"], device=device), 2),
+            "test_new_domain_exact": round(exact_match(model, tok, report["test_ood"], device=device), 2),
+            "test_heldout_exact": (round(exact_match(model, tok, report[HELDOUT_SPLIT], device=device), 2)
+                                   if report[HELDOUT_SPLIT] else None),
             "anchor_exact": round(champion_anchor, 2),
             "human_labels_cum": human.used,
             "elapsed_s": round(time.perf_counter() - t0, 1),
