@@ -119,3 +119,18 @@ def test_stage20_vote_and_prob_average():
     pt = torch.zeros(n, len(tags)); pt[0, 0] = 1; pt[1, tags.index("B-app")] = 1
     # one confident wrong seed is outvoted by two moderately right ones
     assert E.avg_decode(text, [(pc_good, pt), (pc_good, pt), (pc_bad, pt)], labels, tags) == a
+
+
+def test_stage21_test_v2_disjoint_and_pool_extension():
+    from tool_lm.distill import stage21 as X
+
+    d = S.generate()
+    v2 = S.generate_test_v2(n=120)
+    fw = lambda rs: {S.first_word(r["input"]) for r in rs}
+    assert not fw(v2) & (fw(d["train"]) | fw(d["test"]))
+    assert all(json.loads(r["target"])["tool"] == "abstain" or S.align(r["input"], json.loads(r["target"])["args"]) for r in v2)
+    assert X.arm_sizes(8000) == [2670, 5340, 8000] and X.arm_sizes(4000) == [2670, 4000] and X.arm_sizes(2670) == [2670]
+    old = [{"input": f"o{i}"} for i in range(5)]
+    new = [{"input": f"n{i}"} for i in range(7)]
+    p = X.extended_pool(old, new)
+    assert p[:5] == old and p == X.extended_pool(old, new) and {r["input"] for r in p[5:]} == {r["input"] for r in new}

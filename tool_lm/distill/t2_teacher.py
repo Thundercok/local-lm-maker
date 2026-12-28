@@ -34,6 +34,47 @@ NUM_RE = re.compile(r"\d+(?:\.\d+)?")
 TIME_RE = re.compile(r"\b\d{1,2}(?::\d\d)?\s?(?:am|pm)\b|\bnoon\b", re.I)
 
 
+def _is_oom(e: BaseException | None) -> bool:
+    while e is not None:  # mlx_lm's stats() can mask a Metal OOM with a ZeroDivisionError; look down the chain
+        t = str(e)
+        if "Insufficient Memory" in t or "OutOfMemory" in t or "out of memory" in t.lower():
+            return True
+        e = e.__context__ or e.__cause__
+    return False
+
+
+def _clear() -> None:
+    import gc
+
+    import mlx.core as mx
+
+    gc.collect()
+    (getattr(mx, "clear_cache", None) or mx.metal.clear_cache)()
+
+
+def run_safe(fn: Any, items: list, tag: str) -> list:
+    """fn(items) -> one output per item. On a Metal OOM: retry the batch in pieces of 2; a piece that still fails is
+    skipped (None per item) and logged to oom_skips.jsonl."""
+    try:
+        return fn(items)
+    except Exception as e:  # noqa: BLE001
+        if not _is_oom(e):
+            raise
+    _clear()
+    out: list = []
+    for j in range(0, len(items), 2):
+        sub = items[j:j + 2]
+        try:
+            out += fn(sub)
+        except Exception as e:  # noqa: BLE001
+            if not _is_oom(e):
+                raise
+            _clear()
+            append(TD / "oom_skips.jsonl", [{"job": tag, "items": [str(x)[:200] for x in sub], "at": time.strftime("%Y-%m-%dT%H:%M:%S")}])
+            out += [None] * len(sub)
+    return out
+
+
 def add_cost(key: str, secs: float) -> None:
     p = TD / "cost.json"
     c = json.loads(p.read_text()) if p.exists() else {}
@@ -176,7 +217,7 @@ def job_val(batch: int, seed: int, split: str = "val") -> None:
     todo = [r for r in rows(DATA / "val.jsonl" if split == "val" else TEST) if r["input"] not in done]
     for i in range(0, len(todo), batch):
         ch, t0 = todo[i:i + batch], time.time()
-        res = lab.label([r["input"] for r in ch])
+        res = [x or (None, "") for x in run_safe(lab.label, [r["input"] for r in ch], split)]
         secs = time.time() - t0
         append(outp, [{"input": r["input"], "gold": r["target"], "kind": r["kind"], "teacher": l, "raw": raw} for r, (l, raw) in zip(ch, res)])
         log_batch(prog, [r["input"] for r in ch], secs)
@@ -196,7 +237,7 @@ def _para_job(name: str, sources: list[dict], k: int, batch: int, temp: float, s
     todo = [r for r in sources if r["input"] not in done]
     for i in range(0, len(todo), batch):
         ch, t0 = todo[i:i + batch], time.time()
-        texts = t.gen([t.chat(PARA_SYS.format(k=k, hint=hint_of(r), extra=extra), r["input"]) for r in ch], 220, temp)
+        texts = [x or "" for x in run_safe(lambda ps: t.gen(ps, 220, temp), [t.chat(PARA_SYS.format(k=k, hint=hint_of(r), extra=extra), r["input"]) for r in ch], name)]
         secs = time.time() - t0
         kept, rej, why_c = [], [], Counter()
         for r, x in zip(ch, texts):
@@ -261,7 +302,7 @@ def job_new(per_kind_prompts: int, batch: int, seed: int, offset: int = 0) -> No
     seen = {r["input"].lower() for r in rows(DATA / "train.jsonl")} | {r["input"].lower() for r in (rows(candp) if candp.exists() else [])} | PRIOR
     for i in range(0, len(todo), batch):
         ch, t0 = todo[i:i + batch], time.time()
-        texts = t.gen([t.chat(NEW_SYS.format(k=8, desc=NEW_DESC[j.split("#")[0]]), f"Batch {j.split('#')[1]}: write 8 requests.") for j in ch], 260, 0.9)
+        texts = [x or "" for x in run_safe(lambda ps: t.gen(ps, 260, 0.9), [t.chat(NEW_SYS.format(k=8, desc=NEW_DESC[j.split("#")[0]]), f"Batch {j.split('#')[1]}: write 8 requests.") for j in ch], "new_gen")]
         secs = time.time() - t0
         cands = []
         for j, x in zip(ch, texts):
@@ -283,7 +324,7 @@ def job_new(per_kind_prompts: int, batch: int, seed: int, offset: int = 0) -> No
         todo2 = [c for c in cands if c["input"] not in ldone]
         for i in range(0, len(todo2), batch):
             ch, t0 = todo2[i:i + batch], time.time()
-            res = lab.label([c["input"] for c in ch])
+            res = [x or (None, "") for x in run_safe(lab.label, [c["input"] for c in ch], f"new_label{tag}")]
             secs = time.time() - t0
             append(outp, [{"input": c["input"], "asked": c["asked"], "label": l} for c, (l, _) in zip(ch, res)])
             log_batch(lp, [c["input"] for c in ch], secs)
@@ -319,7 +360,7 @@ def main() -> None:
     ap.add_argument("--out-dir", type=Path, default=None, help="write teacher files here instead of the stage 16 folder")
     ap.add_argument("--offset", type=int, default=0, help="para: skip this many shuffled sources; new: first prompt index")
     ap.add_argument("--shuffle-seed", type=int, default=None, help="para: source shuffle seed (default: --seed)")
-    ap.add_argument("--prior-dir", type=Path, default=None, help="earlier teacher folder whose inputs must not repeat")
+    ap.add_argument("--prior-dir", type=Path, action="append", default=[], help="earlier teacher folder(s) whose inputs must not repeat")
     ap.add_argument("--extra-held", type=Path, action="append", default=[], help="more held-out files (e.g. val_hard)")
     a = ap.parse_args()
     assert a.batch <= 8, "batch <= 8 on the 16 GB M1"
@@ -327,8 +368,8 @@ def main() -> None:
     if a.out_dir is not None:
         TD = a.out_dir
     EXTRA_HELD.extend(a.extra_held)
-    if a.prior_dir is not None:
-        PRIOR.update(r["input"].lower() for f in ("para.jsonl", "new_candidates.jsonl", "rewrites.jsonl") if (a.prior_dir / f).exists() for r in rows(a.prior_dir / f))
+    for pd in a.prior_dir:
+        PRIOR.update(r["input"].lower() for f in ("para.jsonl", "new_candidates.jsonl", "rewrites.jsonl") if (pd / f).exists() for r in rows(pd / f))
     TD.mkdir(parents=True, exist_ok=True)
     {"val": lambda: job_val(a.batch, a.seed), "test": lambda: job_val(a.batch, a.seed, "test"),
      "para": lambda: job_para(a.n_sources, a.batch, a.seed, a.offset, a.shuffle_seed),

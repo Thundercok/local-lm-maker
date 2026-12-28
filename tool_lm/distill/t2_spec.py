@@ -221,12 +221,16 @@ CITIES = _split(["Paris", "Tokyo", "Hanoi", "Berlin", "Lima", "Oslo", "Seoul", "
 
 
 def minutes(split: str, r: random.Random) -> int:
+    if split == "v2":
+        return r.randint(181, 240)
     if split == "vhard":
         return r.randint(100, 180)
     return r.randint(1, 40) if split == "train" else r.randint(41, 55) if split == "val" else r.randint(56, 99)
 
 
 def level(split: str, r: random.Random) -> int:
+    if split == "v2":
+        return r.choice(V2_LEVELS)
     if split == "vhard":
         return r.choice(range(5, 100, 10))
     if split == "train":
@@ -237,6 +241,8 @@ def level(split: str, r: random.Random) -> int:
 
 
 def value(split: str, r: random.Random) -> int | float:
+    if split == "v2":
+        return r.randint(1000, 9999)
     if split == "vhard":
         return round(r.randint(1001, 9999) / 10, 1)
     if split == "train":
@@ -389,7 +395,7 @@ def generate(seed: int = 42, n_train: int = 2400, n_val: int = 300, n_test: int 
 
 
 def first_word(text: str) -> str:
-    w = re.sub(r"^(please|can you|hey|could you|i need you to|ok|kindly|would you|quick)\s+", "", text.lower()).split()
+    w = re.sub(r"^(please|can you|hey|could you|i need you to|ok|kindly|would you|quick|pls|yo|assistant,)\s+", "", text.lower()).split()
     return w[0] if w else ""
 
 
@@ -531,6 +537,80 @@ def generate_val_hard(seed: int = 18, n: int = 300, exclude: set[str] | None = N
         tries += 1
         assert tries < n * 200, "cannot fill val_hard"
         row = make_row(kinds_mix(1, r)[0], "vhard", "vhard", r)
+        if row["input"].lower() in seen:
+            continue
+        seen.add(row["input"].lower())
+        rows.append(row)
+    return rows
+
+
+# ---------------------------------------------------------------- stage 21: test_v2 (fresh frozen test; its own verbs,
+# templates, fillers and slot values, disjoint from train, val, val_hard and the old test; same generator logic)
+# Volume levels: every integer 0..100 is already used by some split, so v2 takes non-multiples of 5 that the old
+# frozen test never used (checked against runs/distill_s16_task2/data/test.frozen.jsonl). Days are shared by all splits.
+_OLD_TEST_LEVELS = {1, 3, 11, 18, 21, 22, 23, 28, 29, 33, 36, 39, 54, 63, 68, 78, 79, 81, 84, 86, 88, 91, 94, 96, 98, 99}
+V2_LEVELS = [v for v in range(1, 100) if v % 5 and v not in _OLD_TEST_LEVELS]
+_V2_POOLS = [
+    (STEMS, ["mortgage_docs", "quote_v4", "tickets_june", "bio_lab", "fundraiser", "recital_program", "coupon_list", "floorplan",
+             "speech_notes", "yearbook", "tax_form_b", "guest_menu"]),
+    (FOLDERS, ["Clips", "Legal", "Garden", "Retired", "Studio"]),
+    (QUERIES, ["water bills", "soccer photos", "recipe cards", "pet records", "tax refunds", "trip receipts"]),
+    (TITLES, ["orthodontist visit", "staff retreat", "drum lesson", "passport pickup", "science fair", "housewarming"]),
+    (LABELS_T, ["popcorn", "sauna", "dough", "mask"]),
+    (TEXTS, ["call grandpa", "pay the water bill", "buy stamps", "renew my license", "sign the form", "rake the leaves"]),
+    (APPS, ["Brave", "Zed", "Weather", "Books", "Calculator", "Godot"]),
+    (TIMES, ["5:45am", "2:50pm", "10:10pm", "11am", "4:20pm"]),
+    (PERSONS, ["Ines", "Yuki", "Tariq"]),
+    (CITIES, ["Lisbon", "Nairobi", "Quito"]),
+]
+for _pool, _vals_v2 in _V2_POOLS:
+    _pool["v2"] = _vals_v2
+EXTS["v2"] = ["odt", "webp", "tex", "epub"]
+UNITS["v2"] = [("cups", "milliliters"), ("acres", "hectares"), ("tablespoons", "teaspoons"), ("quarts", "deciliters")]
+_V2_TPL = {
+    "open_file": ["reopen {path}", "access {path}", "examine {path}", "glance at {path}"],
+    "search_files": ["rummage for {query}", "browse my files for {query}", "track down {query}", "sift through my files for {query}"],
+    "set_timer": ["countdown of {minutes} minutes", "alarm in {minutes} minutes", "clock {minutes} minutes", "hold a {minutes} minute countdown"],
+    "create_event": ["register {title} {day}", "insert {title} into my schedule {day}", "enter {title} in the calendar {day}", "pin {title} to my calendar {day}"],
+    "set_reminder": ["warn me to {text} {day}", "flag a reminder to {text} {day}", "tell me to {text} {day}"],
+    "create_note": ["author a note titled {title}", "craft a note named {title}", "produce a note titled {title}"],
+    "open_app": ["activate {app}", "wake up {app}", "power up {app}", "relaunch {app}"],
+    "set_volume": ["tune the volume to {level}", "level the audio at {level}", "speakers to {level}"],
+    "move_file": ["migrate {path} into {folder}", "drop {path} into {folder}", "shuffle {path} over to {folder}", "park {path} in {folder}"],
+    "convert_units": ["figure out {value} {from_unit} in {to_unit}", "quantify {value} {from_unit} into {to_unit}", "evaluate {value} {from_unit} in {to_unit}"],
+}
+for _k, _v in _V2_TPL.items():
+    TPL[_k]["v2"] = _v
+OPT["folder"]["v2"] = [" from my {folder} directory", " located in {folder}"]
+OPT["label"]["v2"] = [" marked {label}", " with the label {label}"]
+OPT["time"]["v2"] = [" at exactly {time}", " beginning {time}"]
+REMIND_LABEL["v2"] = [" to {label}"]
+_V2_MISSING = {
+    "open_file": ["access the file", "examine that document"], "search_files": ["rummage through my files", "sift through {folder}"],
+    "set_timer": ["alarm please", "countdown marked {label}"], "create_event": ["register {title} in my calendar", "pin something {day}"],
+    "set_reminder": ["warn me to {text}", "flag a reminder {day}"], "create_note": ["author a note", "craft a note located in {folder}"],
+    "open_app": ["activate an application", "wake up the program"], "set_volume": ["tune the volume", "level the audio"],
+    "move_file": ["migrate {path} somewhere", "park it in {folder}"], "convert_units": ["figure out {value} {from_unit}", "quantify it into {to_unit}"],
+}
+for _k, _v in _V2_MISSING.items():
+    MISSING[_k]["v2"] = _v
+AMBIG["v2"] = ["usual drill please", "proceed like always", "as discussed earlier", "execute the plan", "whichever one", "around {time} {title}"]
+OOS["v2"] = ["dm {person} a joke", "hail a cab to {city}", "lookup hotels in {city}", "wire money to {person}", "rate the restaurant online",
+             "subscribe me to a newsletter"]
+PREFIX["v2"] = ["", "", "pls ", "yo ", "assistant, "]
+SUFFIX["v2"] = ["", "", " ty", " when you can"]
+
+
+def generate_test_v2(seed: int = 21, n: int = 400, exclude: set[str] | None = None) -> list[dict[str, Any]]:
+    """Fresh frozen test for stage 21: split "v2" templates and values; scored once per final arm."""
+    r = random.Random(seed)
+    seen = set(exclude or ())
+    rows: list[dict[str, Any]] = []
+    tries = 0
+    while len(rows) < n:
+        tries += 1
+        assert tries < n * 200, "cannot fill test_v2"
+        row = make_row(kinds_mix(1, r)[0], "v2", "v2", r)
         if row["input"].lower() in seen:
             continue
         seen.add(row["input"].lower())

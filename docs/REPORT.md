@@ -215,6 +215,23 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Cost of the ensemble: 2.6–4.8× latency and 3× parameters.
 - Details: `runs/distill_s20_ensemble/RESULTS.md`.
 
+**Extended teacher pool & fresh `test_v2` (stage 21, overnight).** Pool extended from 2,670 to 7,104 (+4,434 items over 7 rounds, 242.1 min teacher GPU). Evaluated on both the old frozen test and a fresh frozen `test_v2` (400 items, disjoint templates/verbs/slot values; teacher exact 87.25 old / 76.75 `test_v2`).
+
+| n teacher | `test_v2` single | `test_v2` ens. | old test single | old test ens. |
+|---|---|---|---|---|
+| 2670 | 52.67 ± 2.36 | **58.25** | 59.75 ± 4.83 | 65.00 |
+| 5340 | 50.58 ± 2.04 | 52.00 (p=0.0066 ↓) | **62.75 ± 1.24** | **66.75** |
+| 7104 | 52.50 ± 6.86 | 55.50 | 61.75 ± 0.61 | **66.75** (p=1) |
+
+- Old test saturated at 66.75%; on `test_v2`, adding 4,434 teacher items did not beat `n=2670` and raised seed variance (`sd=6.86` at 7104).
+- **Post-hoc diagnostic (why `test_v2` regressed):**
+  - The new `s21` pool had nearly the same tool distribution as `s16+s19` (`abstain` 26.2% vs 27.8%).
+  - **Over-abstention on unseen verbs:** predicted `abstain` on `test_v2` (gold 112) rose from 142 (`2670`) → 190 (`5340`) → 203 (`7104`).
+  - **Underlying tool knowledge actually improved:** among false abstains (3-seed `avg_prob`), the top non-abstain tool was correct **66.7%** (36/54) at `2670`, **71.4%** (55/77) at `5340`, and **81.2%** (56/69) at `7104`. Scaling down `abstain:*` probabilities raised peak `tool%` from 80.00 (`2670`) to **85.00** (`7104`).
+  - **Coupled BIO tag collapse:** suppressing `abstain` barely moved `exact%` (`non_ab_ex%`: +0.00 at `2670`, +0.35 at `5340`, +1.74 at `7104`). On `n=7104`, **48/51** failed rescued items emitted **all `"O"` tags (`SPANS: {}`)** — missing even obvious tokens like `thursday`, `1977`, `Zed`. In `tool_lm/distill/t2_span.py`, `abstain:*` items are not masked from the BIO `tag_loss`, teaching the shared encoder to output `"O"` on uncertain/abstain-like inputs.
+  - **`val_hard` checkpoint selection mismatch:** at `n=5340` and `7104`, the highest-`val_hard` seeds gave the worst `test_v2` scores (`5340 s2`: `val_hard=56.33`, `test_v2=48.00`; `7104 s1`: `55.33`, `43.75`; `7104 s2`: `46.00`, `60.50`).
+- Plot: `docs/distill_t2_budget_curve_ext.png`. Details: `runs/distill_s21_overnight/RESULTS.md`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.
