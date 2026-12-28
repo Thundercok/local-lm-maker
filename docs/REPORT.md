@@ -232,6 +232,21 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
   - **`val_hard` checkpoint selection mismatch:** at `n=5340` and `7104`, the highest-`val_hard` seeds gave the worst `test_v2` scores (`5340 s2`: `val_hard=56.33`, `test_v2=48.00`; `7104 s1`: `55.33`, `43.75`; `7104 s2`: `46.00`, `60.50`).
 - Plot: `docs/distill_t2_budget_curve_ext.png`. Details: `runs/distill_s21_overnight/RESULTS.md`.
 
+**Masking BIO `tag_loss` on `abstain:*` items (stage 22, `n=2670`).** Single-variable controlled test of `mask_abstain_tags=True` in `tool_lm/distill/t2_span.py` (same pool, seeds, config, and `val_hard` selection as stage 19/21; zero new teacher calls).
+
+| Metric (`n=2670`) | Unmasked | Masked (`stage 22`) | Delta |
+|---|---|---|---|
+| `val_hard` (`vote` / `avg_prob`) | — | 47.67 / **49.00** | `avg_prob` preferred on `val_hard` |
+| old test single mean ± sd | 59.75 ± 4.83 | **64.08 ± 2.66** | +4.33 |
+| old test ensemble `vote` | 65.00 | **66.50** | +1.50 (`p=0.50`) |
+| `test_v2` single mean ± sd | 52.67 ± 2.36 | **56.67 ± 2.54** | +4.00 |
+| `test_v2` ensemble `vote` | 58.25 | 58.75 | +0.50 (`p=0.91`) |
+| `test_v2` ensemble `avg_prob` (raw, `scale=1.0`) | 57.25 | **63.75** | **+6.50** (83.1% of teacher) |
+| `test_v2` false-abstain top-2 exact recovery | 0 / 36 (0.0%) | **23 / 42 (54.8%)** | fixes `SPANS: {}` collapse |
+| `test_v2` `non_ab_ex%` (if `abstain` suppressed) | 57.99 | **73.26** | +15.27 |
+
+- Details: `runs/distill_s22_mask_tags/report.json`. Code: `tool_lm/distill/stage22_mask_tags.py`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.

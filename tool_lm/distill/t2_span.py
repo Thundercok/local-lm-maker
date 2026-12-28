@@ -110,9 +110,10 @@ class Net(nn.Module):
 
 class SpanBiLSTM:
     def __init__(self, seed: int = 42, hid: int = 128, layers: int = 2, wdim: int = 64, cdim: int = 32, chid: int = 48,
-                 drop: float = 0.3, word_drop: float = 0.25, lr: float = 2e-3, epochs: int = 40, batch: int = 32, patience: int = 6) -> None:
+                 drop: float = 0.3, word_drop: float = 0.25, lr: float = 2e-3, epochs: int = 40, batch: int = 32, patience: int = 6,
+                 mask_abstain_tags: bool = False) -> None:
         self.cfg = dict(seed=seed, hid=hid, layers=layers, wdim=wdim, cdim=cdim, chid=chid, drop=drop, word_drop=word_drop, lr=lr,
-                        epochs=epochs, batch=batch, patience=patience)
+                        epochs=epochs, batch=batch, patience=patience, mask_abstain_tags=mask_abstain_tags)
         torch.set_num_threads(4)
 
     def _tensors(self, seqs: list[list[str]], word_drop: float = 0.0, rng: random.Random | None = None) -> tuple[torch.Tensor, ...]:
@@ -160,6 +161,8 @@ class SpanBiLSTM:
                 y = torch.tensor([Li[x[1]] for x in bt])
                 yt = torch.full(mask.shape, -100, dtype=torch.long)
                 for i, x in enumerate(bt):
+                    if cfg["mask_abstain_tags"] and x[1].startswith("abstain"):
+                        continue
                     yt[i, : len(x[2])] = torch.tensor([Ti[t] for t in x[2]])
                 lc, lt = self.net(w, c, mask)
                 loss = F.cross_entropy(lc, y) + F.cross_entropy(lt.reshape(-1, len(self.tags)), yt.reshape(-1), ignore_index=-100)
