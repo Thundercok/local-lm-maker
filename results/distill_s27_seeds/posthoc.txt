@@ -1,0 +1,10 @@
+post hoc (after the test was scored): dev accuracy by group, per predictor
+ft_teacher_s42 {'tool': 98.04, 'missing': 97.98, 'out_of_scope': 80.67}
+ft_teacher_s1 {'tool': 98.04, 'missing': 95.96, 'out_of_scope': 58.0}
+ft_teacher_s2 {'tool': 100, 'missing': 96.97, 'out_of_scope': 76.67}
+ft_teacher_s3 {'tool': 94.12, 'missing': 96.97, 'out_of_scope': 53.33}
+ft_teacher_s4 {'tool': 90.2, 'missing': 96.97, 'out_of_scope': 70.0}
+ens_avg_42_1_2 {'tool': 100, 'missing': 96.97, 'out_of_scope': 77.33}
+scratch_teacher {'tool': 96.08, 'missing': 96.97, 'out_of_scope': 58.67}
+scratch_base {'tool': 96.08, 'missing': 96.97, 'out_of_scope': 32.67}
+spearman dev-OOS-only vs test: 1.0

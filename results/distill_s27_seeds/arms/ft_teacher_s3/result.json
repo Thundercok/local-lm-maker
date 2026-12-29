@@ -1,0 +1,38 @@
+{
+  "arm": "ft_teacher",
+  "seed": 3,
+  "rows": 5070,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.0772,
+      "val_hard_exact": 76.67,
+      "val_hard_tool": 84.0,
+      "valid_json": 99.67,
+      "s": 616.8
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0117,
+      "val_hard_exact": 78.67,
+      "val_hard_tool": 88.33,
+      "valid_json": 100.0,
+      "s": 1386.0
+    }
+  ],
+  "best_epoch": 2,
+  "val_hard_exact": 78.67,
+  "fit_s": 1386.1,
+  "config": {
+    "rank": 16,
+    "scale": 2.0,
+    "dropout": 0.0,
+    "num_layers": 24,
+    "lr": 0.0002,
+    "warmup": 20,
+    "clip": 1.0,
+    "batch": 8,
+    "epochs": 2,
+    "weight_decay": 0.01
+  }
+}

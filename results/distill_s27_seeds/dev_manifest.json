@@ -1,0 +1,36 @@
+{
+  "n": 300,
+  "by_kind": {
+    "out_of_scope": 150,
+    "missing_reminder": 52,
+    "convert_units": 15,
+    "set_volume": 9,
+    "missing_timer": 14,
+    "missing_volume": 33,
+    "set_timer": 27
+  },
+  "by_partition": {
+    "oos_train": 32,
+    "oos_val": 38,
+    "train": 160,
+    "val": 42,
+    "test": 23,
+    "oos_test": 5
+  },
+  "sha256": "927ac9ded3880f42aa3c5d70cd4af43ba512dc03f21e544dbede2ac4f3023284",
+  "seed": 27,
+  "rule": "CLINC items not in the stage 26 test; non-OOS items are near-duplicates of stage 26 test items (fresh ones are kept for the test); out_of_scope from clusters outside CLINC's test partitions",
+  "test_side_available": {
+    "set_timer": 6,
+    "create_event": 0,
+    "set_reminder": 0,
+    "set_volume": 0,
+    "convert_units": 4,
+    "missing_timer": 1,
+    "missing_event": 0,
+    "missing_reminder": 19,
+    "missing_volume": 4,
+    "missing_convert": 0,
+    "out_of_scope": 1038
+  }
+}

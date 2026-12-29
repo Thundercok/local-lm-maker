@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "dev_acc": {
+    "42": 89.33,
+    "1": 77.33,
+    "2": 87.33,
+    "3": 74.67,
+    "4": 82.33
+  },
+  "rule": "vote",
+  "rule_dev_acc": {
+    "avg_prob": 87.67,
+    "vote": 87.67
+  },
+  "dev_acc_other": {
+    "scratch_base": 64.67,
+    "scratch_teacher": 77.67
+  },
+  "written_at": "2026-12-30T00:31:26"
+}

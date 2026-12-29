@@ -1060,6 +1060,31 @@
    "reason": "log or run marker",
    "sha256": "bbe5bebf44fecd04a45ef8c8936728b9b59025ba4b2e4171bc951ede4c377071"
   },
+  "distill_s27_seeds/arms/ft_teacher_s3/best.safetensors": {
+   "bytes": 35229004,
+   "reason": "checkpoint",
+   "sha256": "4c561da876675bf49da12f1985f4acf9bf7a3c1708d8381815cb43e1974a5106"
+  },
+  "distill_s27_seeds/arms/ft_teacher_s4/best.safetensors": {
+   "bytes": 35229004,
+   "reason": "checkpoint",
+   "sha256": "05884d81a143fa7aa423d443a945d9213f14a8f0423d28ce735563bdb4e9d376"
+  },
+  "distill_s27_seeds/devscore.log": {
+   "bytes": 2166,
+   "reason": "log or run marker",
+   "sha256": "24847e5f4113a55205c922a73a5cc29bb42e116afce2b2446ad22afbbd6ff9e1"
+  },
+  "distill_s27_seeds/score.log": {
+   "bytes": 1298,
+   "reason": "log or run marker",
+   "sha256": "7ebd0568529993a03dbee5893bbeb007cbd08c2d83b08c0edd14e0a410f8c88c"
+  },
+  "distill_s27_seeds/train.log": {
+   "bytes": 783,
+   "reason": "log or run marker",
+   "sha256": "53d77c24e264c3800d0ad5acc3974230a9c3eb515c0ba8dc58b1811635dd7fff"
+  },
   "distill_s2_try/D_all_s42.log": {
    "bytes": 1775,
    "reason": "log or run marker",
@@ -3061,6 +3086,114 @@
    "bytes": 23282,
    "sha256": "3c3f94ef29eb0bf72ddb794f5aab9dfd33be6c1b0a3ff99b9b4a02b3b1b61c93"
   },
+  "distill_s27_seeds/RESULTS.md": {
+   "bytes": 5595,
+   "sha256": "7f5a3d29fc5c5d831ee5a55f2b83063020dc3eb0f768df518172b9393be55a4e"
+  },
+  "distill_s27_seeds/arms/ft_teacher_s3/result.json": {
+   "bytes": 660,
+   "sha256": "939551de95a73f01db5d4b9777cd30956ab3937c0c730111015ebf38e817a7ed"
+  },
+  "distill_s27_seeds/arms/ft_teacher_s4/result.json": {
+   "bytes": 658,
+   "sha256": "dec6e82be121ae8ab5581c072dccdc796881d19c611df1bce6a36870276490a2"
+  },
+  "distill_s27_seeds/choice.json": {
+   "bytes": 321,
+   "sha256": "aaddab1e3e9e400d19c36cc2248cb7f1ffc9693c288de84f6aa3466ccf99d982"
+  },
+  "distill_s27_seeds/clinc_dev.jsonl": {
+   "bytes": 51946,
+   "sha256": "927ac9ded3880f42aa3c5d70cd4af43ba512dc03f21e544dbede2ac4f3023284"
+  },
+  "distill_s27_seeds/clinc_test_v2.frozen.jsonl": {
+   "bytes": 71459,
+   "sha256": "93d7a62fd86771dbcd8b1121d54a279a1e1cc79364378793a12a6225b0811300"
+  },
+  "distill_s27_seeds/dev_manifest.json": {
+   "bytes": 928,
+   "sha256": "c9880380ab9ea0e5842bd721a2bae3a6d4f7bcfcbcb0ed01169f17036cdc69e6"
+  },
+  "distill_s27_seeds/latency.json": {
+   "bytes": 634,
+   "sha256": "f50b11e67e313a80d8fc95e31d930f651bd4d17df5abf221a84e190dd7c6987c"
+  },
+  "distill_s27_seeds/manifest.json": {
+   "bytes": 821,
+   "sha256": "415c123fcdfa42f177d470544bb1425e8a96b24822df6a47a1faf8f16961f376"
+  },
+  "distill_s27_seeds/posthoc.txt": {
+   "bytes": 674,
+   "sha256": "8e9eec7b3fa4f2adfb908916b9a5df6fb236bbe5fe0db3b97d066c08604fde36"
+  },
+  "distill_s27_seeds/preds/ft_teacher_s1.jsonl": {
+   "bytes": 101620,
+   "sha256": "57f820f444706c4ae3453691466b4575b9c660802359a0d2f4e73506667cf290"
+  },
+  "distill_s27_seeds/preds/ft_teacher_s2.jsonl": {
+   "bytes": 101255,
+   "sha256": "82a80ab39ba2ff099f6b7b7212f1da06c83c9e38aa3f8b698610a55683a2507d"
+  },
+  "distill_s27_seeds/preds/ft_teacher_s3.jsonl": {
+   "bytes": 101898,
+   "sha256": "ed34d223f9ba1134e15c7d7ffed4a8b6ca64c67253b37122abc6ab152074fa54"
+  },
+  "distill_s27_seeds/preds/ft_teacher_s4.jsonl": {
+   "bytes": 101411,
+   "sha256": "bc321231aefc771ae62157ec8def9dfd7eaf98f8b15739200b94340f76c0ef42"
+  },
+  "distill_s27_seeds/preds/ft_teacher_s42.jsonl": {
+   "bytes": 101088,
+   "sha256": "b995e215d83085ee8cbe995736ef1279dc32f7f68e6739265150c1ffc322f5f1"
+  },
+  "distill_s27_seeds/preds/scratch_base.jsonl": {
+   "bytes": 100824,
+   "sha256": "6f38cc77fba317fbfd27c404b05ba05c1c5191fcff6433230e0ece399b432d7e"
+  },
+  "distill_s27_seeds/preds/scratch_teacher.jsonl": {
+   "bytes": 101237,
+   "sha256": "57d3f27121b974a36c1dd1c6ea4880ae74ba6664b902426feb8d1ce7cfc55609"
+  },
+  "distill_s27_seeds/preds_dev/ens_avg_42_1_2.jsonl": {
+   "bytes": 74613,
+   "sha256": "80fffe6370630905389a01fa773279641fd15307bcf7755ed2fdb8f0a2c8f684"
+  },
+  "distill_s27_seeds/preds_dev/ft_teacher_s1.jsonl": {
+   "bytes": 74726,
+   "sha256": "00c353d9b5a24749e74ed2c6fba57bf585b704fbd37dfbf92f866d4cbb34c022"
+  },
+  "distill_s27_seeds/preds_dev/ft_teacher_s2.jsonl": {
+   "bytes": 74599,
+   "sha256": "59c4c917b716430b8b2a3523e29e7c827ab0d16da2e3eb17e18ec88d4d0a1129"
+  },
+  "distill_s27_seeds/preds_dev/ft_teacher_s3.jsonl": {
+   "bytes": 74989,
+   "sha256": "9b655385daf9c8d6a8fc32afa79a8a522ae4960d92f9f3c40292ee0bed8d947b"
+  },
+  "distill_s27_seeds/preds_dev/ft_teacher_s4.jsonl": {
+   "bytes": 74623,
+   "sha256": "3f098a4070d09b5b41ff0f4c0706fede323786699a0c7a35e0698e0dbc69ff36"
+  },
+  "distill_s27_seeds/preds_dev/ft_teacher_s42.jsonl": {
+   "bytes": 74505,
+   "sha256": "51585c47d7ce558be5c28d982589402e2a205a1902b26ad64b594b3cf15c903d"
+  },
+  "distill_s27_seeds/preds_dev/scratch_base.jsonl": {
+   "bytes": 73810,
+   "sha256": "8ccb57fb0e687817c8b0d1b410768850da9f1c1e73f56f478a8a810c82331d5c"
+  },
+  "distill_s27_seeds/preds_dev/scratch_teacher.jsonl": {
+   "bytes": 74429,
+   "sha256": "41764a120afbf8648ccdcad50bee7b8a0403ed9682f14f953f8feb89f687b5ca"
+  },
+  "distill_s27_seeds/prereg.json": {
+   "bytes": 3848,
+   "sha256": "558c4f2f171712e7383a40c7e097acda28f5d20624e7ec4207b28ace52ff81d1"
+  },
+  "distill_s27_seeds/report.json": {
+   "bytes": 9245,
+   "sha256": "f707e518e0f75e49569b8e63f1a00fc5637f937938672be949aba5a0c6c7ca06"
+  },
   "distill_s2_try/D_all_s42/config.json": {
    "bytes": 575,
    "sha256": "978921ec2d43905606e55c6c241da96319830908ff41bb55f5aa73b4e4b37e07"
@@ -3710,13 +3843,13 @@
    "sha256": "3054e5ee0a632259c3ff43bdaebcdd4e88191a76d02a4e9ab5cb786140daa25e"
   }
  },
- "git": "83f14afc",
+ "git": "5355b8cc",
  "licenses": {
   "distill_s24_massive": "MASSIVE 1.1 en-US (FitzGerald et al. 2022), CC BY 4.0, https://github.com/alexa/massive",
   "distill_s25_realtext": "MASSIVE 1.1 en-US (FitzGerald et al. 2022), CC BY 4.0, https://github.com/alexa/massive",
   "distill_s26_pretrained": "CLINC150 (Larson et al. 2019), CC BY 3.0, https://github.com/clinc/oos-eval"
  },
- "made_at": "2026-12-29T23:45:37",
+ "made_at": "2026-12-30T00:37:06",
  "stages": [
   "distill_s10_amplify",
   "distill_s11_replicate",
@@ -3736,6 +3869,7 @@
   "distill_s24_massive",
   "distill_s25_realtext",
   "distill_s26_pretrained",
+  "distill_s27_seeds",
   "distill_s2_try",
   "distill_s3_linear",
   "distill_s4_scale",
@@ -3745,5 +3879,5 @@
   "distill_s8_heldout",
   "distill_s9_power"
  ],
- "total_bytes": 44064933
+ "total_bytes": 45517349
 }

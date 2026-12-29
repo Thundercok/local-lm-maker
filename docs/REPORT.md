@@ -329,6 +329,28 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Limits: argument values are not scored (CLINC has no labels for them). Many CLINC requests paraphrase a few seed phrases, so the p-values are optimistic: the 386 items form 196 near-duplicate clusters, and a cluster bootstrap gives 95% CI +9.6 to +22.0 for seed 42 vs scratch_teacher, −3.4 to +10.2 for seed 1. The rules drop requests they cannot label. One pretrained model, one LoRA config.
 - Details: `runs/distill_s26_pretrained/RESULTS.md`, `report.json`, `prereg.json`, `posthoc.txt`. Code: `tool_lm/distill/stage26.py`.
 
+**Removing the lucky seed (stage 27, CLINC150).** Stage 26 showed that the LoRA student's score depends on the seed, and that `val_hard` cannot see it. Two fixes, pre-registered before the new test existed: (Q1) pick the seed on a human-text dev set; (Q2) majority-vote three seeds. Dev: 300 CLINC requests not in the stage 26 test (150 non-OOS, which are near-duplicates of stage 26 test items, plus 150 out_of_scope from fresh clusters). Test v2: 400 fresh requests, cluster-disjoint from the stage 26 test and from dev (same kind, token Jaccard ≥ 0.5, single link), frozen with sha256 and scored once. Same rule-proxy labels; nothing hand-labelled. CLINC has few non-OOS requests left, so the test is 366 out_of_scope + 24 missing_argument + 10 tool. Seeds 3 and 4 were trained with the stage 26 config, giving 5 seeds. On dev, `avg_prob` decoding and vote tied (87.67), so vote was used, as pre-registered.
+
+| Predictor (test v2, 400) | Label acc | out_of_scope (366) | Non-OOS (34) | Dev acc | val_hard exact |
+|---|---|---|---|---|---|
+| **seed 42** (dev pick, Q1) | 86.25 | 85.25 | 97.06 | 89.33 | 80.00 |
+| seed 2 (val_hard pick) | 79.25 | 77.32 | 100 | 87.33 | 84.67 |
+| seed 4 | 75.25 | 73.77 | 91.18 | 82.33 | 69.33 |
+| seed 1 | 56.50 | 52.73 | 97.06 | 77.33 | 80.00 |
+| seed 3 | 49.75 | 45.90 | 91.18 | 74.67 | 78.67 |
+| **vote of seeds 42, 1, 2** (Q2) | 80.50 | 78.69 | 100 | 87.67 | – |
+| worst of the 10 three-seed votes (1, 3, 4) | 63.50 | 60.93 | 91.18 | – | – |
+| scratch_teacher (3-seed `avg_prob`) | 61.00 | 58.20 | 91.18 | 77.67 | – |
+| scratch_base | 33.50 | 29.51 | 76.47 | 64.67 | – |
+
+- **Q1 GO:** the dev-picked seed beats scratch_teacher: 118/17, p = 8.6e-20, +25.25 points, cluster-bootstrap 95% CI +20.2 to +30.5. Dev ranks the 5 seeds exactly as the test does (Spearman 1.0; `val_hard` 0.46), so the dev pick is also the best test seed. Post hoc, the out_of_scope half of dev alone (no stage 26 near-duplicates) gives the same ranking.
+- **Q2 GO:** the vote of seeds 42, 1, 2 beats scratch_teacher (102/24, p = 1.2e-12, +19.5, CI +14.4 to +24.8), and all 10 three-of-five votes score above it. The worst one is only 2.5 points above (63.50 vs 61.00, not tested).
+- The vote narrows the spread (label acc sd 15.6 → 6.5, minimum 49.75 → 63.50) but is below the dev-picked single seed (4/27, p = 3.4e-05) and costs 3 models per request. The better fix is to pick the seed on dev.
+- The seed problem is real and larger here: on test v2 the 5 seeds range from 49.75 to 86.25, and seed 3 is below scratch_teacher (50/95, p = 0.00023). Almost all of the spread is out_of_scope; non-OOS stays at 91–100.
+- Cost: 5 seeds × 16–23 min of training (18.7 mean) on an M1 16 GB; 34 MB per adapter on a 276 MB base model; about 250–275 ms per request for one LoRA model vs about 6.5 ms for the scratch ensemble.
+- Limits: the test is 92% out_of_scope, so tool-call accuracy is barely measured (10 tool items, 6 of 11 kinds absent). Dev non-OOS items are near-duplicates of the stage 26 test. Rule-proxy gold, label level only, one base model and one LoRA config. A choice among 5 seeds on 300 dev items is one draw; the perfect rank correlation may not hold for other seeds.
+- Details: `runs/distill_s27_seeds/RESULTS.md`, `report.json`, `prereg.json`, `choice.json`, `posthoc.txt`. Code: `tool_lm/distill/stage27.py`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.

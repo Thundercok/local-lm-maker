@@ -1,0 +1,55 @@
+{
+  "questions": {
+    "Q1": "Does choosing the LoRA seed on human-written dev text (instead of synthetic val_hard) pick a seed that beats scratch_teacher on a fresh human-written test?",
+    "Q2": "Does a 3-seed LoRA ensemble remove the dependence on a lucky seed (out_of_scope swing) and beat scratch_teacher?"
+  },
+  "test": "clinc_test_v2: 400 CLINC150 requests labelled by stage26.label; every fresh non-OOS item (CLINC has few left) plus out_of_scope items from CLINC's ('test', 'oos_test') partitions, one per near-duplicate cluster, up to half from the named OOS intents and the rest CLINC's `oos` queries; no item in the same cluster (same kind, token Jaccard >= 0.5, single link) as any stage 26 test or dev item; exact repeats of any training, teacher or validation input removed; frozen with sha256 before any model sees it. Known from counts before this file: about 34 non-OOS items in 5 kinds and about 366 out_of_scope, so the test is mostly out_of_scope",
+  "dev": {
+    "file": "runs/distill_s27_seeds/clinc_dev.jsonl",
+    "sha256": "927ac9ded3880f42aa3c5d70cd4af43ba512dc03f21e544dbede2ac4f3023284",
+    "use": "seed choice (Q1) and ensemble rule (Q2) only"
+  },
+  "primary_metric": "label accuracy (tool name or abstain reason equals the rule label), raw greedy output, no constrained decoding",
+  "arms": {
+    "ft_teacher_s{42,1,2}": "stage 26 adapters, unchanged",
+    "ft_teacher_s{3,4}": "new seeds, stage 26 config and data, epoch by val_hard",
+    "S*": "dev-chosen seed (Q1)",
+    "valhard_pick": "seed with the best val_hard exact (the stage 26 rule), for comparison",
+    "E": "ensemble of seeds 42, 1, 2 (Q2); rule = avg_prob (next-token probabilities averaged over the 3 models, greedy, unconstrained) or vote (majority of the 3 greedy labels; no majority -> S*'s output among them, else the dev-best of the 3); the rule with higher dev label accuracy wins, vote on ties",
+    "scratch_teacher": "stage 22 masked n=2670, 3-seed avg_prob ensemble (same rows as ft_teacher)",
+    "scratch_base": "stage 19 n=0, 3-seed avg_prob ensemble"
+  },
+  "config": {
+    "rank": 16,
+    "scale": 2.0,
+    "dropout": 0.0,
+    "num_layers": 24,
+    "lr": 0.0002,
+    "warmup": 20,
+    "clip": 1.0,
+    "batch": 8,
+    "epochs": 2,
+    "weight_decay": 0.01
+  },
+  "seeds": [
+    42,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ensemble_seeds": [
+    42,
+    1,
+    2
+  ],
+  "rules": {
+    "Q1": "S* = the ft_teacher seed with the highest dev label accuracy (ties: earlier in seeds). GO if S* beats scratch_teacher on test_v2 label accuracy with exact McNemar p < 0.05 AND cluster-bootstrap 95% CI lower bound > 0 AND S* non-OOS accuracy >= scratch_teacher non-OOS accuracy - 10.0; KILL if S* <= scratch_teacher on label accuracy; ITERATE otherwise.",
+    "Q2": "E = ensemble of seeds 42, 1, 2 with the rule chosen on dev. GO if E passes the same three tests as Q1 against scratch_teacher AND every one of the C(5,3) = 10 three-seed ensembles (same rule) is above scratch_teacher on label accuracy (no lucky draw needed); KILL if E <= scratch_teacher on label accuracy; ITERATE otherwise."
+  },
+  "secondary": "Spearman of dev vs test and val_hard vs test over the 5 seeds; regret (best test seed - S*); sd and min of out_of_scope accuracy over 5 single seeds vs over the 10 three-seed ensembles; per-group accuracy (tool, missing, out_of_scope); E vs S*; vs scratch_base; train minutes, MB on disk, ms per request",
+  "scoring_once": "each predictor scored on the frozen test once; predictions saved; a rerun refuses to overwrite",
+  "amendment": "first prereg (same minute, before the test file existed) said 'half oos intent'; the test partitions have only 98 one-per-cluster groups from the named OOS intents, so the rest comes from CLINC's oos queries. No model output seen.",
+  "git": "b73fb337",
+  "written_at": "2026-12-29T23:41:56"
+}

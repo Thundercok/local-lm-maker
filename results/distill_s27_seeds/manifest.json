@@ -1,0 +1,26 @@
+{
+  "n": 400,
+  "by_kind": {
+    "out_of_scope": 366,
+    "set_timer": 6,
+    "missing_reminder": 19,
+    "missing_volume": 4,
+    "convert_units": 4,
+    "missing_timer": 1
+  },
+  "by_partition": {
+    "oos_test": 268,
+    "test": 107,
+    "train": 21,
+    "val": 4
+  },
+  "clusters": 396,
+  "seed": 28,
+  "test_sha256": "93d7a62fd86771dbcd8b1121d54a279a1e1cc79364378793a12a6225b0811300",
+  "prereg_sha256": "558c4f2f171712e7383a40c7e097acda28f5d20624e7ec4207b28ace52ff81d1",
+  "dev_sha256": "927ac9ded3880f42aa3c5d70cd4af43ba512dc03f21e544dbede2ac4f3023284",
+  "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "source": "https://github.com/clinc/oos-eval data/data_full.json @ 828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "license": "CC BY 3.0",
+  "frozen_at": "2026-12-29T23:41:59"
+}

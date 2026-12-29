@@ -1,0 +1,30 @@
+{
+  "scratch_base": {
+    "ms_single_median": 6.56,
+    "ms_per_item_batched": 1.41
+  },
+  "scratch_teacher": {
+    "ms_single_median": 6.42,
+    "ms_per_item_batched": 1.42
+  },
+  "ft_teacher_s42": {
+    "ms_single_median": 272.23,
+    "ms_per_item_batched": 72.31
+  },
+  "ft_teacher_s1": {
+    "ms_single_median": 252.61,
+    "ms_per_item_batched": 71.95
+  },
+  "ft_teacher_s2": {
+    "ms_single_median": 258.9,
+    "ms_per_item_batched": 72.31
+  },
+  "ft_teacher_s3": {
+    "ms_single_median": 263.45,
+    "ms_per_item_batched": 70.85
+  },
+  "ft_teacher_s4": {
+    "ms_single_median": 274.02,
+    "ms_per_item_batched": 71.17
+  }
+}

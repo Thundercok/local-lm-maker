@@ -3,8 +3,8 @@
 A copy of the finished stages' files from the git-ignored `runs/` folder, made by `python -m tool_lm.distill.snapshot`.
 Paths mirror `runs/`: a doc that cites `runs/distill_sNN_x/RESULTS.md` means `results/distill_sNN_x/RESULTS.md` here.
 
-- Stages: 26 (s10_amplify, s11_replicate, s12_real, s13_realtrain, s14_outcome, s15_threshold, s16_task2, s17_span, s18_valhard, s19_t2budget, s1_qwen3_8b, s20_ensemble, s21_overnight, s22_mask_tags, s23_confirm, s24_massive, s25_realtext, s26_pretrained, s2_try, s3_linear, s4_scale, s5_spec, s6_fewshot, s7_human, s8_heldout, s9_power).
-- Files: 593, 44.1 MB; source commit `83f14afc`.
+- Stages: 27 (s10_amplify, s11_replicate, s12_real, s13_realtrain, s14_outcome, s15_threshold, s16_task2, s17_span, s18_valhard, s19_t2budget, s1_qwen3_8b, s20_ensemble, s21_overnight, s22_mask_tags, s23_confirm, s24_massive, s25_realtext, s26_pretrained, s27_seeds, s2_try, s3_linear, s4_scale, s5_spec, s6_fewshot, s7_human, s8_heldout, s9_power).
+- Files: 620, 45.5 MB; source commit `5355b8cc`.
 - `MANIFEST.json`: sha256 of every file; also every file left out, with its sha256 and why; `duplicates` maps a left-out copy to the kept file.
 - Check: `python -m tool_lm.distill.snapshot --check`. Retrain students on a CPU and compare: `python -m tool_lm.distill.reproduce --list`.
 

@@ -225,6 +225,7 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Ensemble method (updated in stage 23): average the probabilities (`avg_prob`), not majority vote. `val_hard` preferred `avg_prob` once the BIO loss is masked on abstain items (stage 22, at n=2670 and n=7104). On the fresh, pre-registered `test_v3` it beat vote: 58.50 vs 53.75 (27/8, p = 0.0019).
 - Mask the BIO tag loss on abstain items (`mask_abstain_tags=True`). On `test_v3`, masked beats unmasked at n=2670 with `avg_prob`: 58.50 vs 52.50 (47/23, p = 0.0056; +6.00 points, 95% CI +2.00 to +10.00). That is 82.7% of the teacher (70.75).
 - `test_v2` is now a dev set; `test_v3` is the clean test. Details: `runs/distill_s23_confirm/RESULTS.md`.
+- **Fine-tune with LoRA, train several seeds, pick on human text (stages 26–27).** On human-written requests, Qwen2.5-0.5B-Instruct-4bit + LoRA on the rule + teacher rows beats the from-scratch student, but the seed matters (out_of_scope accuracy 46–85% over 5 seeds). Train 3–5 seeds (about 19 min each on an M1) and keep the one with the best label accuracy on a small human-text dev set labelled by fixed rules (300 CLINC requests here). Do not pick on synthetic `val_hard`. On a fresh test the dev pick scored 86.25 vs 61.00 for the scratch ensemble (118/17, p = 8.6e-20). A 3-seed vote is a weaker fallback (80.50) at 3× the latency. Details: `runs/distill_s27_seeds/RESULTS.md`.
 
 ## Caveats
 
@@ -235,7 +236,7 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - The boundary set was designed after looking at the fresh-test errors (stage 6). The later tests were not, but the kinds of work they cover are the same.
 - One student family (linear n-gram) and one teacher (Qwen3-8B-4bit). Amplification costs about 1 regression item in 40 on held-out v2 (not significant; not seen on v3).
 - p-values are per comparison, with no correction across the many arms.
-- **The from-scratch task 2 student does not yet transfer to human text.** On MASSIVE (crowd-written, rule-proxy labels) teacher data made the student over-abstain (stage 24: 47.75 vs 58.00 baseline, 43/84, p = 0.00035). Neither abstain-probability scaling nor teacher labels on 1,500 human inputs beat baseline on a fresh test (stage 25: 60.56 vs 59.15, 33/30, p = 0.8). On CLINC150, fine-tuning Qwen2.5-0.5B with LoRA on the same rows did better (stage 26: 90.16 vs 74.61, 66/6, p = 7.3e-14), but the size of the win depends on the seed: the weakest of three scored 78.24 (44/30, p = 0.13).
+- **The from-scratch task 2 student does not yet transfer to human text.** On MASSIVE (crowd-written, rule-proxy labels) teacher data made the student over-abstain (stage 24: 47.75 vs 58.00 baseline, 43/84, p = 0.00035). Neither abstain-probability scaling nor teacher labels on 1,500 human inputs beat baseline on a fresh test (stage 25: 60.56 vs 59.15, 33/30, p = 0.8). On CLINC150, fine-tuning Qwen2.5-0.5B with LoRA on the same rows did better (stage 26: 90.16 vs 74.61, 66/6, p = 7.3e-14), but the size of the win depends on the seed: the weakest of three scored 78.24 (44/30, p = 0.13). Picking the seed on a rule-labelled human dev set fixed this on a fresh test (stage 27), but that test is 92% out_of_scope.
 
 ## Reproduce
 

@@ -1,0 +1,414 @@
+{
+  "n": 400,
+  "groups": {
+    "out_of_scope": 366,
+    "tool": 10,
+    "missing": 24
+  },
+  "manifest": {
+    "n": 400,
+    "by_kind": {
+      "out_of_scope": 366,
+      "set_timer": 6,
+      "missing_reminder": 19,
+      "missing_volume": 4,
+      "convert_units": 4,
+      "missing_timer": 1
+    },
+    "by_partition": {
+      "oos_test": 268,
+      "test": 107,
+      "train": 21,
+      "val": 4
+    },
+    "clusters": 396,
+    "seed": 28,
+    "test_sha256": "93d7a62fd86771dbcd8b1121d54a279a1e1cc79364378793a12a6225b0811300",
+    "prereg_sha256": "558c4f2f171712e7383a40c7e097acda28f5d20624e7ec4207b28ace52ff81d1",
+    "dev_sha256": "927ac9ded3880f42aa3c5d70cd4af43ba512dc03f21e544dbede2ac4f3023284",
+    "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "source": "https://github.com/clinc/oos-eval data/data_full.json @ 828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "license": "CC BY 3.0",
+    "frozen_at": "2026-12-29T23:41:59"
+  },
+  "choice": {
+    "seed": 42,
+    "dev_acc": {
+      "42": 89.33,
+      "1": 77.33,
+      "2": 87.33,
+      "3": 74.67,
+      "4": 82.33
+    },
+    "rule": "vote",
+    "rule_dev_acc": {
+      "avg_prob": 87.67,
+      "vote": 87.67
+    },
+    "dev_acc_other": {
+      "scratch_base": 64.67,
+      "scratch_teacher": 77.67
+    },
+    "written_at": "2026-12-30T00:31:26"
+  },
+  "predictors": {
+    "ft_teacher_s1": {
+      "label_acc": 56.5,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 52.73,
+      "balanced": 82.85,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 252.61,
+        "ms_per_item_batched": 71.95
+      }
+    },
+    "ft_teacher_s2": {
+      "label_acc": 79.25,
+      "non_oos": 100,
+      "tool": 100,
+      "missing": 100,
+      "out_of_scope": 77.32,
+      "balanced": 92.44,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 258.9,
+        "ms_per_item_batched": 72.31
+      }
+    },
+    "ft_teacher_s3": {
+      "label_acc": 49.75,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 45.9,
+      "balanced": 75.86,
+      "parsed": 99.75,
+      "latency": {
+        "ms_single_median": 263.45,
+        "ms_per_item_batched": 70.85
+      }
+    },
+    "ft_teacher_s4": {
+      "label_acc": 75.25,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 73.77,
+      "balanced": 85.15,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 274.02,
+        "ms_per_item_batched": 71.17
+      }
+    },
+    "ft_teacher_s42": {
+      "label_acc": 86.25,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 85.25,
+      "balanced": 93.69,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 272.23,
+        "ms_per_item_batched": 72.31
+      }
+    },
+    "scratch_base": {
+      "label_acc": 33.5,
+      "non_oos": 76.47,
+      "tool": 80.0,
+      "missing": 75.0,
+      "out_of_scope": 29.51,
+      "balanced": 61.5,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 6.56,
+        "ms_per_item_batched": 1.41
+      }
+    },
+    "scratch_teacher": {
+      "label_acc": 61.0,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 58.2,
+      "balanced": 79.96,
+      "parsed": 100,
+      "latency": {
+        "ms_single_median": 6.42,
+        "ms_per_item_batched": 1.42
+      }
+    },
+    "ens_vote_42_1_2": {
+      "label_acc": 80.5,
+      "non_oos": 100,
+      "tool": 100,
+      "missing": 100,
+      "out_of_scope": 78.69,
+      "balanced": 92.9,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_42_1_3": {
+      "label_acc": 67.75,
+      "non_oos": 94.12,
+      "tool": 100,
+      "missing": 91.67,
+      "out_of_scope": 65.3,
+      "balanced": 85.66,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_42_1_4": {
+      "label_acc": 78.0,
+      "non_oos": 94.12,
+      "tool": 100,
+      "missing": 91.67,
+      "out_of_scope": 76.5,
+      "balanced": 89.39,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_42_2_3": {
+      "label_acc": 78.25,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 76.5,
+      "balanced": 90.78,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_42_2_4": {
+      "label_acc": 84.0,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 82.79,
+      "balanced": 92.87,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_42_3_4": {
+      "label_acc": 75.25,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 73.77,
+      "balanced": 85.15,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_1_2_3": {
+      "label_acc": 67.0,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 64.21,
+      "balanced": 86.68,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_1_2_4": {
+      "label_acc": 74.5,
+      "non_oos": 97.06,
+      "tool": 100,
+      "missing": 95.83,
+      "out_of_scope": 72.4,
+      "balanced": 89.41,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_1_3_4": {
+      "label_acc": 63.5,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 60.93,
+      "balanced": 80.87,
+      "parsed": 100,
+      "latency": null
+    },
+    "ens_vote_2_3_4": {
+      "label_acc": 72.0,
+      "non_oos": 91.18,
+      "tool": 90.0,
+      "missing": 91.67,
+      "out_of_scope": 70.22,
+      "balanced": 83.96,
+      "parsed": 100,
+      "latency": null
+    }
+  },
+  "tests": {
+    "ft_teacher_s42 vs scratch_teacher": {
+      "fixed": 118,
+      "broken": 17,
+      "p": 8.6e-20,
+      "diff": 25.25,
+      "cluster_ci95": [
+        20.15,
+        30.5
+      ]
+    },
+    "ens_vote_42_1_2 vs scratch_teacher": {
+      "fixed": 102,
+      "broken": 24,
+      "p": 1.2e-12,
+      "diff": 19.5,
+      "cluster_ci95": [
+        14.39,
+        24.75
+      ]
+    },
+    "ft_teacher_s42 vs scratch_base": {
+      "fixed": 221,
+      "broken": 10,
+      "p": 5.9e-53,
+      "diff": 52.75,
+      "cluster_ci95": [
+        47.49,
+        58.08
+      ]
+    },
+    "ens_vote_42_1_2 vs scratch_base": {
+      "fixed": 204,
+      "broken": 16,
+      "p": 1.1e-42,
+      "diff": 47.0,
+      "cluster_ci95": [
+        41.46,
+        52.63
+      ]
+    },
+    "ens_vote_42_1_2 vs ft_teacher_s42": {
+      "fixed": 4,
+      "broken": 27,
+      "p": 3.4e-05,
+      "diff": -5.75,
+      "cluster_ci95": [
+        -8.52,
+        -3.03
+      ]
+    },
+    "ft_teacher_s2 vs scratch_teacher": {
+      "fixed": 99,
+      "broken": 26,
+      "p": 3.2e-11,
+      "diff": 18.25,
+      "cluster_ci95": [
+        13.15,
+        23.44
+      ]
+    },
+    "ft_teacher_s1 vs scratch_teacher": {
+      "fixed": 59,
+      "broken": 77,
+      "p": 0.14,
+      "diff": -4.5,
+      "cluster_ci95": [
+        -10.17,
+        1.24
+      ]
+    },
+    "ft_teacher_s3 vs scratch_teacher": {
+      "fixed": 50,
+      "broken": 95,
+      "p": 0.00023,
+      "diff": -11.25,
+      "cluster_ci95": [
+        -17.04,
+        -5.29
+      ]
+    },
+    "ft_teacher_s4 vs scratch_teacher": {
+      "fixed": 96,
+      "broken": 39,
+      "p": 1e-06,
+      "diff": 14.25,
+      "cluster_ci95": [
+        8.89,
+        19.75
+      ]
+    }
+  },
+  "verdict": {
+    "Q1": "GO",
+    "Q2": "GO"
+  },
+  "rules": {
+    "Q1": "S* = the ft_teacher seed with the highest dev label accuracy (ties: earlier in seeds). GO if S* beats scratch_teacher on test_v2 label accuracy with exact McNemar p < 0.05 AND cluster-bootstrap 95% CI lower bound > 0 AND S* non-OOS accuracy >= scratch_teacher non-OOS accuracy - 10.0; KILL if S* <= scratch_teacher on label accuracy; ITERATE otherwise.",
+    "Q2": "E = ensemble of seeds 42, 1, 2 with the rule chosen on dev. GO if E passes the same three tests as Q1 against scratch_teacher AND every one of the C(5,3) = 10 three-seed ensembles (same rule) is above scratch_teacher on label accuracy (no lucky draw needed); KILL if E <= scratch_teacher on label accuracy; ITERATE otherwise."
+  },
+  "seeds": {
+    "dev_acc": [
+      89.33,
+      77.33,
+      87.33,
+      74.67,
+      82.33
+    ],
+    "val_hard_exact": [
+      80.0,
+      80.0,
+      84.67,
+      78.67,
+      69.33
+    ],
+    "test_acc": [
+      86.25,
+      56.5,
+      79.25,
+      49.75,
+      75.25
+    ],
+    "test_oos": [
+      85.25,
+      52.73,
+      77.32,
+      45.9,
+      73.77
+    ],
+    "seeds": [
+      42,
+      1,
+      2,
+      3,
+      4
+    ],
+    "valhard_pick": 2,
+    "dev_pick": 42,
+    "spearman_dev_test": 1.0,
+    "spearman_valhard_test": 0.462,
+    "regret_dev_pick": 0.0,
+    "fit_min": [
+      16.2,
+      16.1,
+      18.8,
+      23.1,
+      19.1
+    ]
+  },
+  "variance": {
+    "single_oos_sd": 16.84,
+    "single_oos_min": 45.9,
+    "ens_oos_sd": 6.96,
+    "ens_oos_min": 60.93,
+    "single_acc_sd": 15.55,
+    "single_acc_min": 49.75,
+    "ens_acc_sd": 6.5,
+    "ens_acc_min": 63.5,
+    "all_ensembles_above_scratch_teacher": true
+  },
+  "cost": {
+    "base_model_mb": 276.2,
+    "adapter_mb": 33.6,
+    "single_mb": 309.8,
+    "ensemble_mb": 377.0,
+    "train_min_per_seed_mean": 18.7
+  }
+}
