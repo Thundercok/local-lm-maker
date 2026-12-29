@@ -306,6 +306,29 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Tool items are only 20% of `massive_test2` (data limit, vs 50% in stage 24), so it has little power on the over-abstention itself.
 - Details: `runs/distill_s25_realtext/RESULTS.md`, `report.json`, `prereg.json`. Code: `tool_lm/distill/stage25.py`.
 
+**Fine-tuned pretrained LM vs from-scratch student (stage 26, CLINC150).** Same training rows, different starting point: Qwen2.5-0.5B-Instruct-4bit + LoRA (rank 16, 2 epochs) against the from-scratch students of stages 19 and 22. Test: 386 human-written requests (CLINC150, CC BY 3.0), frozen with sha256; gold labels are rule proxies over CLINC intents (181 tool, 105 missing_argument, 100 out_of_scope). `prereg.json` was written before the test existed; each predictor scored once on raw greedy output. Primary metric: label accuracy (tool or abstain reason). The first LoRA config failed a smoke run (unstable loss, no valid JSON); scale, clipping and epochs were then set on `val_hard` only, before the test existed.
+
+| Predictor (CLINC150, 386) | Label acc | Tool items (181) | missing_argument (105) | out_of_scope (100) | Refused tool items |
+|---|---|---|---|---|---|
+| **ft_teacher, seed 42** (primary; rule + n=2670 teacher rows) | 90.16 | 93.37 | 86.67 | 88.0 | 12 |
+| ft_teacher, seed 2 | 84.72 | 90.06 | 84.76 | 75.0 | 17 |
+| ft_teacher, seed 1 | 78.24 | 87.29 | 90.48 | 49.0 | 18 |
+| ft_base, seed 42 (rule rows only) | 67.88 | 88.95 | 76.19 | 21.0 | 4 |
+| scratch_teacher (masked n=2670, 3-seed `avg_prob`) | 74.61 | 75.69 | 90.48 | 56.0 | 44 |
+| scratch_base (n=0, 3-seed `avg_prob`) | 68.13 | 80.66 | 88.57 | 24.0 | 27 |
+| 0.5B with few-shot prompt, no training | 51.04 | 88.40 | 5.71 | 31.0 | 1 |
+| teacher (Qwen3-8B-4bit) | 80.57 | 97.24 | 36.19 | 97.0 | 0 |
+
+- **Pre-registered GO:** ft_teacher seed 42 (one model) beats both 3-model ensembles: vs scratch_teacher 66/6, p = 7.3e-14, +15.55 points; vs scratch_base 96/11, p = 4.3e-18, +22.03 points.
+- **The size of the win depends on the seed.** Seed 42 is the best of three (mean 84.37, sample sd 5.97). Post hoc vs scratch_teacher: seed 2 58/19, p = 9.8e-06; seed 1 44/30, p = 0.13 (not significant).
+- The seeds differ mostly on out_of_scope (49 to 88). `val_hard` did not show it: seeds 42 and 1 both scored 80.0 there.
+- On tool items all three seeds beat scratch_teacher (post hoc): 33/1, p = 4.1e-09; 31/5, p = 1.3e-05; 25/4, p = 0.0001.
+- Teacher data helps the pretrained student: ft_teacher vs ft_base at seed 42 90/4, p = 3.2e-22; 3-seed means 84.37 vs 67.36. Most of the gain is on out_of_scope.
+- ft_teacher scores above the teacher (55/18, p = 1.7e-05), but the gold rules follow the same missing_argument convention as the training rows and the teacher does not, so this does not show a better model.
+- Cost: 276 MB base model + 34 MB adapter vs about 30 MB for a 3-model scratch ensemble; 16–19 min per ft_teacher seed on an M1 16 GB; 267–657 ms per request vs about 11 ms (the latency of identical-size models varied 2.5x, so read it as an order of magnitude).
+- Limits: argument values are not scored (CLINC has no labels for them). Many CLINC requests paraphrase a few seed phrases, so the p-values are optimistic: the 386 items form 196 near-duplicate clusters, and a cluster bootstrap gives 95% CI +9.6 to +22.0 for seed 42 vs scratch_teacher, −3.4 to +10.2 for seed 1. The rules drop requests they cannot label. One pretrained model, one LoRA config.
+- Details: `runs/distill_s26_pretrained/RESULTS.md`, `report.json`, `prereg.json`, `posthoc.txt`. Code: `tool_lm/distill/stage26.py`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.
