@@ -224,6 +224,7 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 | 5340 | 50.58 ± 2.04 | 52.00 (p=0.0066 ↓) | **62.75 ± 1.24** | **66.75** |
 | 7104 | 52.50 ± 6.86 | 55.50 | 61.75 ± 0.61 | **66.75** (p=1) |
 
+- sd in this table and in the stage 22 table and follow-up below is the population sd (ddof = 0) of 3 seeds; the sample sd, recomputed from the per-seed values in `results/distill_s21_overnight/report.json`, is 1.22x larger (this table, `test_v2`: 2.89, 2.50, 8.40; old test: 5.91, 1.52, 0.75). Stage 21/22 code now writes the sample sd.
 - Old test saturated at 66.75%; on `test_v2`, adding 4,434 teacher items did not beat `n=2670` and raised seed variance (`sd=6.86` at 7104).
 - **Post-hoc diagnostic (why `test_v2` regressed):**
   - The new `s21` pool had nearly the same tool distribution as `s16+s19` (`abstain` 26.2% vs 27.8%).
@@ -251,7 +252,8 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
   - old test: single mean 63.58 ± 0.42 (vs 61.75 ± 0.61 unmasked); `vote` **68.75** (vs 66.75 unmasked, `p=0.40`), `avg_prob` 68.50 (diagnostic `ab_scale=0.50`: 71.50).
   - `test_v2`: single mean 54.42 ± 3.68 (vs 52.50 ± 6.86 unmasked); `vote` 59.25 (vs 55.50 unmasked, `p=0.13`), `avg_prob` 59.50 (below masked `n=2670`'s **63.75**; `non_ab_ex%` at `ab_scale=0.0`: 65.28 vs 73.26 at `n=2670`).
   - False-abstain top-2 tool accuracy rose to **52/61 (85.2%)** on `test_v2` and **59/69 (85.5%)** on old test; exact span recovery on `test_v2` was 17/52 (32.7%) vs 5/56 (8.9%) unmasked.
-  - Likely reason `n=7104` masked trailed `n=2670` masked on `test_v2`: `val_hard` early-stopping stopped seeds 1 and 2 at **`ep=2` and `ep=4`** (vs `ep=17, 13, 12` at `n=2670`).
+  - Sample sd (n−1) for the stage 22 rows above, recomputed from `results/distill_s22_mask_tags/` (per-seed `preds/` for 2670, `report.json` for 7104): old test 3.26 (2670), 0.52 (7104); `test_v2` 3.11 (2670), 4.50 (7104).
+- Likely reason `n=7104` masked trailed `n=2670` masked on `test_v2`: `val_hard` early-stopping stopped seeds 1 and 2 at **`ep=2` and `ep=4`** (vs `ep=17, 13, 12` at `n=2670`).
 - Details: `runs/distill_s22_mask_tags/report.json`. Code: `tool_lm/distill/stage22_mask_tags.py`.
 
 **Confirmation on a fresh `test_v3` (stage 23).** `test_v2` was scored many times in stages 21–22, so it is now a **dev set**. Arms, primary test and decision rules were fixed in `prereg.json` before `test_v3` existed. `test_v3`: 400 items, new verbs, templates, fillers and slot values; disjointness from train, val, old test, `val_hard`, `test_v2` and all 8,679 teacher inputs is asserted in code; frozen with sha256; each arm scored once. Stage 19/22 checkpoints reused: no training, no new teacher labels. Teacher on `test_v3`: 70.75 exact (20.3 GPU min).

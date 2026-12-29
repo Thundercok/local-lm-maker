@@ -99,3 +99,14 @@ def test_headline_numbers_have_committed_raw_results():
     assert cited, "expected the docs to cite runs/ files"
     missing = [c for c in cited if not Path(c.replace("runs/", "results/", 1)).exists()]
     assert not missing, f"{len(missing)} cited result files are not in the repo: {missing[:5]}"
+
+
+def test_distill_stages_write_the_sample_sd():
+    """TL-04 regressed once (stages 21 and 22 went back to pstdev): every stage from 18 on writes the
+    sample sd over seeds, the convention of loop/report.py and distill/aggregate.py."""
+    offenders = []
+    for path in sorted(Path("tool_lm/distill").glob("stage*.py")):
+        m = re.match(r"stage(\d+)", path.stem)
+        if m and int(m.group(1)) >= 18 and "pstdev" in path.read_text(encoding="utf-8"):
+            offenders.append(path.name)
+    assert offenders == []

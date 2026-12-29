@@ -11,7 +11,7 @@ import argparse
 import json
 import time
 from pathlib import Path
-from statistics import mean, pstdev
+from statistics import mean, stdev
 
 import torch
 
@@ -123,7 +123,7 @@ def main() -> None:
             mc = S16.mcnemar(old_ens, eok)
             arm_rep[tname] = {
                 "single_mean": round(mean(singles), 2),
-                "single_sd": round(pstdev(singles), 2),
+                "single_sd": round(stdev(singles), 2) if len(singles) > 1 else None,
                 "single_per_seed": singles,
                 "ensemble_vote": em["exact"],
                 "ensemble_tool_ok": tool_ok,

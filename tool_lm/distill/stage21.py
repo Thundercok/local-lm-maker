@@ -24,7 +24,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from statistics import mean, pstdev
+from statistics import mean, stdev
 from typing import Any
 
 OUT = Path("runs/distill_s21_overnight")
@@ -366,7 +366,7 @@ def cmd_report() -> None:
             oks = {s: _ok(tname, n, f"s{s}") for s in seeds}
             ens = _ok(tname, n, "ens")
             ex = [round(100 * sum(o) / len(o), 2) for o in oks.values()]
-            r: dict[str, Any] = {"single": {"mean": round(mean(ex), 2), "sd": round(pstdev(ex), 2), "per_seed": ex},
+            r: dict[str, Any] = {"single": {"mean": round(mean(ex), 2), "sd": round(stdev(ex), 2) if len(ex) > 1 else None, "per_seed": ex},
                                  "ensemble": round(100 * sum(ens) / len(ens), 2)}
             r["pct_of_teacher"] = {"single_mean": round(100 * r["single"]["mean"] / teacher[tname]["exact"], 1),
                                    "ensemble": round(100 * r["ensemble"] / teacher[tname]["exact"], 1)}
