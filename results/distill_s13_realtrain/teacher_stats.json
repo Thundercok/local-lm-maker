@@ -1,0 +1,9 @@
+{
+ "k": 5,
+ "temp": 0.7,
+ "top_p": 0.95,
+ "seed": 13,
+ "batch": 8,
+ "n_prompts": 593,
+ "gpu_seconds": 3056.5
+}

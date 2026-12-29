@@ -1,0 +1,15 @@
+{
+ "stage": 7,
+ "student": "LinearStudent (tool_lm/distill/linear.py), wd picked on val from (1e-5, 1e-4, 1e-3)",
+ "base_train": ["tool_lm/data/splits_v2/train.jsonl", "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl", "runs/distill_s5_spec/pools_v2.jsonl"],
+ "boundary_set": "tool_lm/distill/boundary_set.py -> runs/distill_s7_human/boundary_set.jsonl (90 items, labels = generator rules, stand-in for a human annotator)",
+ "fractions": [0.0, 0.25, 0.5, 1.0],
+ "draws_at_partial": [0, 1, 2],
+ "draw_seed": "random.Random(1000 + draw).sample(boundary_set, k)",
+ "val": "tool_lm/data/splits_v2/val.jsonl",
+ "fresh_test": "runs/distill_s5_spec/test_ood_fresh.frozen.jsonl",
+ "fresh_sha256_prefix_required": "cb8235833b3a36fb",
+ "strict_subset": "runs/distill_s5_spec/audit_fresh.json",
+ "threads": 6,
+ "command": ".venv/bin/python -m tool_lm.distill.stage7"
+}

@@ -1,0 +1,300 @@
+{"input": "investigate intermittent latency spike in config/prod.yaml", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "remaining usage limits", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "bucket": "command"}
+{"input": "include reference notes next turn", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "bucket": "command"}
+{"input": "dollar usage breakdown", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cost\",\"reason\":null}", "bucket": "command"}
+{"input": "investigate intermittent latency spike in tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "running background agent jobs", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "bucket": "command"}
+{"input": "repair assertion error inside tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "extend tests/test_billing.py to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "browse cloud console and extract active outages quickly", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "inspect unsupported statements", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/why\",\"reason\":null}", "bucket": "command"}
+{"input": "write test coverage for audit logger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "drop dead import in pkg/ledger.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "update return type in internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "plan full refactor across the codebase for quota tracker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "order banh mi near Da Nang", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "format internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "repair assertion error inside services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "could you fetch latest release notes from cloud console quickly", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "correct spelling mistake in rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "view rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "extend pkg/scheduler.py to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "compose pull request summary", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "bucket": "command"}
+{"input": "list pkg/ledger.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "resolve this mess as expected", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "compare swiglu activation and copy on write", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "investigate intermittent latency spike in pkg/ledger.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "search repo filenames", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "bucket": "command"}
+{"input": "what is optimistic locking?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "repeat previous prompt", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "stream ambient audio on youtube", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "check why the rate governor fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "daily model spend", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cost\",\"reason\":null}", "bucket": "command"}
+{"input": "compare copy on write and trie compression", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "inspect", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "investigate intermittent latency spike in internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "repair assertion error inside pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "patch that part somehow", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "repair assertion error inside internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "delete that route quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "publish gateway-service package to pypi online quickly", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "compare consistent hashing and skip list", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "verify build command result", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/check\",\"reason\":null}", "bucket": "command"}
+{"input": "could you resolve the other piece better", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "recent runs across repos", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "bucket": "command"}
+{"input": "order pasta near Madrid pls", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "strip old tool results from context", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/trim\",\"reason\":null}", "bucket": "command"}
+{"input": "resolve the other piece somehow", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "add retry support in lock manager", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "pay my internet bill online pls", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "show live worker processes", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "bucket": "command"}
+{"input": "migrate rate governor storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare optimistic locking and skip list", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare raft consensus and copy on write", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "define kv cache", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "could you resolve that problem better pls", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "open source file in $EDITOR", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/open\",\"reason\":null}", "bucket": "command"}
+{"input": "show keyboard shortcuts and help", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/help\",\"reason\":null}", "bucket": "command"}
+{"input": "kill current turn", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "bucket": "command"}
+{"input": "inspect that route", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "kindly debug the class quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "plan full refactor across the codebase for event dispatcher", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "architect a replacement for the quota tracker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare rope embedding and zero copy io", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "sort out that problem better", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "kindly sort out the previous bit nicely", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "compact session and continue fresh", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/handoff\",\"reason\":null}", "bucket": "command"}
+{"input": "migrate event dispatcher storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "cross-check prior response locally", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/verify\",\"reason\":null}", "bucket": "command"}
+{"input": "halt in-flight generation", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "bucket": "command"}
+{"input": "stream news clips on youtube right now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "translate hello world into Portuguese", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare consistent hashing and trie lookup", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "display working tree changes", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "bucket": "command"}
+{"input": "migrate audit logger storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "write test coverage for quota tracker", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "what is swiglu activation?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "translate hello world into Korean", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "investigate intermittent latency spike in rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "root-cause deadlock affecting pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "check why the event dispatcher fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "inspect the helper quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "could you view the helper", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "permit the blocked command", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "list services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "update return type in tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "blank the screen", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "format rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "define backpressure", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "display command reference", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/help\",\"reason\":null}", "bucket": "command"}
+{"input": "view tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "audit security boundaries across project quota tracker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "report compression savings", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diet\",\"reason\":null}", "bucket": "command"}
+{"input": "clean trailing spaces in tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "repair assertion error inside pkg/ledger.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "clean trailing spaces in services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "prune verbose tool outputs", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/trim\",\"reason\":null}", "bucket": "command"}
+{"input": "update return type in rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "order banh mi near Austin right now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "view modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "sort out this mess as expected", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "investigate intermittent latency spike in tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "past executions log", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "bucket": "command"}
+{"input": "fetch latest release notes from pypi.org pls", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "write test coverage for billing pipeline", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "kindly apply patch to that route", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "clean trailing spaces in docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "correct spelling mistake in config/prod.yaml", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "correct spelling mistake in pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "repair this broken session", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "bucket": "command"}
+{"input": "define vector clock", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "add retry support in event dispatcher", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "view config/prod.yaml", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "heal looping conversation", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "bucket": "command"}
+{"input": "run sql against the prod-apac replica for python wheel hashes quickly", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "write test coverage for lock manager", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "check why the billing pipeline fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "briefly explain rope embedding", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "greetings", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "could you stream news clips on youtube", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "investigate intermittent latency spike in docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "write a regex matching cron field", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "could you stream classical music on youtube", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "re-verify answer via ollama", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/verify\",\"reason\":null}", "bucket": "command"}
+{"input": "list pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "view internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is raft consensus?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "root-cause deadlock affecting pkg/ledger.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "debug right now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "compare trie lookup and bloom join", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "generate pr body for this branch", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "bucket": "command"}
+{"input": "root-cause deadlock affecting rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "root-cause deadlock affecting services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "sup", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "kindly view that route pls", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "correct spelling mistake in tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "extend config/prod.yaml to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "address the other piece as expected", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "inspect transcript turns", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/log\",\"reason\":null}", "bucket": "command"}
+{"input": "audit security boundaries across project lock manager", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "is my context window overloaded", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/health\",\"reason\":null}", "bucket": "command"}
+{"input": "what is rope embedding?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare vector clock and bloom join", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "add retry support in billing pipeline", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "inspect conversation health", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/health\",\"reason\":null}", "bucket": "command"}
+{"input": "reset terminal display", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "add docstring to quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "how many tokens were saved", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diet\",\"reason\":null}", "bucket": "command"}
+{"input": "good morning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare b-tree split and trie compression", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "update return type in modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "architect a replacement for the lock manager", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "extend services/billing.ts to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "view tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is trie lookup?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "update return type in services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "compare vector clock and swiglu activation", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "drop dead import in internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "format services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "adjust this mess somehow pls", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "repair assertion error inside rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "create blank chat session", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "correct spelling mistake in internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "plan full refactor across the codebase for lock manager", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "leave the app", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "drop dead import in tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "architect a replacement for the rate governor", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "could you adjust the other piece like last time", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "message Chris on slack", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "manage pinned context", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "bucket": "command"}
+{"input": "dump past messages in full", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/log\",\"reason\":null}", "bucket": "command"}
+{"input": "add retry support in quota tracker", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "tail live kubernetes pods in live-db", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "inspect the helper pls", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "overview of runtimes and usage", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "book a hotel in Madrid", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "unblock denied tool call", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "begin another thread", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "migrate lock manager storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "clean trailing spaces in internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "delete the helper quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "sort out whatever broke somehow pls", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "migrate quota tracker storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "migrate stream decoder storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "repair assertion error inside docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "root-cause deadlock affecting modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "format docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "update return type in pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "update return type in docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "root-cause deadlock affecting tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare bloom join and trie lookup", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "write a regex matching uuid v4", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare skip list and rope embedding", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "what is b-tree split?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "tidy that part somehow", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "view services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "format rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "clean trailing spaces in tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is backpressure?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "drop dead import in services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "check why the audit logger fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "cheers", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "audit my uncommitted changes", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "could you order pasta near Rome", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "fetch latest release notes from status.openai.com pls", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "plan full refactor across the codebase for stream decoder", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "correct spelling mistake in rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "list rat/watcher.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "run sql against the canary replica for active outages right now", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "could you order banh mi near Austin", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "hey there", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "add retry support in state machine", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "run sql against the live-db replica for python wheel hashes right now", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "investigate intermittent latency spike in services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "add retry support in audit logger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "migrate state machine storage schema safely", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare backpressure and kv cache", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "extend rat/worktree.py to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "translate hello world into Italian", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "browse for a file here", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "bucket": "command"}
+{"input": "translate hello world into Thai", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "repair assertion error inside modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "revert that doc", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "extend docs/architecture.md to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "repair assertion error inside tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "kindly tail live kubernetes pods in prod-k8s", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "clean trailing spaces in modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "check why the quota tracker fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "run sql against the prod-k8s replica for billing anomalies", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "inspect modified lines", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "bucket": "command"}
+{"input": "kindly sort out this mess somehow pls", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "edit the modified file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/open\",\"reason\":null}", "bucket": "command"}
+{"input": "architect a replacement for the state machine", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "check why the stream decoder fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "correct spelling mistake in tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "architect a replacement for the billing pipeline", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "plan full refactor across the codebase for state machine", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare optimistic locking and b-tree split", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "compare backpressure and bloom join", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "define bloom join", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "plan full refactor across the codebase for billing pipeline", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "re-submit my last request", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "fetch latest release notes from cloud console", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "check why the lock manager fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "write test coverage for rate governor", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "suggest commit message for diff", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/commit\",\"reason\":null}", "bucket": "command"}
+{"input": "write a regex matching semver tag", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "apply patch to the target right now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "compare flash attention and skip list", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "investigate intermittent latency spike in pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "architect a replacement for the stream decoder", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare swiglu activation and trie compression", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "debug that route", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "discard last turn modifications", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/undo\",\"reason\":null}", "bucket": "command"}
+{"input": "compare trie compression and bloom join", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "could you trigger ci release workflow for canary-build", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "list internal/metrics.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "check why the state machine fails on nil", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "take back previous file edits", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/undo\",\"reason\":null}", "bucket": "command"}
+{"input": "could you order banh mi near Rome quickly", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "plan full refactor across the codebase for audit logger", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "when does quota reset", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "bucket": "command"}
+{"input": "view docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "spot bugs in the current patch", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "format tests/test_scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "list tests/test_billing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "terminate rat session", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "compare flash attention and swiglu activation", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "plan full refactor across the codebase for rate governor", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "clean trailing spaces in pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "clean trailing spaces in rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "publish canary-build package to pypi online", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "trigger ci release workflow for v3.1 tag", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "format pkg/scheduler.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "write a regex matching phone number", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "book a hotel in Da Nang", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "extend internal/metrics.go to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "generate git commit msg from staged", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/commit\",\"reason\":null}", "bucket": "command"}
+{"input": "list claims without evidence", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/why\",\"reason\":null}", "bucket": "command"}
+{"input": "repair assertion error inside rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "architect a replacement for the event dispatcher", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "add retry support in rate governor", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "could you schedule a meeting with my manager", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "compare bloom join and optimistic locking", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "write test coverage for stream decoder", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "repair assertion error inside config/prod.yaml", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "audit security boundaries across project stream decoder", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "compare copy on write and consistent hashing", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "investigate intermittent latency spike in modules/indexer.rs", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "root-cause deadlock affecting rat/worktree.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "drop dead import in docs/architecture.md", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "briefly explain kv cache", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "write test coverage for state machine", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "undo the last turn in memory", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/rewind\",\"reason\":null}", "bucket": "command"}
+{"input": "carry summary to new chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/handoff\",\"reason\":null}", "bucket": "command"}
+{"input": "pop the latest turn from history", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/rewind\",\"reason\":null}", "bucket": "command"}
+{"input": "status summary please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "execute configured check cmd", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/check\",\"reason\":null}", "bucket": "command"}
+{"input": "adjust the stuff from before nicely pls", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "correct spelling mistake in services/billing.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "extend modules/indexer.rs to accept optional flag", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}

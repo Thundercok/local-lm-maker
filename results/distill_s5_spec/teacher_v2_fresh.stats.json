@@ -1,0 +1,28 @@
+{
+  "n": 300,
+  "unparsed": 0,
+  "seconds": 304.3,
+  "prefix_tokens": 1719,
+  "suffix_prompt_tokens": 5944,
+  "gen_tokens": 863,
+  "teacher": "mlx-community/Qwen3-8B-4bit",
+  "accuracy_pct": 84.67,
+  "top_confusions": [
+    "route_routine -> route_complex: 24",
+    "route_cheap -> /open: 3",
+    "route_cheap -> route_routine: 3",
+    "abstain:missing_argument -> route_cheap: 3",
+    "route_local -> route_routine: 2",
+    "abstain:missing_argument -> route_routine: 2",
+    "route_local -> route_cheap: 1",
+    "/health -> /quota: 1",
+    "abstain:missing_argument -> /open: 1",
+    "abstain:missing_argument -> route_local: 1",
+    "abstain:missing_argument -> /undo: 1",
+    "abstain:missing_argument -> route_complex: 1",
+    "abstain:ambiguous_request -> /rewind: 1",
+    "abstain:ambiguous_request -> /why: 1",
+    "abstain:unsupported_task -> route_local: 1"
+  ],
+  "group_accuracy_pct": 95.0
+}

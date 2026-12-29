@@ -1,0 +1,400 @@
+{"input": "fax Anika the lease", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, summarize this podcast if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, signal me to pay the phone bill on saturday if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"pay the phone bill\"}}", "kind": "set_reminder"}
+{"input": "computer, unfold the file", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "scout flights to Kyoto if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, forage for seed catalogs", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"seed catalogs\"}}", "kind": "search_files"}
+{"input": "hi, probe my documents for fossil photos stored in Sandbox", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Sandbox\",\"query\":\"fossil photos\"}}", "kind": "search_files+opt"}
+{"input": "pen a note titled jury duty right away", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"jury duty\"}}", "kind": "create_note"}
+{"input": "render 39687 hands as cubits right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":39687}}", "kind": "convert_units"}
+{"input": "restart Stocks right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Stocks\"}}", "kind": "open_app"}
+{"input": "um unhide Vivaldi", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Vivaldi\"}}", "kind": "open_app"}
+{"input": "peek at harvest_plan.djvu", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"harvest_plan.djvu\"}}", "kind": "open_file"}
+{"input": "pen a note titled tax consultation right away", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"tax consultation\"}}", "kind": "create_note"}
+{"input": "um tweet my score if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "um wrap up the rest", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "probe my documents for fossil photos right away", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"fossil photos\"}}", "kind": "search_files"}
+{"input": "hi, scout flights to Accra", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, slate roof inspection for my calendar on sunday if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "scour my disk", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "hi, tally 38487 carats", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "probe my documents for choir recordings stored in Pottery", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Pottery\",\"query\":\"choir recordings\"}}", "kind": "search_files+opt"}
+{"input": "earmark jury duty on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"jury duty\"}}", "kind": "create_event"}
+{"input": "hi, peek at choir_setlist.azw", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"choir_setlist.azw\"}}", "kind": "open_file"}
+{"input": "um lodge chess tournament in my calendar tomorrow sharp at 6:05am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"6:05am\",\"title\":\"chess tournament\"}}", "kind": "create_event+opt"}
+{"input": "forage for kayak rentals if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "cap the loudness at 13 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":13}}", "kind": "set_volume"}
+{"input": "slate chess tournament for my calendar tomorrow right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"chess tournament\"}}", "kind": "create_event"}
+{"input": "computer, 3pm tax consultation if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "summarize this podcast", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "spark the program", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "scour my disk right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "restate 52727 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":52727}}", "kind": "convert_units"}
+{"input": "computer, pen a note titled pottery workshop", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"pottery workshop\"}}", "kind": "create_note"}
+{"input": "hi, stopwatch 318 minutes under the name toffee if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"toffee\",\"minutes\":318}}", "kind": "set_timer+opt"}
+{"input": "um ferry vaccine_card.ods to Attic", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"vaccine_card.ods\"}}", "kind": "move_file"}
+{"input": "computer, signal me to call my uncle on saturday if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"call my uncle\"}}", "kind": "set_reminder"}
+{"input": "um summarize this podcast", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, read kiln_notes.azw for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"kiln_notes.azw\"}}", "kind": "open_file"}
+{"input": "hi, unfold the file", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "tick off 281 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":281}}", "kind": "set_timer"}
+{"input": "um haul kiln_notes.heif somewhere", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "hi, cap the loudness at 53 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":53}}", "kind": "set_volume"}
+{"input": "computer, read sublet_terms.azw for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"sublet_terms.azw\"}}", "kind": "open_file"}
+{"input": "um rent a car in Accra if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "3pm roof inspection", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, restate 54856 bushels in pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":54856}}", "kind": "convert_units"}
+{"input": "um ferret out choir recordings", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "hi, cap the loudness at 26 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":26}}", "kind": "set_volume"}
+{"input": "restate 82039 bushels in pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":82039}}", "kind": "convert_units"}
+{"input": "fax Kofi the lease if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "tally 17137 hands in cubits", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":17137}}", "kind": "convert_units"}
+{"input": "um restart Shazam", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Shazam\"}}", "kind": "open_app"}
+{"input": "computer, tidy it up like normal", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "read podcast_script.djvu for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"podcast_script.djvu\"}}", "kind": "open_file"}
+{"input": "hi, whip up a note called chess tournament stored in Attic", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Attic\",\"title\":\"chess tournament\"}}", "kind": "create_note+opt"}
+{"input": "hi, peek at climbing_log.djvu right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.djvu\"}}", "kind": "open_file"}
+{"input": "wrap up the rest", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, hound me to renew the gym membership on monday if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"renew the gym membership\"}}", "kind": "set_reminder"}
+{"input": "restart Reminders if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Reminders\"}}", "kind": "open_app"}
+{"input": "hi, restart Stocks if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Stocks\"}}", "kind": "open_app"}
+{"input": "hi, slide kiln_notes.djvu into Hayloft", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"kiln_notes.djvu\"}}", "kind": "move_file"}
+{"input": "um sketch a note named chess tournament stored in Hayloft", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Hayloft\",\"title\":\"chess tournament\"}}", "kind": "create_note+opt"}
+{"input": "hound me to renew the gym membership on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"renew the gym membership\"}}", "kind": "set_reminder"}
+{"input": "pen a note", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "unhide Vivaldi", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Vivaldi\"}}", "kind": "open_app"}
+{"input": "computer, pen a note titled jury duty stored in Pottery right away", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Pottery\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "hi, venmo Anika ten dollars right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, forage for kayak rentals", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "hi, resume Krita", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Krita\"}}", "kind": "open_app"}
+{"input": "hi, whip up a note called chess tournament", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"chess tournament\"}}", "kind": "create_note"}
+{"input": "hi, slide harvest_plan.ods into Pottery right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Pottery\",\"path\":\"harvest_plan.ods\"}}", "kind": "move_file"}
+{"input": "um scour my disk right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "um probe my documents for jury summons right away", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"jury summons\"}}", "kind": "search_files"}
+{"input": "hi, earmark roof inspection on saturday if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "computer, whip up a note called pottery workshop out of Hayloft", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Hayloft\",\"title\":\"pottery workshop\"}}", "kind": "create_note+opt"}
+{"input": "surface vaccine_card.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"vaccine_card.ods\"}}", "kind": "open_file"}
+{"input": "computer, stopwatch 351 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":351}}", "kind": "set_timer"}
+{"input": "hi, tally 13483 leagues in fathoms if possible", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":13483}}", "kind": "convert_units"}
+{"input": "um sketch a note named choir rehearsal out of Attic if possible", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Attic\",\"title\":\"choir rehearsal\"}}", "kind": "create_note+opt"}
+{"input": "um sketch a note named chess tournament right away", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"chess tournament\"}}", "kind": "create_note"}
+{"input": "um fax Kofi the lease", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "tally 70624 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":70624}}", "kind": "convert_units"}
+{"input": "computer, ferret out choir recordings", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "um cue me to buy lightbulbs on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"buy lightbulbs\"}}", "kind": "set_reminder"}
+{"input": "cue me to sweep the porch tomorrow kicking off 1:55pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"sweep the porch\",\"time\":\"1:55pm\"}}", "kind": "set_reminder+opt"}
+{"input": "restate 35960 carats in scruples if possible", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"carats\",\"to_unit\":\"scruples\",\"value\":35960}}", "kind": "convert_units"}
+{"input": "continue where we stopped right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, wrap up the rest", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um cap the loudness at 24 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":24}}", "kind": "set_volume"}
+{"input": "computer, tally 30339 hands in cubits right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":30339}}", "kind": "convert_units"}
+{"input": "computer, peek at that document", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "whip up a note called pottery workshop out of Attic", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Attic\",\"title\":\"pottery workshop\"}}", "kind": "create_note+opt"}
+{"input": "computer, hound me to sign the waiver on friday if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"sign the waiver\"}}", "kind": "set_reminder"}
+{"input": "um peek at hiking_permit.djvu", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"hiking_permit.djvu\"}}", "kind": "open_file"}
+{"input": "queue roof inspection on the calendar on sunday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "hi, lodge pottery workshop in my calendar on monday kicking off 8:25am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"8:25am\",\"title\":\"pottery workshop\"}}", "kind": "create_event+opt"}
+{"input": "computer, render 26341 hands as cubits", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":26341}}", "kind": "convert_units"}
+{"input": "computer, lodge choir rehearsal in my calendar on sunday kicking off 11:40pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"11:40pm\",\"title\":\"choir rehearsal\"}}", "kind": "create_event+opt"}
+{"input": "computer, rent a car in Accra", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, render 53719 bushels as pecks if possible", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":53719}}", "kind": "convert_units"}
+{"input": "hi, unhide Tor if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Tor\"}}", "kind": "open_app"}
+{"input": "hi, stopwatch 274 minutes under the name kiln", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"kiln\",\"minutes\":274}}", "kind": "set_timer+opt"}
+{"input": "continue where we stopped", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, tidy it up like normal right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, slide climbing_log.azw into Attic right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"climbing_log.azw\"}}", "kind": "move_file"}
+{"input": "um continue where we stopped", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "computer, slide kiln_notes.heif into Pottery right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Pottery\",\"path\":\"kiln_notes.heif\"}}", "kind": "move_file"}
+{"input": "um lodge choir rehearsal in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hi, read choir_setlist.ods for me if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"choir_setlist.ods\"}}", "kind": "open_file"}
+{"input": "signal me to sweep the porch on monday if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"sweep the porch\"}}", "kind": "set_reminder"}
+{"input": "hi, render 25803 bushels as pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":25803}}", "kind": "convert_units"}
+{"input": "lodge chess tournament in my calendar on thursday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"chess tournament\"}}", "kind": "create_event"}
+{"input": "hi, fax Rosa the lease", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "earmark roof inspection on thursday sharp at 8:25am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"8:25am\",\"title\":\"roof inspection\"}}", "kind": "create_event+opt"}
+{"input": "computer, cap the loudness at 34", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":34}}", "kind": "set_volume"}
+{"input": "tally 30297 hands in cubits", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":30297}}", "kind": "convert_units"}
+{"input": "8:25am chess tournament if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "cap the loudness at 62 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":62}}", "kind": "set_volume"}
+{"input": "stopwatch 242 minutes nicknamed toffee", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"toffee\",\"minutes\":242}}", "kind": "set_timer+opt"}
+{"input": "tally 35616 leagues if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "computer, slide kiln_notes.ods into Ledger", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"kiln_notes.ods\"}}", "kind": "move_file"}
+{"input": "um whip up a note called tax consultation out of Ledger", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Ledger\",\"title\":\"tax consultation\"}}", "kind": "create_note+opt"}
+{"input": "scour my disk for kayak rentals right away", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "hi, stopwatch 269 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":269}}", "kind": "set_timer"}
+{"input": "computer, ease the sound down to 61 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":61}}", "kind": "set_volume"}
+{"input": "computer, chime after 334 minutes under the name kiln if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"kiln\",\"minutes\":334}}", "kind": "set_timer+opt"}
+{"input": "um read climbing_log.heif for me right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.heif\"}}", "kind": "open_file"}
+{"input": "computer, unhide Vivaldi if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Vivaldi\"}}", "kind": "open_app"}
+{"input": "computer, spark Tor right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Tor\"}}", "kind": "open_app"}
+{"input": "tidy it up like normal if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um probe my documents for choir recordings", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "3pm tax consultation", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hi, ease the sound down to 27 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":27}}", "kind": "set_volume"}
+{"input": "slate choir rehearsal for my calendar tomorrow sharp at 8:25am right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"8:25am\",\"title\":\"choir rehearsal\"}}", "kind": "create_event+opt"}
+{"input": "hi, buzz me in 291 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":291}}", "kind": "set_timer"}
+{"input": "computer, haul dividend_log.ods into Hayloft", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"dividend_log.ods\"}}", "kind": "move_file"}
+{"input": "unhide an application", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "um 11:40pm tax consultation", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um surprise me right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um lodge pottery workshop in my calendar on thursday sharp at 11:40pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"11:40pm\",\"title\":\"pottery workshop\"}}", "kind": "create_event+opt"}
+{"input": "ferry orchard_map.heif to Attic", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"orchard_map.heif\"}}", "kind": "move_file"}
+{"input": "um tick off 267 minutes under the name brine", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":267}}", "kind": "set_timer+opt"}
+{"input": "hi, restate 86638 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":86638}}", "kind": "convert_units"}
+{"input": "um slate tax consultation for my calendar on wednesday sharp at 3pm if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"3pm\",\"title\":\"tax consultation\"}}", "kind": "create_event+opt"}
+{"input": "computer, haul kiln_notes.heif into Hayloft right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"kiln_notes.heif\"}}", "kind": "move_file"}
+{"input": "ferret out seed catalogs", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"seed catalogs\"}}", "kind": "search_files"}
+{"input": "hi, tally 20745 hands in cubits", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":20745}}", "kind": "convert_units"}
+{"input": "computer, scour my disk", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "scour my disk for seed catalogs", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"seed catalogs\"}}", "kind": "search_files"}
+{"input": "ferry robotics_bom.djvu to Ledger right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"robotics_bom.djvu\"}}", "kind": "move_file"}
+{"input": "um fax Rosa the lease if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, cap the loudness at 4 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":4}}", "kind": "set_volume"}
+{"input": "lodge roof inspection in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "computer, pen a note titled pottery workshop if possible", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"pottery workshop\"}}", "kind": "create_note"}
+{"input": "computer, lodge pottery workshop in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hi, signal me today if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "um scout flights to Kyoto", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, cue me to sign the waiver on thursday sharp at 6:05am if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"sign the waiver\",\"time\":\"6:05am\"}}", "kind": "set_reminder+opt"}
+{"input": "hi, sketch a note named roof inspection", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"roof inspection\"}}", "kind": "create_note"}
+{"input": "hi, slate roof inspection for my calendar on sunday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "hi, pump the volume to 72 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":72}}", "kind": "set_volume"}
+{"input": "slide vaccine_card.djvu into Ledger if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"vaccine_card.djvu\"}}", "kind": "move_file"}
+{"input": "earmark chess tournament on friday sharp at 3pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"3pm\",\"title\":\"chess tournament\"}}", "kind": "create_event+opt"}
+{"input": "computer, earmark jury duty tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"jury duty\"}}", "kind": "create_event"}
+{"input": "ferret out boiler manuals stored in Sandbox", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Sandbox\",\"query\":\"boiler manuals\"}}", "kind": "search_files+opt"}
+{"input": "um pump the volume to 61", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":61}}", "kind": "set_volume"}
+{"input": "computer, whip up a note called jury duty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"jury duty\"}}", "kind": "create_note"}
+{"input": "computer, rent a car in Kyoto if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, peek at that document right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "hi, slate pottery workshop for my calendar on tuesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"pottery workshop\"}}", "kind": "create_event"}
+{"input": "signal me to call my uncle on sunday sharp at 6:05am right away", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"call my uncle\",\"time\":\"6:05am\"}}", "kind": "set_reminder+opt"}
+{"input": "tally 88858 bushels in pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":88858}}", "kind": "convert_units"}
+{"input": "computer, rent a car in Accra right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "um buzz me in 318 minutes nicknamed brine right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":318}}", "kind": "set_timer+opt"}
+{"input": "computer, cue me to call my uncle tomorrow sharp at 3pm right away", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"call my uncle\",\"time\":\"3pm\"}}", "kind": "set_reminder+opt"}
+{"input": "um ease the sound down to 67 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":67}}", "kind": "set_volume"}
+{"input": "slide harvest_plan.azw into Sandbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"harvest_plan.azw\"}}", "kind": "move_file"}
+{"input": "sketch a note named choir rehearsal if possible", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"choir rehearsal\"}}", "kind": "create_note"}
+{"input": "um forage through Hayloft if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "computer, stopwatch 332 minutes under the name brine", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":332}}", "kind": "set_timer+opt"}
+{"input": "computer, sketch a note named jury duty stored in Sandbox right away", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Sandbox\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "hi, probe my documents for choir recordings", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "computer, resume Krita", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Krita\"}}", "kind": "open_app"}
+{"input": "um restart Tor right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Tor\"}}", "kind": "open_app"}
+{"input": "computer, sketch a note named jury duty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"jury duty\"}}", "kind": "create_note"}
+{"input": "um slate tax consultation for my calendar tomorrow if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"tax consultation\"}}", "kind": "create_event"}
+{"input": "restate it in fathoms", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "um peek at choir_setlist.azw", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"choir_setlist.azw\"}}", "kind": "open_file"}
+{"input": "computer, summarize this podcast", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "signal me today right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "hi, unhide Stocks if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Stocks\"}}", "kind": "open_app"}
+{"input": "um buzz me in 332 minutes nicknamed toffee right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"toffee\",\"minutes\":332}}", "kind": "set_timer+opt"}
+{"input": "probe my documents for jury summons out of Sandbox", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Sandbox\",\"query\":\"jury summons\"}}", "kind": "search_files+opt"}
+{"input": "computer, wrap up the rest if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um tally 74127 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":74127}}", "kind": "convert_units"}
+{"input": "hi, ease the sound down to 76 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":76}}", "kind": "set_volume"}
+{"input": "computer, peek at climbing_log.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.ods\"}}", "kind": "open_file"}
+{"input": "um pen a note titled tax consultation out of Pottery", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Pottery\",\"title\":\"tax consultation\"}}", "kind": "create_note+opt"}
+{"input": "hi, forage for boiler manuals", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"boiler manuals\"}}", "kind": "search_files"}
+{"input": "whip up a note called jury duty stored in Attic", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Attic\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "pump the volume to 24", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":24}}", "kind": "set_volume"}
+{"input": "slide vaccine_card.djvu into Pottery", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Pottery\",\"path\":\"vaccine_card.djvu\"}}", "kind": "move_file"}
+{"input": "computer, pump the volume to 42", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":42}}", "kind": "set_volume"}
+{"input": "unfold orchard_map.heif right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"orchard_map.heif\"}}", "kind": "open_file"}
+{"input": "computer, earmark something tomorrow if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "computer, chime after 261 minutes under the name brine if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":261}}", "kind": "set_timer+opt"}
+{"input": "hi, unfold podcast_script.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"podcast_script.ods\"}}", "kind": "open_file"}
+{"input": "spark Reminders right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Reminders\"}}", "kind": "open_app"}
+{"input": "um surface dividend_log.djvu if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"dividend_log.djvu\"}}", "kind": "open_file"}
+{"input": "surface climbing_log.azw", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.azw\"}}", "kind": "open_file"}
+{"input": "cue me to call my uncle on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"call my uncle\"}}", "kind": "set_reminder"}
+{"input": "slate roof inspection for my calendar on wednesday sharp at 11:40pm right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"11:40pm\",\"title\":\"roof inspection\"}}", "kind": "create_event+opt"}
+{"input": "ferret out fossil photos stored in Attic right away", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Attic\",\"query\":\"fossil photos\"}}", "kind": "search_files+opt"}
+{"input": "um hound me to call my uncle on tuesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"call my uncle\"}}", "kind": "set_reminder"}
+{"input": "um replicate the routine from yesterday right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um stopwatch 291 minutes under the name laps if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laps\",\"minutes\":291}}", "kind": "set_timer+opt"}
+{"input": "chime after 301 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":301}}", "kind": "set_timer"}
+{"input": "hi, replicate the routine from yesterday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um unhide Krita right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Krita\"}}", "kind": "open_app"}
+{"input": "um restate 40804 leagues in fathoms right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":40804}}", "kind": "convert_units"}
+{"input": "forage for seed catalogs", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"seed catalogs\"}}", "kind": "search_files"}
+{"input": "hi, ferry climbing_log.djvu to Attic if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"climbing_log.djvu\"}}", "kind": "move_file"}
+{"input": "hi, replicate the routine from yesterday if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "rehome dividend_log.azw under Sandbox if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"dividend_log.azw\"}}", "kind": "move_file"}
+{"input": "hi, tidy it up like normal", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "buzz me in 254 minutes under the name laps right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laps\",\"minutes\":254}}", "kind": "set_timer+opt"}
+{"input": "earmark something tomorrow", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "surface kiln_notes.heif if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"kiln_notes.heif\"}}", "kind": "open_file"}
+{"input": "3pm roof inspection right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um surface choir_setlist.djvu", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"choir_setlist.djvu\"}}", "kind": "open_file"}
+{"input": "hi, unhide Tor right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Tor\"}}", "kind": "open_app"}
+{"input": "computer, earmark roof inspection today right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "um buzz me in 261 minutes nicknamed kiln", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"kiln\",\"minutes\":261}}", "kind": "set_timer+opt"}
+{"input": "pen a note titled tax consultation", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"tax consultation\"}}", "kind": "create_note"}
+{"input": "hi, probe my documents for seed catalogs", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"seed catalogs\"}}", "kind": "search_files"}
+{"input": "hi, rent a car in Kyoto", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, buzz me in 357 minutes nicknamed laps", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laps\",\"minutes\":357}}", "kind": "set_timer+opt"}
+{"input": "computer, stopwatch 341 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":341}}", "kind": "set_timer"}
+{"input": "slate tax consultation for my calendar on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"tax consultation\"}}", "kind": "create_event"}
+{"input": "probe my documents for kayak rentals out of Attic", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Attic\",\"query\":\"kayak rentals\"}}", "kind": "search_files+opt"}
+{"input": "hi, rehome dividend_log.azw under Hayloft if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"dividend_log.azw\"}}", "kind": "move_file"}
+{"input": "computer, render 97035 carats as scruples right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"carats\",\"to_unit\":\"scruples\",\"value\":97035}}", "kind": "convert_units"}
+{"input": "ferret out boiler manuals out of Ledger", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Ledger\",\"query\":\"boiler manuals\"}}", "kind": "search_files+opt"}
+{"input": "hi, queue choir rehearsal on the calendar on friday right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"choir rehearsal\"}}", "kind": "create_event"}
+{"input": "computer, summarize this podcast if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, lodge pottery workshop in my calendar on sunday if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"pottery workshop\"}}", "kind": "create_event"}
+{"input": "pump the volume to 67 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":67}}", "kind": "set_volume"}
+{"input": "hi, unhide Vivaldi", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Vivaldi\"}}", "kind": "open_app"}
+{"input": "lodge tax consultation in my calendar on thursday kicking off 11:40pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"11:40pm\",\"title\":\"tax consultation\"}}", "kind": "create_event+opt"}
+{"input": "venmo Kofi ten dollars", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, probe my documents for boiler manuals stored in Sandbox right away", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Sandbox\",\"query\":\"boiler manuals\"}}", "kind": "search_files+opt"}
+{"input": "tick off 344 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":344}}", "kind": "set_timer"}
+{"input": "hi, ferry choir_setlist.azw to Hayloft", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"choir_setlist.azw\"}}", "kind": "move_file"}
+{"input": "peek at that document", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "hi, chime after 271 minutes nicknamed toffee right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"toffee\",\"minutes\":271}}", "kind": "set_timer+opt"}
+{"input": "forage for jury summons stored in Sandbox if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Sandbox\",\"query\":\"jury summons\"}}", "kind": "search_files+opt"}
+{"input": "6:05am choir rehearsal", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "computer, cap the loudness at 16 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":16}}", "kind": "set_volume"}
+{"input": "um scour my disk", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "slide climbing_log.azw into Ledger right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"climbing_log.azw\"}}", "kind": "move_file"}
+{"input": "haul kiln_notes.heif into Ledger if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"kiln_notes.heif\"}}", "kind": "move_file"}
+{"input": "slate jury duty for my calendar today sharp at 8:25am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"time\":\"8:25am\",\"title\":\"jury duty\"}}", "kind": "create_event+opt"}
+{"input": "tweet my score", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "computer, signal me to sweep the porch today sharp at 11:40pm if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"sweep the porch\",\"time\":\"11:40pm\"}}", "kind": "set_reminder+opt"}
+{"input": "computer, earmark pottery workshop on tuesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"pottery workshop\"}}", "kind": "create_event"}
+{"input": "slide sublet_terms.heif into Hayloft", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"sublet_terms.heif\"}}", "kind": "move_file"}
+{"input": "um queue roof inspection on the calendar on monday if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"roof inspection\"}}", "kind": "create_event"}
+{"input": "fax Kofi the lease right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "lodge tax consultation in my calendar on sunday sharp at 1:55pm right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"1:55pm\",\"title\":\"tax consultation\"}}", "kind": "create_event+opt"}
+{"input": "computer, earmark choir rehearsal today if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"choir rehearsal\"}}", "kind": "create_event"}
+{"input": "computer, venmo Rosa ten dollars", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hi, unfold quilt_pattern.djvu if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"quilt_pattern.djvu\"}}", "kind": "open_file"}
+{"input": "forage for choir recordings if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "um surprise me", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pump the volume to 67", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":67}}", "kind": "set_volume"}
+{"input": "computer, haul dividend_log.djvu into Sandbox right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"dividend_log.djvu\"}}", "kind": "move_file"}
+{"input": "computer, signal me to buy lightbulbs today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"buy lightbulbs\"}}", "kind": "set_reminder"}
+{"input": "spark Krita if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Krita\"}}", "kind": "open_app"}
+{"input": "hi, queue jury duty on the calendar on friday kicking off 1:55pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"1:55pm\",\"title\":\"jury duty\"}}", "kind": "create_event+opt"}
+{"input": "computer, lodge tax consultation in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hi, ferry podcast_script.azw to Attic", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"podcast_script.azw\"}}", "kind": "move_file"}
+{"input": "8:25am jury duty right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um read sublet_terms.djvu for me if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"sublet_terms.djvu\"}}", "kind": "open_file"}
+{"input": "lodge pottery workshop in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "buzz me in 352 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":352}}", "kind": "set_timer"}
+{"input": "um pen a note", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "hi, rent a car in Bogota", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "resume Stocks", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Stocks\"}}", "kind": "open_app"}
+{"input": "um render 46509 bushels as pecks right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":46509}}", "kind": "convert_units"}
+{"input": "hi, slate pottery workshop for my calendar on friday if possible", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"pottery workshop\"}}", "kind": "create_event"}
+{"input": "computer, unhide Stocks", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Stocks\"}}", "kind": "open_app"}
+{"input": "sketch a note stored in Attic", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "um tidy it up like normal", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "haul orchard_map.ods into Hayloft if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"orchard_map.ods\"}}", "kind": "move_file"}
+{"input": "hi, stopwatch 241 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":241}}", "kind": "set_timer"}
+{"input": "hi, whip up a note called pottery workshop stored in Ledger right away", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Ledger\",\"title\":\"pottery workshop\"}}", "kind": "create_note+opt"}
+{"input": "computer, restate 95190 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":95190}}", "kind": "convert_units"}
+{"input": "computer, haul vaccine_card.heif into Hayloft", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Hayloft\",\"path\":\"vaccine_card.heif\"}}", "kind": "move_file"}
+{"input": "computer, continue where we stopped if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "cue me to sweep the porch on sunday right away", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"sweep the porch\"}}", "kind": "set_reminder"}
+{"input": "computer, stopwatch please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "hi, scour my disk for boiler manuals out of Hayloft if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Hayloft\",\"query\":\"boiler manuals\"}}", "kind": "search_files+opt"}
+{"input": "computer, chime nicknamed laps right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "hi, buzz me in 267 minutes under the name brine", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":267}}", "kind": "set_timer+opt"}
+{"input": "hi, restate 16671 hands in cubits right away", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":16671}}", "kind": "convert_units"}
+{"input": "ease the sound down right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "um probe my documents for kayak rentals", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "read sublet_terms.azw for me if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"sublet_terms.azw\"}}", "kind": "open_file"}
+{"input": "um tick off 261 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":261}}", "kind": "set_timer"}
+{"input": "tick off 312 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":312}}", "kind": "set_timer"}
+{"input": "peek at dividend_log.azw if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"dividend_log.azw\"}}", "kind": "open_file"}
+{"input": "tally 26866 leagues in fathoms", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"leagues\",\"to_unit\":\"fathoms\",\"value\":26866}}", "kind": "convert_units"}
+{"input": "tally 80563 bushels in pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":80563}}", "kind": "convert_units"}
+{"input": "restart Vivaldi", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Vivaldi\"}}", "kind": "open_app"}
+{"input": "pen a note titled jury duty out of Ledger if possible", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Ledger\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "hi, ease the sound down to 43", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":43}}", "kind": "set_volume"}
+{"input": "surface robotics_bom.azw right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"robotics_bom.azw\"}}", "kind": "open_file"}
+{"input": "computer, ferret out seed catalogs stored in Ledger if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Ledger\",\"query\":\"seed catalogs\"}}", "kind": "search_files+opt"}
+{"input": "cap the loudness at 13", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":13}}", "kind": "set_volume"}
+{"input": "computer, pen a note titled jury duty if possible", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"jury duty\"}}", "kind": "create_note"}
+{"input": "computer, ferry it to Hayloft", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "read climbing_log.heif for me if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.heif\"}}", "kind": "open_file"}
+{"input": "computer, unhide Krita", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Krita\"}}", "kind": "open_app"}
+{"input": "lodge pottery workshop in my calendar tomorrow right away", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"pottery workshop\"}}", "kind": "create_event"}
+{"input": "forage through Sandbox", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "um pen a note titled tax consultation", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"tax consultation\"}}", "kind": "create_note"}
+{"input": "ease the sound down to 46 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":46}}", "kind": "set_volume"}
+{"input": "computer, sketch a note named jury duty stored in Ledger", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Ledger\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "haul quilt_pattern.azw into Sandbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"quilt_pattern.azw\"}}", "kind": "move_file"}
+{"input": "hound me to sign the waiver today sharp at 3pm if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"sign the waiver\",\"time\":\"3pm\"}}", "kind": "set_reminder+opt"}
+{"input": "computer, ferry robotics_bom.djvu to Sandbox if possible", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"robotics_bom.djvu\"}}", "kind": "move_file"}
+{"input": "um probe my documents for jury summons stored in Attic right away", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Attic\",\"query\":\"jury summons\"}}", "kind": "search_files+opt"}
+{"input": "computer, slide podcast_script.djvu into Ledger", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"podcast_script.djvu\"}}", "kind": "move_file"}
+{"input": "computer, tick off 263 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":263}}", "kind": "set_timer"}
+{"input": "um unfold climbing_log.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"climbing_log.ods\"}}", "kind": "open_file"}
+{"input": "chime after 330 minutes nicknamed laps", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laps\",\"minutes\":330}}", "kind": "set_timer+opt"}
+{"input": "pen a note right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "surface orchard_map.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"orchard_map.ods\"}}", "kind": "open_file"}
+{"input": "computer, scout flights to Kyoto", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pen a note titled chess tournament stored in Pottery", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Pottery\",\"title\":\"chess tournament\"}}", "kind": "create_note+opt"}
+{"input": "hi, ferry orchard_map.djvu to Ledger", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"orchard_map.djvu\"}}", "kind": "move_file"}
+{"input": "summarize this podcast right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "surface harvest_plan.djvu right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"harvest_plan.djvu\"}}", "kind": "open_file"}
+{"input": "signal me to renew the gym membership on saturday kicking off 3pm right away", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"renew the gym membership\",\"time\":\"3pm\"}}", "kind": "set_reminder+opt"}
+{"input": "cap the loudness at 27 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":27}}", "kind": "set_volume"}
+{"input": "hi, cue me to pay the phone bill on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"pay the phone bill\"}}", "kind": "set_reminder"}
+{"input": "um cue me to buy lightbulbs", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "um signal me on sunday if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "hi, buzz me in 243 minutes nicknamed brine right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"brine\",\"minutes\":243}}", "kind": "set_timer+opt"}
+{"input": "computer, signal me to pay the phone bill on wednesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"pay the phone bill\"}}", "kind": "set_reminder"}
+{"input": "whip up a note called jury duty out of Ledger right away", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Ledger\",\"title\":\"jury duty\"}}", "kind": "create_note+opt"}
+{"input": "surface podcast_script.ods", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"podcast_script.ods\"}}", "kind": "open_file"}
+{"input": "forage through Ledger", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "computer, hound me to buy lightbulbs on thursday kicking off 8:25am if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"buy lightbulbs\",\"time\":\"8:25am\"}}", "kind": "set_reminder+opt"}
+{"input": "6:05am jury duty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ferret out seed catalogs stored in Ledger right away", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Ledger\",\"query\":\"seed catalogs\"}}", "kind": "search_files+opt"}
+{"input": "um whip up a note called jury duty right away", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"jury duty\"}}", "kind": "create_note"}
+{"input": "whip up a note called choir rehearsal stored in Pottery right away", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Pottery\",\"title\":\"choir rehearsal\"}}", "kind": "create_note+opt"}
+{"input": "surface kiln_notes.djvu", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"kiln_notes.djvu\"}}", "kind": "open_file"}
+{"input": "11:40pm pottery workshop", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "computer, stopwatch please if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "surface podcast_script.azw right away", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"podcast_script.azw\"}}", "kind": "open_file"}
+{"input": "computer, ferret out kayak rentals if possible", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "scour my disk for kayak rentals", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"kayak rentals\"}}", "kind": "search_files"}
+{"input": "ease the sound down to 7", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":7}}", "kind": "set_volume"}
+{"input": "tick off 279 minutes nicknamed laps if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laps\",\"minutes\":279}}", "kind": "set_timer+opt"}
+{"input": "earmark chess tournament today", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"chess tournament\"}}", "kind": "create_event"}
+{"input": "um buzz me in 282 minutes if possible", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":282}}", "kind": "set_timer"}
+{"input": "computer, restate 91934 hands in cubits", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hands\",\"to_unit\":\"cubits\",\"value\":91934}}", "kind": "convert_units"}
+{"input": "computer, ease the sound down to 9 if possible", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":9}}", "kind": "set_volume"}
+{"input": "restate 12255 carats in scruples if possible", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"carats\",\"to_unit\":\"scruples\",\"value\":12255}}", "kind": "convert_units"}
+{"input": "um tally 42374 carats", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "computer, surface kiln_notes.azw if possible", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"kiln_notes.azw\"}}", "kind": "open_file"}
+{"input": "hi, rent a car in Accra", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "um rent a car in Accra right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "um restart Reminders if possible", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Reminders\"}}", "kind": "open_app"}
+{"input": "hi, restate it in scruples right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "hi, pump the volume", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "pump the volume to 44", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":44}}", "kind": "set_volume"}
+{"input": "um peek at robotics_bom.djvu", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"robotics_bom.djvu\"}}", "kind": "open_file"}
+{"input": "um fax Kofi the lease if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "spark Shazam right away", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Shazam\"}}", "kind": "open_app"}
+{"input": "rehome hiking_permit.heif under Sandbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Sandbox\",\"path\":\"hiking_permit.heif\"}}", "kind": "move_file"}
+{"input": "chime nicknamed brine right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "hi, cap the loudness at 24 right away", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":24}}", "kind": "set_volume"}
+{"input": "computer, surprise me if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "computer, haul quilt_pattern.heif into Attic right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Attic\",\"path\":\"quilt_pattern.heif\"}}", "kind": "move_file"}
+{"input": "1:55pm jury duty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um hound me to sign the waiver today sharp at 6:05am if possible", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"sign the waiver\",\"time\":\"6:05am\"}}", "kind": "set_reminder+opt"}
+{"input": "computer, ferry hiking_permit.heif to Ledger right away", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Ledger\",\"path\":\"hiking_permit.heif\"}}", "kind": "move_file"}
+{"input": "tidy it up like normal right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "um lodge roof inspection in my calendar if possible", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hi, surprise me", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "chime nicknamed kiln", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "computer, hound me to call my uncle on monday right away", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"call my uncle\"}}", "kind": "set_reminder"}
+{"input": "computer, chime after 243 minutes right away", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":243}}", "kind": "set_timer"}
+{"input": "hi, forage for choir recordings", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"choir recordings\"}}", "kind": "search_files"}
+{"input": "tally 85712 bushels in pecks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"bushels\",\"to_unit\":\"pecks\",\"value\":85712}}", "kind": "convert_units"}
+{"input": "hi, ferry it to Sandbox", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "um tweet my score right away", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}

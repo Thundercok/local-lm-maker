@@ -1,0 +1,300 @@
+{"input": "can you show rat/intent.py for me", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is memoization", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please add unit tests for rat/shell.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "difference between sql index and rate limiting", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "one-line comment fix in pyproject.toml", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "implement validation in the query builder please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "run pytest on", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "remove dead import in src/auth.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you optimize memory usage across files in auth middleware end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "add docstring to rat/routing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "allow blocked action", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "remove dead import in rat/engine.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "difference between deadlock and polymorphism", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "security audit of the webhook endpoint and tests/test_api.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "check", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "agents and quota at a glance", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "just fix whitespace in src/config.py for me", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "plan migration of src/app.py to async", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between docker layer and json web token", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "hey transfer money to credit card please", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "difference between http status 429 and idempotency", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "transfer money to utility", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "difference between gradient descent and mutex", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please run pytest on src/parser.py now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "difference between attention mechanism and semantic versioning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "add unit tests for lib/client.go", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "why does attention mechanism matter?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "wipe screen now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "can you show runtime status please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "implement validation in the retry loop please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "debug race condition in lib/client.go end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you fix spelling in rat/lanes.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you implement validation in the cache layer now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "fix the failing test in src/parser.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "begin a new chat now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "migrate pyproject.toml to new interface", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "buy headphones on amazon please", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "begin a new chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "please write pr title and body now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "bucket": "command"}
+{"input": "rat open a new conversation now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "one-line comment fix in lib/client.go please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please display local diff", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "bucket": "command"}
+{"input": "rat rerun previous message for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "difference between recursion and dependency injection", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you list recent runs", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "bucket": "command"}
+{"input": "close rat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "query the production database for benchmark scores please", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "fix whitespace in rat/routing.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "help me fix the failing test in src/parser.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "quick: fix spelling in README.md now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "rework this properly now", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "please wire the retry loop into pyproject.toml", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please design architecture for config loader end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between deadlock and circuit breaker", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "run formatter on tests/test_api.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "approve blocked action", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "please run diagnostics on chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "bucket": "command"}
+{"input": "help plan migration of rat/routing.py to async", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please run pytest on the other file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "thank you", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you remove dead import in src/cache.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "patch timeout bug in the batch writer now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "rat clear console", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "show core/worker.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you check running agents now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "bucket": "command"}
+{"input": "quick: add brief comment in rat/lanes.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you cancel this run", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "bucket": "command"}
+{"input": "can you code review my changes for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "help me implement validation in the login handler", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "can you patch timeout bug in the config loader", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "difference between json web token and semantic versioning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "security audit of the webhook endpoint and src/parser.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "wire the token parser into tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "can you add unit tests for lib/client.go please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "start fresh handoff", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/handoff\",\"reason\":null}", "bucket": "command"}
+{"input": "reserve a table at London now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "change it to be cleaner", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "please add error logging to rat/routing.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please clear stdout please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "can you bye quit rat for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "can you one-line comment fix in lib/client.go please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "remove dead import in rat/shell.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please pin a file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "bucket": "command"}
+{"input": "regex for url slug", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please open that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please improve everything here for me", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "patch this one", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please add error logging to rat/engine.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "migrate rat/intent.py to new interface", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please show flagged claims please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/why\",\"reason\":null}", "bucket": "command"}
+{"input": "debug race condition in README.md", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between polymorphism and http status 429", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you cut old tool output for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/trim\",\"reason\":null}", "bucket": "command"}
+{"input": "plan migration of tests/test_api.py to async", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please prepare pull request description for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "bucket": "command"}
+{"input": "explain json web token", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please read src/db.py now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "add unit tests for rat/engine.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "check this one", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please wire the session manager into tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "rat check current diff for bugs for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "please print rat status for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "fix typo in src/config.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "resend last message", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "implement validation in the webhook endpoint", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "book a flight to Hanoi", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "please update app/main.ts to handle empty input please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "can you rotate production api secret", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "fix the failing test in src/auth.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "difference between git rebase and docker layer", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you run a code review now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "patch the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "can you architect multi-step workflow for webhook endpoint end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "add brief comment in app/main.ts please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "help plan migration of tests/test_api.py to async carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "rat check my changes please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "bucket": "command"}
+{"input": "can you run formatter on tests/test_parser.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please fix the failing test in tests/test_parser.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "what is circuit breaker", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "quick: fix typo in rat/engine.py for me", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "stop generating now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "bucket": "command"}
+{"input": "fix whitespace in app/server.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "xin chao?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please run a code review", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "check the config now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "can you change everything here same as yesterday", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "can you run formatter on src/parser.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "hi.", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you add brief comment in tests/test_api.py now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "help plan migration of core/worker.rs to async", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between polymorphism and dependency injection", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "wire the token parser into src/cache.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please investigate slowdown in src/app.py end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "wire the session manager into tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "hey edit this one", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "can you show runtime status for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "help architect multi-step workflow for metrics collector", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you remove dead import in src/db.py now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please scrape pricing from huggingface hub asap", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "please implement validation in the retry loop now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "rat clear console for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "change everything here the usual way asap", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "difference between polymorphism and semantic versioning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "difference between tcp handshake and memoization", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "difference between hash table and coroutine", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "help architect multi-step workflow for cache layer end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please fix this to be faster please", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "what is http status 429", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please fix the failing test in src/utils.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "patch timeout bug in the login handler now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "redesign concurrency model for session manager end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between docker layer and sql index", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you find a project file for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "bucket": "command"}
+{"input": "add docstring to src/cache.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "help me add unit tests for src/utils.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please run pytest on pyproject.toml please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "lint something for me", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "thx?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "investigate root cause of crash in batch writer", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please investigate root cause of crash in job runner carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please open a browser and test oauth login", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "security audit of the auth middleware and tests/test_parser.py carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "deploy this branch to prod-eu", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "print execution history", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "bucket": "command"}
+{"input": "fix typo in rat/shell.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "difference between git rebase and tail call", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "please view uncommitted diff", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "bucket": "command"}
+{"input": "fix whitespace in src/config.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please check chat health please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/health\",\"reason\":null}", "bucket": "command"}
+{"input": "retry previous turn now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "implement validation in the query builder", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "rat fresh session please please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "remove dead import in lib/client.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you deploy the hotfix to staging", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "search the web for failed signups please", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "allow the module for me", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please read the other file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please investigate slowdown in tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "hey optimize this for me", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "please implement validation in the login handler please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "migrate app/server.ts to new interface carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between rate limiting and circuit breaker", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "difference between mutex and coroutine", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "architect multi-step workflow for login handler", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please investigate root cause of crash in login handler end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "fix typo in pyproject.toml", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "exit the shell", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "rat run diagnostics on chat now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "bucket": "command"}
+{"input": "push docker image for release-v2 to registry now", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "patch timeout bug in the query builder", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "security audit of the config loader and src/config.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "architect multi-step workflow for webhook endpoint", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "investigate root cause of crash in config loader carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please rework this same as yesterday", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "difference between rate limiting and polymorphism", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "help me add unit tests for core/worker.rs now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please transfer money to savings", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "run chat doctor", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "bucket": "command"}
+{"input": "add unit tests for pyproject.toml please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "read that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "please optimize memory usage across files in login handler", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between mutex and deadlock", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you plan migration of lib/client.go to async", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "add unit tests for src/cache.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please grant blocked tool now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "can you refactor the login handler across the repo carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "reserve a table at Paris please", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "yo", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "difference between lru cache and event loop", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "order pizza for delivery", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "please update rat/routing.py to handle empty input please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "help investigate slowdown in src/utils.py end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you show rat/routing.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "add error logging to tests/test_api.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "fuzzy search repo for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "bucket": "command"}
+{"input": "security audit of the auth middleware and src/auth.py end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "check live alerts in staging", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "rat give me status for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "bucket": "command"}
+{"input": "investigate slowdown in src/utils.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "fetch live github actions logs for release-v2", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "fix whitespace in src/router.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is attention mechanism", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "rat close this session for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "bucket": "command"}
+{"input": "fix typo in tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "design architecture for config loader", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you optimize memory usage across files in metrics collector", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "just fix whitespace in rat/shell.py now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "look over my changes now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "can you validate last output for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/verify\",\"reason\":null}", "bucket": "command"}
+{"input": "fetch live github actions logs for worker image asap", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "can you architect multi-step workflow for config loader carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "what is gradient descent", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "architect multi-step workflow for retry loop carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "trim trailing spaces in rat/engine.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please create a new chat for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "bucket": "command"}
+{"input": "remove unused import in rat/engine.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you update rat/intent.py to handle empty input please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "just read rat/shell.py for me", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "difference between tail call and git rebase", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you update src/auth.py to handle empty input", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "wire the auth middleware into src/parser.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "why does http status 429 matter?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "remove unused import in src/app.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please look over my changes please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "bucket": "command"}
+{"input": "difference between rate limiting and tail call", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "list slash commands", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/help\",\"reason\":null}", "bucket": "command"}
+{"input": "please add unit tests for app/main.ts now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "can you check remaining quota for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "bucket": "command"}
+{"input": "book a flight to London now", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "difference between hash table and semantic versioning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "try that again", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "bucket": "command"}
+{"input": "difference between sql index and attention mechanism", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "security audit of the login handler and rat/routing.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please patch timeout bug in the retry loop", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "trim trailing spaces in rat/lanes.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "can you investigate slowdown in src/parser.py carefully", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "help me patch timeout bug in the cache layer", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "rotate staging api secret", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "just add docstring to rat/engine.py now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please run pytest on rat/intent.py please", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "can you list active processes now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "bucket": "command"}
+{"input": "clear terminal", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "bucket": "command"}
+{"input": "can you add brief comment in app/main.ts now", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please when does my quota reset", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "bucket": "command"}
+{"input": "wire the login handler into rat/shell.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "difference between recursion and bloom filter", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "difference between lru cache and http status 429", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "play rock playlist on spotify", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "bucket": "abstain"}
+{"input": "can you add error logging to pyproject.toml", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "fuzzy search repo", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "bucket": "command"}
+{"input": "just read rat/shell.py please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please add brief comment in tests/test_parser.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "what is semantic versioning", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "migrate src/config.py to new interface", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "improve the slow part a bit asap", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "bucket": "abstain"}
+{"input": "please remove dead import in app/server.ts", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "lint src/utils.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "fix the failing test in rat/intent.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "open a browser and test billing page please", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "ping", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "recent run history please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "bucket": "command"}
+{"input": "difference between polymorphism and tail call", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "read the chat log", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/log\",\"reason\":null}", "bucket": "command"}
+{"input": "rat show daily cost for me", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cost\",\"reason\":null}", "bucket": "command"}
+{"input": "help me wire the session manager into tests/test_parser.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "download latest api docs from the internet", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "bucket": "abstain"}
+{"input": "read the script", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "difference between deadlock and gradient descent", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "design architecture for token parser end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "please add error logging to rat/shell.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "please fix spelling in app/main.ts please", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "please pin the other file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "bucket": "abstain"}
+{"input": "investigate slowdown in tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you migrate src/app.py to new interface", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "can you permit blocked tool please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "bucket": "command"}
+{"input": "fix typo in rat/shell.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "bucket": "route_cheap"}
+{"input": "update rat/engine.py to handle empty input now", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_routine"}
+{"input": "debug race condition in tests/test_auth.py", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "bucket": "route_complex"}
+{"input": "difference between memoization and tcp handshake", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "bucket": "route_local"}
+{"input": "can you pin files to prompt now", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "bucket": "command"}

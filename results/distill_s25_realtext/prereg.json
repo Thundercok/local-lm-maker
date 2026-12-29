@@ -1,0 +1,28 @@
+{
+  "question": "Can an automatic, label-free fix make teacher data help on human-written requests (MASSIVE en-US)?",
+  "data_note": "MASSIVE en-US has only 57 unused create_event/set_reminder items after stage 24 (84 with the day-word extension). So dev and test2 cannot hold 400 items at stage 24's quotas: each takes half of every unused item of the 4 in-scope classes, and out_of_scope is 25% of each set, as in stage 24. Sizes are about 210 each, not 400.",
+  "label_rules": "stage24.map_row, plus: calendar_set with event_name and a date slot that contains exactly one task-2 day word (e.g. 'next sunday', \"tomorrow's\") -> create_event / set_reminder ('remind' in the utterance) with that day word",
+  "splits": {
+    "massive_dev": "every choice below; scored as often as needed",
+    "massive_test2": "frozen with sha256 right after it is built; each arm scored once",
+    "pool": "inputs only, 1000 from scenarios ('calendar', 'audio', 'alarm') + 500 from stage 24's out-of-scope scenarios; rule labels never computed for training; all three disjoint by massive_id and utterance from each other and from stage 24's test"
+  },
+  "student": "SpanBiLSTM, stage 18 CFG, BIO loss masked on abstain items, seeds (42, 1, 2), avg_prob ensemble",
+  "ab_scale": "multiply the ensemble's averaged probability of every abstain:* label by s before argmax; s in (1.0, 0.75, 0.5, 0.25, 0.1)",
+  "arms": {
+    "baseline_s24": "n=0 ensemble (stage 19 ckpts), s=1.0, unchanged (reference)",
+    "primary_s24": "masked n=2670 ensemble (stage 22 ckpts), s=1.0, unchanged (reference)",
+    "baseline_dev": "n=0 ensemble with s chosen on massive_dev (the fair baseline)",
+    "A": "masked n=2670 ensemble with s chosen on massive_dev (zero training)",
+    "B": "retrained: rule train + stage 21 pool[:2670] + teacher-labelled MASSIVE pool (valid, alignable labels only), 3 seeds, s=1.0",
+    "C": "B with s chosen on massive_dev",
+    "teacher": "Qwen3-8B-4bit, stage 16 few-shot labeler (fewshot seed 42)"
+  },
+  "selection": "checkpoint (epoch) selection for B on val_hard exact, as in stages 22/23; every ab_scale and the arm choice on massive_dev only",
+  "dev_choice_rule": "for each of baseline, A, C: s = argmax massive_dev label accuracy (tie -> larger s); chosen arm = argmax massive_dev label accuracy over {A, B, C} (tie -> A, then B, then C)",
+  "primary_test": "chosen arm vs baseline_dev on massive_test2, label accuracy, exact two-sided McNemar, alpha 0.05; 95% paired bootstrap CI (10000 resamples, seed 25) on the accuracy difference. GO if chosen > baseline_dev and p < 0.05; KILL if chosen <= baseline_dev; else not significant",
+  "secondary": "chosen arm vs baseline_s24 and vs primary_s24 (McNemar); per-class accuracy; class-balanced (macro) label accuracy; day accuracy on tool items; exact match; abstain rate; teacher; cost (teacher GPU min, student CPU min)",
+  "diagnostic": "chosen arm on synthetic test_v3 (already used in stage 23): no claim, only a check that nothing broke",
+  "git": "887bbed0",
+  "written_at": "2026-12-29T06:23:59"
+}

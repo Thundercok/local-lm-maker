@@ -1,0 +1,31 @@
+{
+  "n": 300,
+  "unparsed": 0,
+  "seconds": 240.7,
+  "prefix_tokens": 2153,
+  "suffix_prompt_tokens": 5716,
+  "gen_tokens": 922,
+  "teacher": "mlx-community/Qwen3-8B-4bit",
+  "spec_file": "runs/distill_s5_spec/spec_v2.txt",
+  "boundary_k": 8,
+  "per_label": 2,
+  "accuracy_pct": 93.0,
+  "top_confusions": [
+    "route_routine -> route_complex: 4",
+    "abstain:ambiguous_request -> route_complex: 2",
+    "/why -> /verify: 1",
+    "/doctor -> /why: 1",
+    "/f -> abstain:missing_argument: 1",
+    "abstain:unsupported_task -> abstain:needs_cloud_tools: 1",
+    "abstain:missing_argument -> /check: 1",
+    "route_cheap -> route_routine: 1",
+    "/doctor -> /check: 1",
+    "abstain:missing_argument -> route_cheap: 1",
+    "/cancel -> /undo: 1",
+    "/pin -> abstain:missing_argument: 1",
+    "/why -> /check: 1",
+    "/new -> /handoff: 1",
+    "/help -> route_local: 1"
+  ],
+  "group_accuracy_pct": 97.33
+}

@@ -1,0 +1,46 @@
+{
+  "n": 400,
+  "seed": 23,
+  "split": "v3",
+  "sha256": "6b2d614888bceb428ad95e46025cd3be66e4853a08471a8b38e642bcefe31f10",
+  "git": "008574d2",
+  "frozen_at": "2026-12-28T23:42:07",
+  "prereg_sha256": "9a95777f47ab6ee602203b1ed1f025c36d18d40f47f523754458db1c6f65b9b6",
+  "prereg_written_at": "2026-12-28T23:39:24",
+  "gold_tools": {
+    "abstain": 109,
+    "convert_units": 27,
+    "create_event": 33,
+    "create_note": 30,
+    "move_file": 31,
+    "open_app": 24,
+    "open_file": 32,
+    "search_files": 33,
+    "set_reminder": 23,
+    "set_timer": 32,
+    "set_volume": 26
+  },
+  "disjoint": {
+    "inputs_shared": [],
+    "leading_words_shared": [],
+    "leading_words_shared_with_teacher_pool_info": [
+      "replicate"
+    ],
+    "templates_shared": [],
+    "slot_values_shared": [],
+    "slot_values_in_other_inputs": {},
+    "numbers": {
+      "minutes": [],
+      "value": [],
+      "level": null,
+      "level_shared_with_frozen_tests": [],
+      "v3_levels_list_ok": true,
+      "level_shared_with_train_info": []
+    },
+    "ok": true
+  },
+  "old_test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "val_hard_sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c",
+  "test_v2_sha256": "d164ce446cbbe3e9ca359dc7238658d6ddbf753a99dec3a22b2bc69b909e9784",
+  "n_teacher_inputs_checked": 8679
+}

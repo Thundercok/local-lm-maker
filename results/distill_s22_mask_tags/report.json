@@ -1,0 +1,64 @@
+{
+  "mask_abstain_tags": true,
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "arms": {
+    "7104": {
+      "n": 7104,
+      "val_hard": [
+        51.67,
+        51.67,
+        48.33
+      ],
+      "test": {
+        "single_mean": 63.58,
+        "single_sd": 0.42,
+        "single_per_seed": [
+          64.0,
+          63.0,
+          63.75
+        ],
+        "ensemble_vote": 68.75,
+        "ensemble_tool_ok": 80.5,
+        "ensemble_pred_abstain": 160,
+        "vs_unmasked_ens": {
+          "fixed": 38,
+          "broken": 30,
+          "p": 0.4
+        },
+        "false_abstain_diag": {
+          "fa_tot": 69,
+          "fa_top2_tool_ok": 59,
+          "fa_empty_spans": 13,
+          "fa_rescued_exact": 28
+        }
+      },
+      "test_v2": {
+        "single_mean": 54.42,
+        "single_sd": 3.68,
+        "single_per_seed": [
+          57.5,
+          49.25,
+          56.5
+        ],
+        "ensemble_vote": 59.25,
+        "ensemble_tool_ok": 75.5,
+        "ensemble_pred_abstain": 153,
+        "vs_unmasked_ens": {
+          "fixed": 50,
+          "broken": 35,
+          "p": 0.13
+        },
+        "false_abstain_diag": {
+          "fa_tot": 61,
+          "fa_top2_tool_ok": 52,
+          "fa_empty_spans": 11,
+          "fa_rescued_exact": 17
+        }
+      }
+    }
+  }
+}

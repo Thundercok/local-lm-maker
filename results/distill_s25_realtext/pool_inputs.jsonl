@@ -1,0 +1,1500 @@
+{"input": "what percentage of the us population is related to the english royal bloodline in some way", "massive_id": "14885", "scenario": "qa"}
+{"input": "silence for two hours", "massive_id": "2205", "scenario": "audio"}
+{"input": "train tickets for two people from delhi to mumbai", "massive_id": "12664", "scenario": "transport"}
+{"input": "appointments this wednesday", "massive_id": "7488", "scenario": "calendar"}
+{"input": "clear all my calendar events", "massive_id": "8544", "scenario": "calendar"}
+{"input": "what is geographic value of great volcano", "massive_id": "14264", "scenario": "qa"}
+{"input": "book an uber to pick me up outside of long island bar right now", "massive_id": "12714", "scenario": "transport"}
+{"input": "tell me what's happening next thursday", "massive_id": "8348", "scenario": "calendar"}
+{"input": "can you add this event with joey", "massive_id": "6871", "scenario": "calendar"}
+{"input": "notify me two hours before my meeting", "massive_id": "9167", "scenario": "calendar"}
+{"input": "when is my takeaway going to get here", "massive_id": "5835", "scenario": "takeaway"}
+{"input": "turn it up", "massive_id": "1641", "scenario": "audio"}
+{"input": "what is planned today", "massive_id": "11228", "scenario": "calendar"}
+{"input": "add lunch meetings at noon every day this week", "massive_id": "8325", "scenario": "calendar"}
+{"input": "compose an email to parisa", "massive_id": "15959", "scenario": "email"}
+{"input": "what is my afternoon schedule tomorrow", "massive_id": "6985", "scenario": "calendar"}
+{"input": "get news from b. b. c.", "massive_id": "3639", "scenario": "news"}
+{"input": "check time of ten thousand eight hundred and eighty seven train from jodhpur station on monday", "massive_id": "12342", "scenario": "transport"}
+{"input": "find and delete all of my weekend events with evan parker", "massive_id": "7682", "scenario": "calendar"}
+{"input": "tell me news from canada", "massive_id": "5380", "scenario": "news"}
+{"input": "how old is jennifer garner", "massive_id": "14250", "scenario": "qa"}
+{"input": "please let me know the morning alarm time for weekdays", "massive_id": "5541", "scenario": "alarm"}
+{"input": "repeat this event", "massive_id": "7515", "scenario": "calendar"}
+{"input": "cancel the tomorrow's meeting from my calendar", "massive_id": "7087", "scenario": "calendar"}
+{"input": "what's on my calendar tomorrow", "massive_id": "7337", "scenario": "calendar"}
+{"input": "book me a ride", "massive_id": "12378", "scenario": "transport"}
+{"input": "alarm for ten am", "massive_id": "2277", "scenario": "alarm"}
+{"input": "remove all scheduled events from the calendar", "massive_id": "8281", "scenario": "calendar"}
+{"input": "can you please disregard the party that i will be going to this weekend on my calendar", "massive_id": "7954", "scenario": "calendar"}
+{"input": "please find a email from my friend tiffany", "massive_id": "17168", "scenario": "email"}
+{"input": "give me the latest population statistics for donald trump", "massive_id": "3974", "scenario": "news"}
+{"input": "set a reminder in one hour for my bread to bake", "massive_id": "8079", "scenario": "calendar"}
+{"input": "set the time", "massive_id": "1624", "scenario": "alarm"}
+{"input": "remind me to pay the electricity bill on this weekend at nine am", "massive_id": "7624", "scenario": "calendar"}
+{"input": "can i have stock rate list of ola and uber", "massive_id": "14718", "scenario": "qa"}
+{"input": "are there any alarms for today", "massive_id": "3963", "scenario": "alarm"}
+{"input": "please delete the meeting i have with john tonight", "massive_id": "8287", "scenario": "calendar"}
+{"input": "what's two plus two", "massive_id": "13310", "scenario": "qa"}
+{"input": "remind me the night before my doctor's appointment", "massive_id": "7787", "scenario": "calendar"}
+{"input": "what reminders do i have set", "massive_id": "8418", "scenario": "calendar"}
+{"input": "what alarms do i have set for thursday", "massive_id": "1037", "scenario": "alarm"}
+{"input": "what events are ongoing today in biloxi", "massive_id": "11854", "scenario": "recommendation"}
+{"input": "set an alarm for nine p. m.", "massive_id": "3955", "scenario": "alarm"}
+{"input": "add to calendar an office meeting for the next three days", "massive_id": "9026", "scenario": "calendar"}
+{"input": "train times from near me to location", "massive_id": "12797", "scenario": "transport"}
+{"input": "let me know about any alarms set today", "massive_id": "4146", "scenario": "alarm"}
+{"input": "how's are the roads looking right now", "massive_id": "12645", "scenario": "transport"}
+{"input": "remove the alarm for tomorrow", "massive_id": "1452", "scenario": "alarm"}
+{"input": "set my alarm please", "massive_id": "941", "scenario": "alarm"}
+{"input": "remove from calendar my medical appointment for today", "massive_id": "9030", "scenario": "calendar"}
+{"input": "what time does the zach brown concert on june third begin", "massive_id": "9107", "scenario": "calendar"}
+{"input": "remove all my meetings for the rest of the week", "massive_id": "8834", "scenario": "calendar"}
+{"input": "what time is the black tie gala dinner supposed to begin", "massive_id": "9149", "scenario": "calendar"}
+{"input": "what time i am waking up tomorrow", "massive_id": "3344", "scenario": "alarm"}
+{"input": "open tasks delete future events", "massive_id": "7922", "scenario": "calendar"}
+{"input": "remind me of the meeting on the twenty second of january", "massive_id": "9179", "scenario": "calendar"}
+{"input": "i would like a wake up alarm at seven am tomorrow", "massive_id": "3463", "scenario": "alarm"}
+{"input": "should i take my raincoat with me now", "massive_id": "5661", "scenario": "weather"}
+{"input": "please clear my calendar for tomorrow", "massive_id": "8190", "scenario": "calendar"}
+{"input": "please empty my calendar", "massive_id": "8813", "scenario": "calendar"}
+{"input": "let me know up and down in stock price of this company stock", "massive_id": "14555", "scenario": "qa"}
+{"input": "please set this date to repeat", "massive_id": "9193", "scenario": "calendar"}
+{"input": "where is obama from", "massive_id": "13307", "scenario": "qa"}
+{"input": "top news on international women's day", "massive_id": "1157", "scenario": "news"}
+{"input": "can you give me the movie schedule", "massive_id": "6892", "scenario": "calendar"}
+{"input": "give me the details of next reminder", "massive_id": "7020", "scenario": "calendar"}
+{"input": "when is the bill cycle", "massive_id": "7571", "scenario": "calendar"}
+{"input": "do i have anything planned for the twenty first", "massive_id": "7693", "scenario": "calendar"}
+{"input": "is it someones birthday or anniversary today", "massive_id": "7513", "scenario": "calendar"}
+{"input": "clear my schedule for the month", "massive_id": "9089", "scenario": "calendar"}
+{"input": "what home alarms have been set", "massive_id": "6100", "scenario": "alarm"}
+{"input": "i need you to get me up at six am", "massive_id": "5475", "scenario": "alarm"}
+{"input": "weather in florida this week", "massive_id": "3807", "scenario": "weather"}
+{"input": "search for any upcoming book fairs during next week in washington d. c.", "massive_id": "11741", "scenario": "recommendation"}
+{"input": "what alarms do i have set", "massive_id": "408", "scenario": "alarm"}
+{"input": "how is the weather outside", "massive_id": "2139", "scenario": "weather"}
+{"input": "does that restaurant deliver", "massive_id": "4598", "scenario": "takeaway"}
+{"input": "set a reminder", "massive_id": "7800", "scenario": "calendar"}
+{"input": "what do i have on my schedule for tomorrow morning", "massive_id": "8497", "scenario": "calendar"}
+{"input": "what's next in my calendar", "massive_id": "9130", "scenario": "calendar"}
+{"input": "weather today", "massive_id": "860", "scenario": "weather"}
+{"input": "what's going to be the cure for cancer", "massive_id": "13398", "scenario": "qa"}
+{"input": "tell me when martin luther king junior was born", "massive_id": "14031", "scenario": "qa"}
+{"input": "please delete everything from my calendar", "massive_id": "8657", "scenario": "calendar"}
+{"input": "email to my family saying i love you all", "massive_id": "16267", "scenario": "email"}
+{"input": "i want an alarm for three today", "massive_id": "3695", "scenario": "alarm"}
+{"input": "what movies are playing at theaters near me", "massive_id": "11849", "scenario": "recommendation"}
+{"input": "what date is my anniversary", "massive_id": "8725", "scenario": "calendar"}
+{"input": "remove the alarm", "massive_id": "202", "scenario": "alarm"}
+{"input": "olly set alarm for reminder", "massive_id": "8867", "scenario": "alarm"}
+{"input": "remove my car payment on the fifteenth from my calendar", "massive_id": "7115", "scenario": "calendar"}
+{"input": "what is the daily price of johnson and johnson stock", "massive_id": "13753", "scenario": "qa"}
+{"input": "how many kilometers are in a mile", "massive_id": "13594", "scenario": "qa"}
+{"input": "remove this event from my calendar notification", "massive_id": "9195", "scenario": "calendar"}
+{"input": "how many euros can i get for one dollar", "massive_id": "15124", "scenario": "qa"}
+{"input": "remind me to fill college's application form every two days from now", "massive_id": "8536", "scenario": "calendar"}
+{"input": "search for gluten free menus", "massive_id": "10135", "scenario": "cooking"}
+{"input": "what is my upcoming calendar event", "massive_id": "7997", "scenario": "calendar"}
+{"input": "set a notification on third march about company meeting", "massive_id": "9012", "scenario": "calendar"}
+{"input": "remove the concert from the calendar events", "massive_id": "8147", "scenario": "calendar"}
+{"input": "can i carry out with this restaurant", "massive_id": "3671", "scenario": "takeaway"}
+{"input": "do i need to apply sunburn cream when i go to golf club", "massive_id": "5664", "scenario": "weather"}
+{"input": "show me how to cook lasagna", "massive_id": "10102", "scenario": "cooking"}
+{"input": "where in the world is carmen san diego", "massive_id": "14072", "scenario": "qa"}
+{"input": "olly create an event in my calendar", "massive_id": "9159", "scenario": "calendar"}
+{"input": "let me know any new emails i've received", "massive_id": "16719", "scenario": "email"}
+{"input": "remove my appointment with my doctor on saturday please", "massive_id": "7953", "scenario": "calendar"}
+{"input": "what is a good movie to see right now", "massive_id": "6440", "scenario": "recommendation"}
+{"input": "set a notification for my twelve p. m. meeting fifteen minutes before", "massive_id": "7139", "scenario": "calendar"}
+{"input": "do i have any alarms for tomorrow morning", "massive_id": "3149", "scenario": "alarm"}
+{"input": "is there a sporting event tomorrow in chicago", "massive_id": "11867", "scenario": "recommendation"}
+{"input": "what is the weather for the school week", "massive_id": "1920", "scenario": "weather"}
+{"input": "review all alarms", "massive_id": "4375", "scenario": "alarm"}
+{"input": "quiet", "massive_id": "3", "scenario": "audio"}
+{"input": "i want to add a lunch date with mike jim and bob", "massive_id": "7665", "scenario": "calendar"}
+{"input": "what is the latest poll on the public view of president trump", "massive_id": "5494", "scenario": "news"}
+{"input": "create email to john start body i am interested in seeing the car you have for sale can we schedule a time to meet send", "massive_id": "16682", "scenario": "email"}
+{"input": "provide me the alarm times you have set", "massive_id": "5336", "scenario": "alarm"}
+{"input": "add to calendar may two is mary's birthday repeat every year", "massive_id": "8842", "scenario": "calendar"}
+{"input": "where is the fire", "massive_id": "3350", "scenario": "audio"}
+{"input": "do i have anything scheduled for march seventh", "massive_id": "8752", "scenario": "calendar"}
+{"input": "is there a new mail from jay in the inbox", "massive_id": "17010", "scenario": "email"}
+{"input": "hey turn on your reminders for tomorrow's meeting at ten am", "massive_id": "7704", "scenario": "calendar"}
+{"input": "clear my calendar of all events", "massive_id": "7994", "scenario": "calendar"}
+{"input": "solution for eighty one divided by nine", "massive_id": "13047", "scenario": "qa"}
+{"input": "this product never use", "massive_id": "15674", "scenario": "social"}
+{"input": "remind me to take out the garbage at six p. m.", "massive_id": "7916", "scenario": "calendar"}
+{"input": "set an alarm at six in the morning", "massive_id": "232", "scenario": "alarm"}
+{"input": "add alarm", "massive_id": "8945", "scenario": "alarm"}
+{"input": "how long is the great wall of china", "massive_id": "14709", "scenario": "qa"}
+{"input": "what's the description for the alarm at eleven am", "massive_id": "4530", "scenario": "alarm"}
+{"input": "i needed to prepare for a meeting", "massive_id": "8699", "scenario": "calendar"}
+{"input": "cancel upcoming event", "massive_id": "8255", "scenario": "calendar"}
+{"input": "are there any alarms currently set", "massive_id": "6101", "scenario": "alarm"}
+{"input": "find a recipe for german chocolate cake", "massive_id": "10083", "scenario": "cooking"}
+{"input": "delete all the events of today", "massive_id": "6807", "scenario": "calendar"}
+{"input": "mute please", "massive_id": "3582", "scenario": "audio"}
+{"input": "erase calendar events", "massive_id": "7092", "scenario": "calendar"}
+{"input": "i want to go to the outdoor movie screening this weekend remind me", "massive_id": "6822", "scenario": "calendar"}
+{"input": "cancel my meeting tomorrow", "massive_id": "7340", "scenario": "calendar"}
+{"input": "remind me about", "massive_id": "8539", "scenario": "calendar"}
+{"input": "rahul marriage reminder", "massive_id": "9035", "scenario": "calendar"}
+{"input": "set an alert for two p. m.", "massive_id": "8741", "scenario": "alarm"}
+{"input": "what's my next appointment", "massive_id": "7940", "scenario": "calendar"}
+{"input": "what about ashwin", "massive_id": "13946", "scenario": "qa"}
+{"input": "list me the stock of apple right now", "massive_id": "13858", "scenario": "qa"}
+{"input": "what state is david lynch from", "massive_id": "13051", "scenario": "qa"}
+{"input": "is there any email from my contacts", "massive_id": "16997", "scenario": "email"}
+{"input": "is the year two thousand and eighteen a leap year", "massive_id": "8961", "scenario": "calendar"}
+{"input": "remove stand-up on friday at ten am", "massive_id": "6716", "scenario": "calendar"}
+{"input": "at what time is the italian cafe closed between lunch and dinner", "massive_id": "9137", "scenario": "calendar"}
+{"input": "what is tom's phone number", "massive_id": "16301", "scenario": "email"}
+{"input": "is my alarm set for tomorrow morning", "massive_id": "1264", "scenario": "alarm"}
+{"input": "search for nearby chinese restaurants", "massive_id": "11654", "scenario": "recommendation"}
+{"input": "what is a substitute for margarine", "massive_id": "10059", "scenario": "cooking"}
+{"input": "set a reminder for five p. m. tomorrow", "massive_id": "8450", "scenario": "calendar"}
+{"input": "is it any ones birthday", "massive_id": "8681", "scenario": "calendar"}
+{"input": "contact customer service", "massive_id": "15410", "scenario": "social"}
+{"input": "do i have any calendar events today", "massive_id": "8783", "scenario": "calendar"}
+{"input": "provide contact location", "massive_id": "17038", "scenario": "email"}
+{"input": "remind me to get the mail in ten minutes", "massive_id": "8077", "scenario": "calendar"}
+{"input": "what events are scheduled for me to do today", "massive_id": "8030", "scenario": "calendar"}
+{"input": "where is the hottest place on earth", "massive_id": "14694", "scenario": "qa"}
+{"input": "remind me the meeting with allen on fifteenth march", "massive_id": "7196", "scenario": "calendar"}
+{"input": "check emails for last two hours", "massive_id": "15909", "scenario": "email"}
+{"input": "please set the alarm for next friday at six thirty am", "massive_id": "2564", "scenario": "alarm"}
+{"input": "remove new year from calendar", "massive_id": "7025", "scenario": "calendar"}
+{"input": "please send an email to the following email address hwu at gmail dot com", "massive_id": "16472", "scenario": "email"}
+{"input": "what is a ferrari", "massive_id": "14688", "scenario": "qa"}
+{"input": "clear my nine am alarms", "massive_id": "3153", "scenario": "alarm"}
+{"input": "i need to figure out this percentage", "massive_id": "13293", "scenario": "qa"}
+{"input": "remind me about tomorrows meeting tonight", "massive_id": "8264", "scenario": "calendar"}
+{"input": "when is that meeting with my boss next week", "massive_id": "7112", "scenario": "calendar"}
+{"input": "find the latest article from chris hedges on truthdig", "massive_id": "3316", "scenario": "news"}
+{"input": "add a reminder for april twenty as my bro's birthday", "massive_id": "7655", "scenario": "calendar"}
+{"input": "start a reply to marleen's most recent email", "massive_id": "17125", "scenario": "email"}
+{"input": "i need a taxi to go home", "massive_id": "12230", "scenario": "transport"}
+{"input": "let me know when three hours have passed", "massive_id": "8811", "scenario": "calendar"}
+{"input": "set a timer at five am seven days a week", "massive_id": "8252", "scenario": "alarm"}
+{"input": "please give me update of football", "massive_id": "1765", "scenario": "news"}
+{"input": "siri cancel yoga alarms", "massive_id": "5100", "scenario": "alarm"}
+{"input": "delete my appointment at one tomorrow", "massive_id": "8145", "scenario": "calendar"}
+{"input": "hi google please remove the dinner plan on thursday", "massive_id": "8099", "scenario": "calendar"}
+{"input": "is there any alarm after five am", "massive_id": "5114", "scenario": "alarm"}
+{"input": "display trains going to antwerp after two p. m. saturday", "massive_id": "12878", "scenario": "transport"}
+{"input": "where do cows come from", "massive_id": "13680", "scenario": "qa"}
+{"input": "define loquaciousness", "massive_id": "13772", "scenario": "qa"}
+{"input": "please put event into my calendar and mark it as a repeating event", "massive_id": "8453", "scenario": "calendar"}
+{"input": "let me know the morning of my doctor appointment on the twelfth", "massive_id": "7101", "scenario": "calendar"}
+{"input": "show various plants in earth", "massive_id": "14291", "scenario": "qa"}
+{"input": "event", "massive_id": "9024", "scenario": "calendar"}
+{"input": "i want to order a pizza from michael's pizza", "massive_id": "2414", "scenario": "takeaway"}
+{"input": "what times are my alarms set for", "massive_id": "5006", "scenario": "alarm"}
+{"input": "meeting at eight am to twelve p. m.", "massive_id": "8757", "scenario": "calendar"}
+{"input": "jam", "massive_id": "12774", "scenario": "transport"}
+{"input": "olly clear all events in calendar", "massive_id": "9091", "scenario": "calendar"}
+{"input": "add practice to calendar on feb four at king's park at two p. m.", "massive_id": "7767", "scenario": "calendar"}
+{"input": "add event to calendar", "massive_id": "6931", "scenario": "calendar"}
+{"input": "it seems cold", "massive_id": "5077", "scenario": "weather"}
+{"input": "how tall is jennifer aniston", "massive_id": "14491", "scenario": "qa"}
+{"input": "weather like", "massive_id": "6635", "scenario": "weather"}
+{"input": "hey check emails", "massive_id": "16386", "scenario": "email"}
+{"input": "look up economy in the dictionary", "massive_id": "14020", "scenario": "qa"}
+{"input": "set on second january about soccer match of manchester", "massive_id": "7526", "scenario": "calendar"}
+{"input": "when is this going to happen", "massive_id": "7798", "scenario": "calendar"}
+{"input": "is there anything important for today", "massive_id": "7119", "scenario": "calendar"}
+{"input": "are there morning shows available", "massive_id": "6891", "scenario": "calendar"}
+{"input": "olly set meeting at seven p. m.", "massive_id": "7884", "scenario": "calendar"}
+{"input": "delete all events for the next five days", "massive_id": "6831", "scenario": "calendar"}
+{"input": "what was george eliot's first november el", "massive_id": "13252", "scenario": "qa"}
+{"input": "set alarm at nine am on next sunday", "massive_id": "5568", "scenario": "alarm"}
+{"input": "do i have any appointments this weekend", "massive_id": "6795", "scenario": "calendar"}
+{"input": "please clear out my calendar completely", "massive_id": "8659", "scenario": "calendar"}
+{"input": "please mark my calendar for therapy every tuesday at eleven am", "massive_id": "8352", "scenario": "calendar"}
+{"input": "tell me about michael jackson", "massive_id": "13879", "scenario": "qa"}
+{"input": "how are things looking for the meeting with john", "massive_id": "8226", "scenario": "calendar"}
+{"input": "remind me of meeting five minutes before time", "massive_id": "8268", "scenario": "calendar"}
+{"input": "update outlook mailbox", "massive_id": "16786", "scenario": "email"}
+{"input": "is the birthday dinner on the calendar for friday", "massive_id": "7497", "scenario": "calendar"}
+{"input": "let me know the day before my trip to california", "massive_id": "7848", "scenario": "calendar"}
+{"input": "please add a four p. m. appointment for every tuesday", "massive_id": "8312", "scenario": "calendar"}
+{"input": "clear my schedule for today", "massive_id": "8896", "scenario": "calendar"}
+{"input": "clear my events search data", "massive_id": "10578", "scenario": "calendar"}
+{"input": "please check email from matrimony", "massive_id": "16101", "scenario": "email"}
+{"input": "what time is the alarm set for tomorrow", "massive_id": "795", "scenario": "alarm"}
+{"input": "show me the list of friends having birthday yesterday and i have not wished them", "massive_id": "7276", "scenario": "calendar"}
+{"input": "schedule a meeting with ri on april first at ten am", "massive_id": "8588", "scenario": "calendar"}
+{"input": "i want to reply to allen", "massive_id": "15883", "scenario": "email"}
+{"input": "please set work meeting at twelve p. m. for every thursday in february", "massive_id": "8435", "scenario": "calendar"}
+{"input": "which events my facebook friends will be attending", "massive_id": "7027", "scenario": "calendar"}
+{"input": "what events are scheduled next tuesday between eleven am and three p. m.", "massive_id": "7053", "scenario": "calendar"}
+{"input": "delete my appointment for tomorrow at three p. m.", "massive_id": "8563", "scenario": "calendar"}
+{"input": "create new contact", "massive_id": "15819", "scenario": "email"}
+{"input": "set a reminder about todays faculty meeting at four", "massive_id": "8289", "scenario": "calendar"}
+{"input": "what are i. b. m.'s stock prices", "massive_id": "13882", "scenario": "qa"}
+{"input": "set reminder for two p. m. about my meeting", "massive_id": "6961", "scenario": "calendar"}
+{"input": "remind me tomorrow at two p. m.", "massive_id": "8592", "scenario": "calendar"}
+{"input": "how expensive is google stock", "massive_id": "15063", "scenario": "qa"}
+{"input": "remove meeting reminder for tuesday", "massive_id": "7609", "scenario": "calendar"}
+{"input": "dollar rupees exchange rate", "massive_id": "14721", "scenario": "qa"}
+{"input": "google is my thursday appointment with my dentist", "massive_id": "8203", "scenario": "calendar"}
+{"input": "set an alarm for eight am", "massive_id": "3397", "scenario": "alarm"}
+{"input": "google set my alarm to go off in an hour", "massive_id": "3696", "scenario": "alarm"}
+{"input": "add date and time in calendar with these people", "massive_id": "8706", "scenario": "calendar"}
+{"input": "please erase the next birthday event", "massive_id": "7361", "scenario": "calendar"}
+{"input": "turn on my alarm", "massive_id": "5512", "scenario": "alarm"}
+{"input": "wake me at daybreak", "massive_id": "3475", "scenario": "alarm"}
+{"input": "what alarms do i have", "massive_id": "1438", "scenario": "alarm"}
+{"input": "add event in calendar and mention others", "massive_id": "8905", "scenario": "calendar"}
+{"input": "remove tonights dinner with shelly", "massive_id": "9095", "scenario": "calendar"}
+{"input": "are there any recall news", "massive_id": "4522", "scenario": "news"}
+{"input": "what is the plan for tonight", "massive_id": "8763", "scenario": "calendar"}
+{"input": "remove anniversary event from my calendar", "massive_id": "9009", "scenario": "calendar"}
+{"input": "please mute my speaker", "massive_id": "4994", "scenario": "audio"}
+{"input": "what's do i have to do after lunch today", "massive_id": "8913", "scenario": "calendar"}
+{"input": "any cultural events in california", "massive_id": "11585", "scenario": "recommendation"}
+{"input": "is there any events planned for the next three months", "massive_id": "7397", "scenario": "calendar"}
+{"input": "are there any construction areas on harvard", "massive_id": "12208", "scenario": "transport"}
+{"input": "when is my dental appointment on the calendar", "massive_id": "8031", "scenario": "calendar"}
+{"input": "read my upcoming events", "massive_id": "7673", "scenario": "calendar"}
+{"input": "change the alarm weekly settings", "massive_id": "1453", "scenario": "alarm"}
+{"input": "checkout today alarm of meeting", "massive_id": "1733", "scenario": "alarm"}
+{"input": "set up a meeting with peter francis for monday at two p. m.", "massive_id": "8809", "scenario": "calendar"}
+{"input": "put an alarm and wake me up at six am tomorrow morning", "massive_id": "2335", "scenario": "alarm"}
+{"input": "help me to mute my speaker", "massive_id": "4996", "scenario": "audio"}
+{"input": "how effective will be to buy nike stock", "massive_id": "14365", "scenario": "qa"}
+{"input": "give a list of all appointments today post three p. m.", "massive_id": "7659", "scenario": "calendar"}
+{"input": "show me events that are going on right now", "massive_id": "7466", "scenario": "calendar"}
+{"input": "i need to get up at seven am", "massive_id": "3498", "scenario": "alarm"}
+{"input": "i need to set an alarm tomorrow at one thousand two hundred p. m. to remind me to take my medication", "massive_id": "4080", "scenario": "alarm"}
+{"input": "do i have an alarm set for today", "massive_id": "4451", "scenario": "alarm"}
+{"input": "i need two pizzas stat", "massive_id": "3082", "scenario": "takeaway"}
+{"input": "am i scheduled to have any meeting today", "massive_id": "7154", "scenario": "calendar"}
+{"input": "do i have an alarm set", "massive_id": "510", "scenario": "alarm"}
+{"input": "give me a reminder at eight p. m. for the game", "massive_id": "6900", "scenario": "calendar"}
+{"input": "are there any alarms set what are they", "massive_id": "5891", "scenario": "alarm"}
+{"input": "do i have any off days this week", "massive_id": "8210", "scenario": "calendar"}
+{"input": "are my contacts mostly female or male", "massive_id": "16711", "scenario": "email"}
+{"input": "what rohan have to say about marriage when he meet me today", "massive_id": "7525", "scenario": "calendar"}
+{"input": "what will the weather be like on saturday", "massive_id": "1389", "scenario": "weather"}
+{"input": "celeb info", "massive_id": "14623", "scenario": "qa"}
+{"input": "forward a complaint to simran aapa kadai about the food quality", "massive_id": "15400", "scenario": "social"}
+{"input": "set up a daily reminder for me", "massive_id": "7483", "scenario": "calendar"}
+{"input": "tell me what's happening this week", "massive_id": "8124", "scenario": "calendar"}
+{"input": "how do i get to dunkin' donut in atlantic city nj", "massive_id": "12568", "scenario": "transport"}
+{"input": "mark thirteen october of this year as my birthday", "massive_id": "8748", "scenario": "calendar"}
+{"input": "tell me all the events between today and the twenty first", "massive_id": "7880", "scenario": "calendar"}
+{"input": "send an email to my brother and say wedding anniversary", "massive_id": "16103", "scenario": "email"}
+{"input": "turn off the sound", "massive_id": "3112", "scenario": "audio"}
+{"input": "what is the weather like right now", "massive_id": "430", "scenario": "weather"}
+{"input": "what is happening after one and before three p. m.", "massive_id": "6909", "scenario": "calendar"}
+{"input": "from now on mute", "massive_id": "2206", "scenario": "audio"}
+{"input": "what age is britney spears", "massive_id": "13022", "scenario": "qa"}
+{"input": "there's a good band playing tonight at nine at jazz bar i want to go", "massive_id": "6820", "scenario": "calendar"}
+{"input": "could you tell me about the alerts i have set", "massive_id": "4294", "scenario": "alarm"}
+{"input": "the following question asks you to analyze teacher goals and actions intended", "massive_id": "13316", "scenario": "qa"}
+{"input": "is angeline having a new movie this year", "massive_id": "14419", "scenario": "qa"}
+{"input": "set repeating reminder for every sunday", "massive_id": "8900", "scenario": "calendar"}
+{"input": "what can i substitute butter with", "massive_id": "9956", "scenario": "cooking"}
+{"input": "can you erase the haircut i have scheduled for friday", "massive_id": "8001", "scenario": "calendar"}
+{"input": "is jackie chan married", "massive_id": "14081", "scenario": "qa"}
+{"input": "ten am", "massive_id": "7163", "scenario": "calendar"}
+{"input": "tvs stock price", "massive_id": "14003", "scenario": "qa"}
+{"input": "olly can you remind me about the gym class in two hours", "massive_id": "6811", "scenario": "calendar"}
+{"input": "mark on my calendar", "massive_id": "8891", "scenario": "calendar"}
+{"input": "mark all remaining calendar events for today as cleared", "massive_id": "9037", "scenario": "calendar"}
+{"input": "hi send i love you message to my wife", "massive_id": "16792", "scenario": "email"}
+{"input": "will it rain on august fifteenth", "massive_id": "3899", "scenario": "weather"}
+{"input": "what do i have scheduled for tomorrow i need to cancel", "massive_id": "7255", "scenario": "calendar"}
+{"input": "set reminder to pick up kids on weekdays at three p. m.", "massive_id": "6938", "scenario": "calendar"}
+{"input": "tell me if i have any unread new emails", "massive_id": "16609", "scenario": "email"}
+{"input": "cut off noise", "massive_id": "4855", "scenario": "audio"}
+{"input": "will the weather be bad on sunday", "massive_id": "1008", "scenario": "weather"}
+{"input": "show me the alarms that are set", "massive_id": "3934", "scenario": "alarm"}
+{"input": "tell me when the next alarms are for", "massive_id": "5610", "scenario": "alarm"}
+{"input": "do i have any events going on this weekend", "massive_id": "8383", "scenario": "calendar"}
+{"input": "what time does the dinner party start tonight", "massive_id": "8061", "scenario": "calendar"}
+{"input": "tell me about my alarms", "massive_id": "63", "scenario": "alarm"}
+{"input": "please remove that event", "massive_id": "9074", "scenario": "calendar"}
+{"input": "what are my plans for today", "massive_id": "10625", "scenario": "calendar"}
+{"input": "please stop talking", "massive_id": "4241", "scenario": "audio"}
+{"input": "what days are my alarms set for", "massive_id": "5007", "scenario": "alarm"}
+{"input": "cancel my seven am alarm", "massive_id": "59", "scenario": "alarm"}
+{"input": "need information about events before shift ends", "massive_id": "9140", "scenario": "calendar"}
+{"input": "shut up", "massive_id": "1443", "scenario": "audio"}
+{"input": "remind me at the fifteenth of every month", "massive_id": "8630", "scenario": "calendar"}
+{"input": "create an email to aran", "massive_id": "16143", "scenario": "email"}
+{"input": "please set dinner plans at seven p. m. for every friday in april", "massive_id": "8437", "scenario": "calendar"}
+{"input": "olly show me some news from b. b. c.", "massive_id": "246", "scenario": "news"}
+{"input": "delete the wedding on the tenth from my calendar", "massive_id": "7131", "scenario": "calendar"}
+{"input": "what is the exchange rate of us dollar today for rupee", "massive_id": "14927", "scenario": "qa"}
+{"input": "hey what time can i catch the nearest train to me", "massive_id": "12923", "scenario": "transport"}
+{"input": "add a five am alarm in place of my nine p. m. alarm", "massive_id": "4878", "scenario": "alarm"}
+{"input": "set the alarm to seven am for work", "massive_id": "7277", "scenario": "alarm"}
+{"input": "how old are kim kardashian's children", "massive_id": "14804", "scenario": "qa"}
+{"input": "could you please give me a summary of the latest news headlines", "massive_id": "2589", "scenario": "news"}
+{"input": "remove what i have to do on the twenty three of march", "massive_id": "8288", "scenario": "calendar"}
+{"input": "set my alarm for eight am", "massive_id": "3976", "scenario": "alarm"}
+{"input": "today is john's birthday", "massive_id": "7248", "scenario": "calendar"}
+{"input": "any emails", "massive_id": "16751", "scenario": "email"}
+{"input": "show me the list of alarms", "massive_id": "3965", "scenario": "alarm"}
+{"input": "what is the date for the event scheduled on the twentieth of february", "massive_id": "8601", "scenario": "calendar"}
+{"input": "i have a meeting with al on march twenty first at ten", "massive_id": "8697", "scenario": "calendar"}
+{"input": "olly hit me up with some exciting events in the bay area", "massive_id": "11845", "scenario": "recommendation"}
+{"input": "what is the definition of pda", "massive_id": "13387", "scenario": "qa"}
+{"input": "tell me every day to take green tea at four p. m.", "massive_id": "7521", "scenario": "calendar"}
+{"input": "check calendar", "massive_id": "8793", "scenario": "calendar"}
+{"input": "i want a meeting till three o'clock", "massive_id": "7549", "scenario": "calendar"}
+{"input": "what is julia roberts natural hair color", "massive_id": "14852", "scenario": "qa"}
+{"input": "what is the meeting schedule", "massive_id": "8611", "scenario": "calendar"}
+{"input": "when is my dentist appointment", "massive_id": "7813", "scenario": "calendar"}
+{"input": "schedule a one hour appointment for saturday", "massive_id": "7293", "scenario": "calendar"}
+{"input": "please mute for five minutes", "massive_id": "6166", "scenario": "audio"}
+{"input": "please complaint that my mobile is in the service center for too long", "massive_id": "15694", "scenario": "social"}
+{"input": "set a notification for eleven march that an interview is scheduled with mr. rodriguez", "massive_id": "6921", "scenario": "calendar"}
+{"input": "please make a complaint to levis", "massive_id": "15396", "scenario": "social"}
+{"input": "what's the latest news from xinhua", "massive_id": "3603", "scenario": "news"}
+{"input": "tell me the weather in utah", "massive_id": "4864", "scenario": "weather"}
+{"input": "please delete my morning alarm", "massive_id": "918", "scenario": "alarm"}
+{"input": "erase the lawn care appointment next month", "massive_id": "6904", "scenario": "calendar"}
+{"input": "what is the definition of the word perpetual", "massive_id": "13288", "scenario": "qa"}
+{"input": "what alarms are set in the house", "massive_id": "5505", "scenario": "alarm"}
+{"input": "show me the reminders", "massive_id": "7425", "scenario": "calendar"}
+{"input": "hey siri start an email to coworker", "massive_id": "16028", "scenario": "email"}
+{"input": "what's happening in the world today", "massive_id": "1271", "scenario": "news"}
+{"input": "turn on silent mode until my alarm goes off", "massive_id": "3580", "scenario": "audio"}
+{"input": "olly pause for ten seconds", "massive_id": "6", "scenario": "audio"}
+{"input": "what time does the meeting start", "massive_id": "8215", "scenario": "calendar"}
+{"input": "what's on tomorrow night", "massive_id": "7988", "scenario": "calendar"}
+{"input": "give me the news update from b. b. c.", "massive_id": "771", "scenario": "news"}
+{"input": "what reminders do i have today", "massive_id": "8734", "scenario": "calendar"}
+{"input": "do i have any thing going on at five", "massive_id": "7952", "scenario": "calendar"}
+{"input": "remove the party event from the calendar", "massive_id": "9176", "scenario": "calendar"}
+{"input": "how long will it take to finish cooking my meal", "massive_id": "10230", "scenario": "cooking"}
+{"input": "add to my calendar mom's fashion dinner for may fifth", "massive_id": "7548", "scenario": "calendar"}
+{"input": "do i have any reminders on my list", "massive_id": "8800", "scenario": "calendar"}
+{"input": "what is the plan today", "massive_id": "7570", "scenario": "calendar"}
+{"input": "remind me tomorrow morning of my schedules for tuesday", "massive_id": "7490", "scenario": "calendar"}
+{"input": "are there any new emails received after four o'clock today", "massive_id": "17075", "scenario": "email"}
+{"input": "set an alarm for next tuesdays meeting", "massive_id": "8884", "scenario": "alarm"}
+{"input": "please set the alarm for eight p. m. wednesday evening", "massive_id": "3384", "scenario": "alarm"}
+{"input": "ok google i need to hear sound on my speakers", "massive_id": "4703", "scenario": "audio"}
+{"input": "i need next week's lunch put on the calendar", "massive_id": "8251", "scenario": "calendar"}
+{"input": "what is trending in tech today", "massive_id": "1900", "scenario": "news"}
+{"input": "turn off all alarms", "massive_id": "4922", "scenario": "alarm"}
+{"input": "do i have any appointments this week", "massive_id": "8923", "scenario": "calendar"}
+{"input": "make an order for noodles one pack make it as takeaway order", "massive_id": "2338", "scenario": "takeaway"}
+{"input": "send ashmit his latest tech topics available", "massive_id": "15993", "scenario": "email"}
+{"input": "remind me to pay my bills at the start of every month", "massive_id": "8538", "scenario": "calendar"}
+{"input": "turn off media volume", "massive_id": "4903", "scenario": "audio"}
+{"input": "look up bill information", "massive_id": "16252", "scenario": "email"}
+{"input": "delete the christmas party at the church next wednesday", "massive_id": "8554", "scenario": "calendar"}
+{"input": "remind me later", "massive_id": "7085", "scenario": "calendar"}
+{"input": "cancel everything on my calendar", "massive_id": "7080", "scenario": "calendar"}
+{"input": "buddy adding event in your calendar", "massive_id": "7583", "scenario": "calendar"}
+{"input": "can you set a reminder for me to go to my kid's basketball practice every friday night", "massive_id": "8362", "scenario": "calendar"}
+{"input": "in the calendar put that we are having dinner with frank at eight p. m. on the ninth of august", "massive_id": "7351", "scenario": "calendar"}
+{"input": "remind me please", "massive_id": "8541", "scenario": "calendar"}
+{"input": "i need an event three days from now scheduled with amy", "massive_id": "7874", "scenario": "calendar"}
+{"input": "speak loudly", "massive_id": "3590", "scenario": "audio"}
+{"input": "do i have any new entries in my inbox", "massive_id": "17099", "scenario": "email"}
+{"input": "remove everything from the calendar", "massive_id": "8333", "scenario": "calendar"}
+{"input": "please pause yourself", "massive_id": "1087", "scenario": "audio"}
+{"input": "can i dry my clothes on the line", "massive_id": "5700", "scenario": "weather"}
+{"input": "show pending reminders", "massive_id": "8795", "scenario": "calendar"}
+{"input": "what's the traffic this morning", "massive_id": "12700", "scenario": "transport"}
+{"input": "send reply to joe", "massive_id": "16691", "scenario": "email"}
+{"input": "new message to newmail at gmail dot com", "massive_id": "16459", "scenario": "email"}
+{"input": "remind me about the march sixteen meeting", "massive_id": "8185", "scenario": "calendar"}
+{"input": "i'd like news on donald trump", "massive_id": "5865", "scenario": "news"}
+{"input": "turn off my alarms", "massive_id": "3537", "scenario": "alarm"}
+{"input": "hey please provide information about events by the end of the day", "massive_id": "9139", "scenario": "calendar"}
+{"input": "volume control", "massive_id": "6032", "scenario": "audio"}
+{"input": "where do the rocky mountains start", "massive_id": "15038", "scenario": "qa"}
+{"input": "who is coming to the meeting tomorrow at ten am", "massive_id": "7504", "scenario": "calendar"}
+{"input": "get me the weather forecast of beijing", "massive_id": "1105", "scenario": "weather"}
+{"input": "is there any current news on the presidential election", "massive_id": "5185", "scenario": "news"}
+{"input": "please set my alarm clock for eight am", "massive_id": "4095", "scenario": "alarm"}
+{"input": "remind me on fifth april there is a meeting with boss", "massive_id": "9013", "scenario": "calendar"}
+{"input": "please check for new emails", "massive_id": "15763", "scenario": "email"}
+{"input": "find me a description of morel mushrooms", "massive_id": "13811", "scenario": "qa"}
+{"input": "what are the reminder i had set for tomorrow", "massive_id": "7022", "scenario": "calendar"}
+{"input": "send an email to mom subject weather body what is the weather like there this week", "massive_id": "15861", "scenario": "email"}
+{"input": "please mute the volume control", "massive_id": "3893", "scenario": "audio"}
+{"input": "is there any alarm active", "massive_id": "5866", "scenario": "alarm"}
+{"input": "google i need to answer that last email", "massive_id": "16590", "scenario": "email"}
+{"input": "time time is the holiday party at the office", "massive_id": "8550", "scenario": "calendar"}
+{"input": "what is the factorial of ten", "massive_id": "13122", "scenario": "qa"}
+{"input": "we don't expect rain tomorrow right", "massive_id": "3616", "scenario": "weather"}
+{"input": "add lee's birthday to the calendar on twenty two june", "massive_id": "9063", "scenario": "calendar"}
+{"input": "hey siri make sure my calendar is completely clear tomorrow", "massive_id": "8372", "scenario": "calendar"}
+{"input": "what's on for this week", "massive_id": "7538", "scenario": "calendar"}
+{"input": "what on my calendar", "massive_id": "7393", "scenario": "calendar"}
+{"input": "write a tweet to this company", "massive_id": "15743", "scenario": "social"}
+{"input": "let me know when it is ten", "massive_id": "3445", "scenario": "alarm"}
+{"input": "what does this word mean", "massive_id": "13351", "scenario": "qa"}
+{"input": "send tweet to at bobburgers they screwed up my order and i had to wait an extra hour", "massive_id": "15372", "scenario": "social"}
+{"input": "what is the fastest route to my grandmother's house", "massive_id": "12239", "scenario": "transport"}
+{"input": "please wake me up at seven thirty am", "massive_id": "5172", "scenario": "alarm"}
+{"input": "unset all alarm which is set", "massive_id": "5675", "scenario": "alarm"}
+{"input": "set the default audio setting", "massive_id": "5812", "scenario": "audio"}
+{"input": "what alarms do i have scheduled for tomorrow", "massive_id": "1338", "scenario": "alarm"}
+{"input": "i need to set reminder on fifteenth march", "massive_id": "8280", "scenario": "calendar"}
+{"input": "what day will it be sunny", "massive_id": "4435", "scenario": "weather"}
+{"input": "what does regal mean", "massive_id": "14636", "scenario": "qa"}
+{"input": "what is burmuda triangle", "massive_id": "14077", "scenario": "qa"}
+{"input": "set reminder for tomorrow at two p. m.", "massive_id": "8591", "scenario": "calendar"}
+{"input": "change alarm setting", "massive_id": "3436", "scenario": "alarm"}
+{"input": "can you speak louder", "massive_id": "5726", "scenario": "audio"}
+{"input": "is it raining later today", "massive_id": "4250", "scenario": "weather"}
+{"input": "look up a lamp", "massive_id": "15091", "scenario": "qa"}
+{"input": "cancel my alarm for tomorrow morning", "massive_id": "4711", "scenario": "alarm"}
+{"input": "remind me when a contact calls", "massive_id": "7574", "scenario": "calendar"}
+{"input": "do i have any appointments", "massive_id": "7316", "scenario": "calendar"}
+{"input": "when last did i receive a new email", "massive_id": "16664", "scenario": "email"}
+{"input": "my alarms", "massive_id": "863", "scenario": "alarm"}
+{"input": "tell me about my upcoming events", "massive_id": "8467", "scenario": "calendar"}
+{"input": "please hold for the next hour", "massive_id": "3110", "scenario": "audio"}
+{"input": "tweet a complaint to old navy website", "massive_id": "15436", "scenario": "social"}
+{"input": "it's pleasant today", "massive_id": "2039", "scenario": "weather"}
+{"input": "alert me at three p. m. to go to the concert", "massive_id": "235", "scenario": "alarm"}
+{"input": "how me all my pending reminders", "massive_id": "6966", "scenario": "calendar"}
+{"input": "olly get rid of my current alarms", "massive_id": "4018", "scenario": "alarm"}
+{"input": "send a tweet to dominoes about bad delivery", "massive_id": "15541", "scenario": "social"}
+{"input": "if my package shows that it is for delivery tomorrow can you set up an alarm one hour after thank you", "massive_id": "3157", "scenario": "alarm"}
+{"input": "who do i have a meeting with on january nineteenth in the afternoon", "massive_id": "8823", "scenario": "calendar"}
+{"input": "what time am i supposed to pick up john again", "massive_id": "8227", "scenario": "calendar"}
+{"input": "remove calendar events for this week", "massive_id": "6754", "scenario": "calendar"}
+{"input": "olly please check my email for me", "massive_id": "16006", "scenario": "email"}
+{"input": "calculate the travel time if i go to orlando by train", "massive_id": "12928", "scenario": "transport"}
+{"input": "olly remove stand-up on friday at ten am", "massive_id": "6717", "scenario": "calendar"}
+{"input": "save event for five p. m. to six p. m. on march eighteenth", "massive_id": "8300", "scenario": "calendar"}
+{"input": "could you speak up", "massive_id": "1373", "scenario": "audio"}
+{"input": "i need to know current weather in new york city", "massive_id": "2341", "scenario": "weather"}
+{"input": "what time am i meeting my dentist on friday", "massive_id": "6840", "scenario": "calendar"}
+{"input": "look up the number of people living in miami florida", "massive_id": "15094", "scenario": "qa"}
+{"input": "remove all the events from calendar", "massive_id": "8472", "scenario": "calendar"}
+{"input": "remind me to take my medicine every day at seven p. m. for the next two weeks", "massive_id": "8617", "scenario": "calendar"}
+{"input": "how many people are attending my next meeting", "massive_id": "8042", "scenario": "calendar"}
+{"input": "put alarm for this meeting", "massive_id": "8931", "scenario": "alarm"}
+{"input": "please post happy birthday u. s. a. on facebook", "massive_id": "15340", "scenario": "social"}
+{"input": "tell me about oldest reminder", "massive_id": "6748", "scenario": "calendar"}
+{"input": "remove twenty fourth march meeting from schedule", "massive_id": "8871", "scenario": "calendar"}
+{"input": "what is the exchange rate between the dollar and the yen", "massive_id": "13860", "scenario": "qa"}
+{"input": "political news", "massive_id": "4100", "scenario": "news"}
+{"input": "just to confirm you set the alarm to go off at eight hundred", "massive_id": "4099", "scenario": "alarm"}
+{"input": "which was longest buildings in the world", "massive_id": "13100", "scenario": "qa"}
+{"input": "what's the news for six hundred and forty five am today", "massive_id": "8425", "scenario": "calendar"}
+{"input": "book a ticket for today in irctc site for the stored information", "massive_id": "12855", "scenario": "transport"}
+{"input": "get rid of my current alarms", "massive_id": "4017", "scenario": "alarm"}
+{"input": "do i have any meetings tomorrow at nine p. m.", "massive_id": "6841", "scenario": "calendar"}
+{"input": "i'd like to know more about the scheduled event", "massive_id": "8790", "scenario": "calendar"}
+{"input": "check my calendar for today", "massive_id": "8711", "scenario": "calendar"}
+{"input": "open meeting time", "massive_id": "8958", "scenario": "calendar"}
+{"input": "when is my husband's birthday this year", "massive_id": "8052", "scenario": "calendar"}
+{"input": "remind me to check morning news update", "massive_id": "3333", "scenario": "news"}
+{"input": "olly i want to go to the outdoor movie screening this weekend remind me", "massive_id": "6823", "scenario": "calendar"}
+{"input": "will it be nice at the beach on friday", "massive_id": "3547", "scenario": "weather"}
+{"input": "delete all", "massive_id": "7837", "scenario": "calendar"}
+{"input": "olly do i need to bring a coat today", "massive_id": "5248", "scenario": "weather"}
+{"input": "what's the news in politics on c. n. n.", "massive_id": "2745", "scenario": "news"}
+{"input": "list out my upcoming events", "massive_id": "7672", "scenario": "calendar"}
+{"input": "set alarm of every tuesday of march month morning eight am", "massive_id": "1720", "scenario": "alarm"}
+{"input": "clear haircut today", "massive_id": "7890", "scenario": "calendar"}
+{"input": "what to i have on the schedule tomorrow morning", "massive_id": "7866", "scenario": "calendar"}
+{"input": "turn off the bass from the audio", "massive_id": "1050", "scenario": "audio"}
+{"input": "remove this event from my calendar", "massive_id": "7987", "scenario": "calendar"}
+{"input": "silent mode", "massive_id": "2581", "scenario": "audio"}
+{"input": "cancel event", "massive_id": "6971", "scenario": "calendar"}
+{"input": "remove dinner with mike from my calendar", "massive_id": "7911", "scenario": "calendar"}
+{"input": "mark april twenty as my brother's birthday", "massive_id": "7654", "scenario": "calendar"}
+{"input": "is there any program for tomorrow evening", "massive_id": "6925", "scenario": "calendar"}
+{"input": "save this email in contact", "massive_id": "15986", "scenario": "email"}
+{"input": "get me up at eight am", "massive_id": "3761", "scenario": "alarm"}
+{"input": "i need an alarm for sunday at eight am can you please set one for me", "massive_id": "3313", "scenario": "alarm"}
+{"input": "do you have the train times for beaumont tx", "massive_id": "12623", "scenario": "transport"}
+{"input": "do i have any alarms set", "massive_id": "1645", "scenario": "alarm"}
+{"input": "show me my meetings this friday", "massive_id": "6801", "scenario": "calendar"}
+{"input": "does restaurant have takeaway", "massive_id": "4828", "scenario": "takeaway"}
+{"input": "add event for date and time with these people", "massive_id": "8702", "scenario": "calendar"}
+{"input": "find out more about the annual tea party", "massive_id": "7692", "scenario": "calendar"}
+{"input": "do i have alarms set before six in the morning", "massive_id": "5973", "scenario": "alarm"}
+{"input": "for the week of the twentieth delete all tutoring events", "massive_id": "9046", "scenario": "calendar"}
+{"input": "i need to set up a recurring event in my calendar please", "massive_id": "7037", "scenario": "calendar"}
+{"input": "add event book club debbie's house wednesday night", "massive_id": "7929", "scenario": "calendar"}
+{"input": "delete the shopping trip i have scheduled march twenty third", "massive_id": "8771", "scenario": "calendar"}
+{"input": "do i have an alarm set for morning flight", "massive_id": "236", "scenario": "alarm"}
+{"input": "can you add this event with karl", "massive_id": "6870", "scenario": "calendar"}
+{"input": "what do i have going on next week", "massive_id": "7201", "scenario": "calendar"}
+{"input": "when did prince die", "massive_id": "14106", "scenario": "qa"}
+{"input": "delete new year's eve from the calendar", "massive_id": "7018", "scenario": "calendar"}
+{"input": "what is scheduled on my calendar today", "massive_id": "8469", "scenario": "calendar"}
+{"input": "post this to my facebook l. o. l.", "massive_id": "15271", "scenario": "social"}
+{"input": "fast", "massive_id": "1300", "scenario": "audio"}
+{"input": "fine", "massive_id": "8908", "scenario": "calendar"}
+{"input": "describe scheduled events", "massive_id": "7784", "scenario": "calendar"}
+{"input": "check if any alarm is there after five am", "massive_id": "5120", "scenario": "alarm"}
+{"input": "will it be rainy tomorrow", "massive_id": "344", "scenario": "weather"}
+{"input": "who was in the beatles", "massive_id": "13519", "scenario": "qa"}
+{"input": "can you recommend a cheap restaurant in this area", "massive_id": "11945", "scenario": "recommendation"}
+{"input": "what's on my schedule next week", "massive_id": "7009", "scenario": "calendar"}
+{"input": "what's my next scheduled alarm", "massive_id": "4529", "scenario": "alarm"}
+{"input": "does my calendar say i'm free on april one two thousand and seventeen", "massive_id": "8723", "scenario": "calendar"}
+{"input": "remind me every friday to go to my son's basketball game", "massive_id": "8393", "scenario": "calendar"}
+{"input": "calendar invite for breakfast with sarah at eight am", "massive_id": "7138", "scenario": "calendar"}
+{"input": "pull up the news", "massive_id": "3327", "scenario": "news"}
+{"input": "clear all events for this month", "massive_id": "7307", "scenario": "calendar"}
+{"input": "what is the time of the morning train headed to chicago", "massive_id": "12531", "scenario": "transport"}
+{"input": "erase all my event in my calendar", "massive_id": "7748", "scenario": "calendar"}
+{"input": "iphone seven description", "massive_id": "14981", "scenario": "qa"}
+{"input": "i can barely hear you olly", "massive_id": "260", "scenario": "audio"}
+{"input": "lets get a taxi", "massive_id": "12298", "scenario": "transport"}
+{"input": "reply to new email from joe", "massive_id": "16690", "scenario": "email"}
+{"input": "i cant hear a thing", "massive_id": "1882", "scenario": "audio"}
+{"input": "give a pleasant sound", "massive_id": "1174", "scenario": "audio"}
+{"input": "details", "massive_id": "8899", "scenario": "calendar"}
+{"input": "google train tickets to washington d. c.", "massive_id": "12233", "scenario": "transport"}
+{"input": "how tall are giraffes", "massive_id": "13239", "scenario": "qa"}
+{"input": "please turn off the alarm", "massive_id": "3465", "scenario": "alarm"}
+{"input": "what is i. b. m. stock at", "massive_id": "15134", "scenario": "qa"}
+{"input": "show me my calendar event this friday afternoon", "massive_id": "6806", "scenario": "calendar"}
+{"input": "sound off", "massive_id": "954", "scenario": "audio"}
+{"input": "how long is the nile river", "massive_id": "13217", "scenario": "qa"}
+{"input": "olly alert me at three p. m. to go to the concert", "massive_id": "234", "scenario": "alarm"}
+{"input": "set this date to repeat reminder", "massive_id": "9192", "scenario": "calendar"}
+{"input": "please set an alarm for me", "massive_id": "3765", "scenario": "alarm"}
+{"input": "what does my morning look like tomorrow", "massive_id": "7867", "scenario": "calendar"}
+{"input": "add all the event of march happening in rccg to my calendar", "massive_id": "7348", "scenario": "calendar"}
+{"input": "please reply to my most recent email", "massive_id": "15835", "scenario": "email"}
+{"input": "set an office meeting reminder for the next three days", "massive_id": "9021", "scenario": "calendar"}
+{"input": "i need to add this new contact for sam smith ssmith at yahoo dot com", "massive_id": "15919", "scenario": "email"}
+{"input": "tell me about the meetings over a period of time", "massive_id": "9120", "scenario": "calendar"}
+{"input": "set an alarm for five hundred and thirty", "massive_id": "2719", "scenario": "alarm"}
+{"input": "clean up my schedule", "massive_id": "7702", "scenario": "calendar"}
+{"input": "what events are going on next week", "massive_id": "7599", "scenario": "calendar"}
+{"input": "solve the calculation", "massive_id": "13198", "scenario": "qa"}
+{"input": "siri cancel all soccer practice alarms", "massive_id": "5102", "scenario": "alarm"}
+{"input": "alarm set eight am", "massive_id": "885", "scenario": "alarm"}
+{"input": "call mom", "massive_id": "10137", "scenario": "email"}
+{"input": "what day is this event scheduled for", "massive_id": "7937", "scenario": "calendar"}
+{"input": "wipe my calendar clean", "massive_id": "8546", "scenario": "calendar"}
+{"input": "please tell me if there will be sun with no clouds on friday of this week", "massive_id": "1729", "scenario": "weather"}
+{"input": "newly launched four wheelers", "massive_id": "5799", "scenario": "news"}
+{"input": "i will no longer be joining mom for lunch tomorrow", "massive_id": "7391", "scenario": "calendar"}
+{"input": "what can i cook with broccoli and chicken", "massive_id": "9934", "scenario": "cooking"}
+{"input": "read me the news for the day", "massive_id": "5561", "scenario": "news"}
+{"input": "tell me the date of inauguration of my friend sams business", "massive_id": "7223", "scenario": "calendar"}
+{"input": "tell me what is on the schedule for july seventh", "massive_id": "8773", "scenario": "calendar"}
+{"input": "check calendar for events", "massive_id": "8708", "scenario": "calendar"}
+{"input": "i have practice at wrigley tomorrow at six", "massive_id": "7860", "scenario": "calendar"}
+{"input": "can to please clear my calendar of all events", "massive_id": "7764", "scenario": "calendar"}
+{"input": "calendar event send invite bill malinda", "massive_id": "7918", "scenario": "calendar"}
+{"input": "add this new email", "massive_id": "15985", "scenario": "email"}
+{"input": "how big is the stashable cinch bag and what does it look like", "massive_id": "14910", "scenario": "qa"}
+{"input": "what next", "massive_id": "7394", "scenario": "calendar"}
+{"input": "is it going to warm up soon", "massive_id": "2680", "scenario": "weather"}
+{"input": "i would like this alarm permanently removed", "massive_id": "3063", "scenario": "alarm"}
+{"input": "in march what meetings are available", "massive_id": "7375", "scenario": "calendar"}
+{"input": "i want to slow down my speaker", "massive_id": "1353", "scenario": "audio"}
+{"input": "what baseball games are scheduled for this week in tulsa", "massive_id": "11613", "scenario": "recommendation"}
+{"input": "show newest emails", "massive_id": "17072", "scenario": "email"}
+{"input": "create a new event on my calendar", "massive_id": "8523", "scenario": "calendar"}
+{"input": "read information about calendar event on march nineteenth at two p. m.", "massive_id": "8382", "scenario": "calendar"}
+{"input": "are there any pending appointments this morning", "massive_id": "8384", "scenario": "calendar"}
+{"input": "what's the current temperature", "massive_id": "3105", "scenario": "weather"}
+{"input": "please scan my social media and tell me what's happening", "massive_id": "15274", "scenario": "social"}
+{"input": "what should i make for dinner", "massive_id": "10061", "scenario": "cooking"}
+{"input": "wake me at seven am", "massive_id": "5622", "scenario": "alarm"}
+{"input": "could you please set an alarm at six am", "massive_id": "3987", "scenario": "alarm"}
+{"input": "emails", "massive_id": "6510", "scenario": "email"}
+{"input": "you're too loud", "massive_id": "259", "scenario": "audio"}
+{"input": "set alarm for eight am", "massive_id": "884", "scenario": "alarm"}
+{"input": "what time have you set the alarm", "massive_id": "4121", "scenario": "alarm"}
+{"input": "ten day forecast for baltimore", "massive_id": "4916", "scenario": "weather"}
+{"input": "please add an appointment at nine am wednesday at doctor greens office", "massive_id": "8487", "scenario": "calendar"}
+{"input": "locate the email to giant eagle and put it into my contact list", "massive_id": "16694", "scenario": "email"}
+{"input": "there are many important event in this month note down that", "massive_id": "7205", "scenario": "calendar"}
+{"input": "remind my friend to get the assignment tomorrow", "massive_id": "5945", "scenario": "calendar"}
+{"input": "tell me who send the email about the boss yesterday", "massive_id": "16288", "scenario": "email"}
+{"input": "bring up my agenda", "massive_id": "7265", "scenario": "calendar"}
+{"input": "has mom sent me any emails", "massive_id": "16540", "scenario": "email"}
+{"input": "what are the upcoming concerts in dallas", "massive_id": "7946", "scenario": "calendar"}
+{"input": "set up an event recurring throughout the month", "massive_id": "8423", "scenario": "calendar"}
+{"input": "send thank you so much mom to mom", "massive_id": "16126", "scenario": "email"}
+{"input": "what's going on", "massive_id": "12056", "scenario": "recommendation"}
+{"input": "stop", "massive_id": "5", "scenario": "audio"}
+{"input": "what is the dollar against the pound", "massive_id": "14422", "scenario": "qa"}
+{"input": "speak as loud as you can", "massive_id": "1714", "scenario": "audio"}
+{"input": "do i have a date friday", "massive_id": "8072", "scenario": "calendar"}
+{"input": "do i need to wear a coat tomorrow when i leave for work", "massive_id": "4210", "scenario": "weather"}
+{"input": "are trains on schedule at ten", "massive_id": "12572", "scenario": "transport"}
+{"input": "how many inches are in a foot", "massive_id": "13824", "scenario": "qa"}
+{"input": "remove that event from my calendar", "massive_id": "7760", "scenario": "calendar"}
+{"input": "take out event from calendar", "massive_id": "7869", "scenario": "calendar"}
+{"input": "when is my lunch break", "massive_id": "7591", "scenario": "calendar"}
+{"input": "show me timetables for trains going from prague to brno", "massive_id": "12770", "scenario": "transport"}
+{"input": "remind", "massive_id": "9156", "scenario": "calendar"}
+{"input": "meetings from twenty to twenty five june", "massive_id": "9019", "scenario": "calendar"}
+{"input": "is wyatt's birthday party at ten p. m.", "massive_id": "7745", "scenario": "calendar"}
+{"input": "ok google tweet the service at moe's diner is terrible", "massive_id": "15632", "scenario": "social"}
+{"input": "confirm the alarm time", "massive_id": "507", "scenario": "alarm"}
+{"input": "is there going to be fog in the morning", "massive_id": "3355", "scenario": "weather"}
+{"input": "send a copy of the bills to mecky by email", "massive_id": "15876", "scenario": "email"}
+{"input": "what's the scoop", "massive_id": "2522", "scenario": "news"}
+{"input": "wake me up at four am", "massive_id": "2276", "scenario": "alarm"}
+{"input": "send email to joanne at a. o. l. dot com and add as new contact", "massive_id": "16246", "scenario": "email"}
+{"input": "set a reminder alarm for my five p. m. meeting please", "massive_id": "7083", "scenario": "alarm"}
+{"input": "what time is my appointment tomorrow", "massive_id": "8154", "scenario": "calendar"}
+{"input": "look for a taxi to go home", "massive_id": "12232", "scenario": "transport"}
+{"input": "tell bob smith", "massive_id": "16322", "scenario": "email"}
+{"input": "please clear my calendar of all events", "massive_id": "9105", "scenario": "calendar"}
+{"input": "hey cancel all my other meetings and calls for second march as it is jim's birthday tag it as an event in your calendar", "massive_id": "7711", "scenario": "calendar"}
+{"input": "i wish to know the weather in san fransico", "massive_id": "334", "scenario": "weather"}
+{"input": "please tell me what the world news headlines are", "massive_id": "2239", "scenario": "news"}
+{"input": "tell me my schedule for later this afternoon", "massive_id": "8762", "scenario": "calendar"}
+{"input": "set an event for friday", "massive_id": "6774", "scenario": "calendar"}
+{"input": "can you describe a credit card", "massive_id": "13777", "scenario": "qa"}
+{"input": "i have a flight to take on the fifteenth", "massive_id": "7729", "scenario": "calendar"}
+{"input": "don't make any sounds", "massive_id": "5550", "scenario": "audio"}
+{"input": "stop wake up calls for this week", "massive_id": "839", "scenario": "alarm"}
+{"input": "any new facebook posts from amy", "massive_id": "15283", "scenario": "social"}
+{"input": "can you remind me about the gym class in two hours", "massive_id": "6810", "scenario": "calendar"}
+{"input": "when was the last meeting", "massive_id": "8930", "scenario": "calendar"}
+{"input": "please tell me about upcoming alarms", "massive_id": "4593", "scenario": "alarm"}
+{"input": "what is on my schedule for nine to eleven am tomorrow", "massive_id": "7868", "scenario": "calendar"}
+{"input": "when do i have that test", "massive_id": "8088", "scenario": "calendar"}
+{"input": "i need to go to dundee at five am on sunday by train", "massive_id": "12127", "scenario": "transport"}
+{"input": "please turn the music up", "massive_id": "979", "scenario": "audio"}
+{"input": "i need to mute the speaker", "massive_id": "3792", "scenario": "audio"}
+{"input": "change alarm to start at midnight", "massive_id": "603", "scenario": "alarm"}
+{"input": "could you provide my upcoming events", "massive_id": "7428", "scenario": "calendar"}
+{"input": "how many meetings do i have this week", "massive_id": "6948", "scenario": "calendar"}
+{"input": "it is not going to rain is it", "massive_id": "3612", "scenario": "weather"}
+{"input": "set meeting with joanna on saturday four p. m.", "massive_id": "6789", "scenario": "calendar"}
+{"input": "what is next in my calendar", "massive_id": "7757", "scenario": "calendar"}
+{"input": "has david got back to me yet", "massive_id": "15810", "scenario": "email"}
+{"input": "weather forecast for this week", "massive_id": "2240", "scenario": "weather"}
+{"input": "no no turn it down", "massive_id": "1642", "scenario": "audio"}
+{"input": "can you tell me the exchange rate for canadian currency", "massive_id": "13849", "scenario": "qa"}
+{"input": "what will the weather be like on date", "massive_id": "3707", "scenario": "weather"}
+{"input": "delete all events for tomorrow", "massive_id": "8406", "scenario": "calendar"}
+{"input": "my friend emails me to check", "massive_id": "16113", "scenario": "email"}
+{"input": "how long it's take", "massive_id": "6893", "scenario": "calendar"}
+{"input": "find me a bar in cleveland open until two am", "massive_id": "11865", "scenario": "recommendation"}
+{"input": "silence please", "massive_id": "502", "scenario": "audio"}
+{"input": "how is the traffic situation in houston street", "massive_id": "12168", "scenario": "transport"}
+{"input": "notify me with all events in the next one week", "massive_id": "8934", "scenario": "calendar"}
+{"input": "is it true that susan's birthday is on march first", "massive_id": "8315", "scenario": "calendar"}
+{"input": "get ready for the meeting before the event starts", "massive_id": "8789", "scenario": "calendar"}
+{"input": "mark my calendar as unavailable today", "massive_id": "8103", "scenario": "calendar"}
+{"input": "olly i'll be seeing my therapist every thursday at two p. m.", "massive_id": "7169", "scenario": "calendar"}
+{"input": "remove my scheduled calendar events if you could", "massive_id": "7296", "scenario": "calendar"}
+{"input": "how's the weather in the capital city", "massive_id": "5758", "scenario": "weather"}
+{"input": "please find new from c. n. n.", "massive_id": "1531", "scenario": "news"}
+{"input": "can i get a recap of what is going on with sprint right now", "massive_id": "3755", "scenario": "news"}
+{"input": "ok google delete eric's b. day from the calendar", "massive_id": "8985", "scenario": "calendar"}
+{"input": "is my calendar free for thursday", "massive_id": "6796", "scenario": "calendar"}
+{"input": "set reminder for seven am for the city team meeting", "massive_id": "8159", "scenario": "calendar"}
+{"input": "tell me when it is five p. m.", "massive_id": "4601", "scenario": "alarm"}
+{"input": "create an event in my calendar", "massive_id": "9158", "scenario": "calendar"}
+{"input": "is it thursday tomorrow", "massive_id": "8139", "scenario": "calendar"}
+{"input": "what is the value of the yen right now", "massive_id": "14302", "scenario": "qa"}
+{"input": "tell me ten minutes before meeting", "massive_id": "8195", "scenario": "calendar"}
+{"input": "wake me up at five am", "massive_id": "1913", "scenario": "alarm"}
+{"input": "what are some updates about the stock market", "massive_id": "2997", "scenario": "qa"}
+{"input": "what's next in my schedule", "massive_id": "6750", "scenario": "calendar"}
+{"input": "open my new emails", "massive_id": "16463", "scenario": "email"}
+{"input": "down", "massive_id": "1857", "scenario": "audio"}
+{"input": "remind me to pick up linda at five in the evening on seventh", "massive_id": "6897", "scenario": "calendar"}
+{"input": "define and describe an ultraviolet ray", "massive_id": "13773", "scenario": "qa"}
+{"input": "this is important event please note on my calendar", "massive_id": "7242", "scenario": "calendar"}
+{"input": "show me all the shops that i can find in milan", "massive_id": "11976", "scenario": "recommendation"}
+{"input": "what is the quickest way to grand central", "massive_id": "12840", "scenario": "transport"}
+{"input": "please tell me about the historic facts about india", "massive_id": "14143", "scenario": "qa"}
+{"input": "remind me of my meeting at five p. m.", "massive_id": "8478", "scenario": "calendar"}
+{"input": "are there any alarms set", "massive_id": "5335", "scenario": "alarm"}
+{"input": "please let me know the alarm kept for tuesday's meeting", "massive_id": "5542", "scenario": "alarm"}
+{"input": "make sure i have nothing to do on friday", "massive_id": "8191", "scenario": "calendar"}
+{"input": "create an alarm at four o'clock tomorrow morning", "massive_id": "721", "scenario": "alarm"}
+{"input": "turn my audio higher", "massive_id": "5392", "scenario": "audio"}
+{"input": "fix alarm", "massive_id": "5292", "scenario": "alarm"}
+{"input": "check my agenda for today", "massive_id": "8712", "scenario": "calendar"}
+{"input": "write me a tweet about how horrible their management is", "massive_id": "15534", "scenario": "social"}
+{"input": "turn down the noise", "massive_id": "6031", "scenario": "audio"}
+{"input": "delete next calendar event", "massive_id": "8108", "scenario": "calendar"}
+{"input": "cancel the meeting next week thursday at two p. m.", "massive_id": "6882", "scenario": "calendar"}
+{"input": "olly what movie are playing near me", "massive_id": "11670", "scenario": "recommendation"}
+{"input": "take away all events", "massive_id": "8728", "scenario": "calendar"}
+{"input": "are there any m. m. a. events coming to golden one center", "massive_id": "8511", "scenario": "calendar"}
+{"input": "go to email and send message to", "massive_id": "15833", "scenario": "email"}
+{"input": "please mute the television for one hour", "massive_id": "5717", "scenario": "audio"}
+{"input": "erase my current events from calendar", "massive_id": "7995", "scenario": "calendar"}
+{"input": "does this restaurant only do carry-out", "massive_id": "4670", "scenario": "takeaway"}
+{"input": "i need to remember to get to the shops before they close", "massive_id": "6818", "scenario": "calendar"}
+{"input": "can you empty my calendar", "massive_id": "8283", "scenario": "calendar"}
+{"input": "i don't want to attend the dinner on march first any more so could you remove it from my agenda", "massive_id": "7145", "scenario": "calendar"}
+{"input": "how is my schedule for the day", "massive_id": "6470", "scenario": "calendar"}
+{"input": "has the university of greenwich emailed me", "massive_id": "15770", "scenario": "email"}
+{"input": "how many meetings do i have today from nine to five p. m.", "massive_id": "7590", "scenario": "calendar"}
+{"input": "mark my budget meeting down for every friday at two", "massive_id": "8353", "scenario": "calendar"}
+{"input": "email james about the softball game james we need to get some refreshments before heading over", "massive_id": "15804", "scenario": "email"}
+{"input": "set music system to mute", "massive_id": "5718", "scenario": "audio"}
+{"input": "should i wear gloves tonight", "massive_id": "6048", "scenario": "weather"}
+{"input": "what are the upcoming events", "massive_id": "8838", "scenario": "calendar"}
+{"input": "let's just skip appointment at time", "massive_id": "8233", "scenario": "calendar"}
+{"input": "should i take an umbrella with me tonight", "massive_id": "4209", "scenario": "weather"}
+{"input": "please put me your input to know my schedule", "massive_id": "8922", "scenario": "calendar"}
+{"input": "thirteen minutes from now remind me to drive to the park", "massive_id": "7356", "scenario": "calendar"}
+{"input": "please tell me current events for the day", "massive_id": "1137", "scenario": "calendar"}
+{"input": "what's been happening for the last two months", "massive_id": "7876", "scenario": "news"}
+{"input": "good night", "massive_id": "2004", "scenario": "audio"}
+{"input": "display recent email from john olly", "massive_id": "16076", "scenario": "email"}
+{"input": "delete my dinner tomorrow", "massive_id": "8409", "scenario": "calendar"}
+{"input": "display my schedule for today", "massive_id": "9072", "scenario": "calendar"}
+{"input": "where is place", "massive_id": "12600", "scenario": "qa"}
+{"input": "clear the entire month of may", "massive_id": "7545", "scenario": "calendar"}
+{"input": "delete all appointments for tomorrow", "massive_id": "7544", "scenario": "calendar"}
+{"input": "can you delete the next event", "massive_id": "7500", "scenario": "calendar"}
+{"input": "please remind me to call duker at one p. m. on thursday", "massive_id": "7827", "scenario": "calendar"}
+{"input": "please tell me when is the marriage of mr. jim", "massive_id": "8797", "scenario": "calendar"}
+{"input": "set alarm for sixth of june two thousand seventeen at five am", "massive_id": "3243", "scenario": "alarm"}
+{"input": "what's going on between three hundred and thirty and four", "massive_id": "7951", "scenario": "calendar"}
+{"input": "all new email messages", "massive_id": "16416", "scenario": "email"}
+{"input": "delete alarm", "massive_id": "6162", "scenario": "alarm"}
+{"input": "schedule a two hour empty time block on saturday", "massive_id": "8141", "scenario": "calendar"}
+{"input": "can you speak quieter please", "massive_id": "4397", "scenario": "audio"}
+{"input": "when does my alarm go off", "massive_id": "1862", "scenario": "alarm"}
+{"input": "check for me new emails received from sara", "massive_id": "17087", "scenario": "email"}
+{"input": "turn sound off", "massive_id": "4405", "scenario": "audio"}
+{"input": "what time is my next appointment", "massive_id": "8043", "scenario": "calendar"}
+{"input": "add weekly one p. m. call to calendar", "massive_id": "6743", "scenario": "calendar"}
+{"input": "give me today's calendar events after six p. m.", "massive_id": "8912", "scenario": "calendar"}
+{"input": "give me the address of my hairdresser for the meeting today", "massive_id": "6835", "scenario": "calendar"}
+{"input": "i will attend lily's wedding next week with my boyfriend please add it to my calendar", "massive_id": "6809", "scenario": "calendar"}
+{"input": "will you please put something something at gmail dot com in my contacts", "massive_id": "15943", "scenario": "email"}
+{"input": "olly remove my wake up alarm", "massive_id": "4016", "scenario": "alarm"}
+{"input": "i had a problem with my burger can you tweet bk", "massive_id": "15457", "scenario": "social"}
+{"input": "when is my next event", "massive_id": "7758", "scenario": "calendar"}
+{"input": "is susan's birthday on march one", "massive_id": "8313", "scenario": "calendar"}
+{"input": "give me the information of today's cricket match", "massive_id": "8246", "scenario": "calendar"}
+{"input": "do i have any plans for today", "massive_id": "9174", "scenario": "calendar"}
+{"input": "what meetings are on my calendar today", "massive_id": "7822", "scenario": "calendar"}
+{"input": "remove all the events from the calendar in this month", "massive_id": "8470", "scenario": "calendar"}
+{"input": "on the day project one is due does my daughter have a recital", "massive_id": "7834", "scenario": "calendar"}
+{"input": "make an alarm", "massive_id": "2193", "scenario": "alarm"}
+{"input": "are their any new emails for me today", "massive_id": "16749", "scenario": "email"}
+{"input": "what schedule event do i have for this month", "massive_id": "7371", "scenario": "calendar"}
+{"input": "what is the weather like in miami florida today", "massive_id": "5322", "scenario": "weather"}
+{"input": "alexa please delete all appointments for today", "massive_id": "8105", "scenario": "calendar"}
+{"input": "have i received any mail in the last hour", "massive_id": "16785", "scenario": "email"}
+{"input": "i wish this event to be removed from my calendar", "massive_id": "7430", "scenario": "calendar"}
+{"input": "i don't want sound", "massive_id": "2046", "scenario": "audio"}
+{"input": "do i have a party planned this weekend", "massive_id": "8286", "scenario": "calendar"}
+{"input": "turn the volume off", "massive_id": "3073", "scenario": "audio"}
+{"input": "clean my calendar", "massive_id": "6957", "scenario": "calendar"}
+{"input": "call for take-out", "massive_id": "2480", "scenario": "takeaway"}
+{"input": "can you take off the next event on my calendar", "massive_id": "8637", "scenario": "calendar"}
+{"input": "remind me for making call to all participants", "massive_id": "7385", "scenario": "calendar"}
+{"input": "are there ways to go ahead and clear my calendar for the month", "massive_id": "7766", "scenario": "calendar"}
+{"input": "hey google hey what time can i catch the nearest train to me", "massive_id": "12924", "scenario": "transport"}
+{"input": "new event", "massive_id": "7000", "scenario": "calendar"}
+{"input": "delete meeting", "massive_id": "8677", "scenario": "calendar"}
+{"input": "what alarms do i got", "massive_id": "1436", "scenario": "alarm"}
+{"input": "show me the alarms i've set", "massive_id": "4594", "scenario": "alarm"}
+{"input": "check on the delivery of my current order", "massive_id": "694", "scenario": "takeaway"}
+{"input": "is there anything on my calendar on friday in the morning after i get to work", "massive_id": "7054", "scenario": "calendar"}
+{"input": "have i received any emails from my father", "massive_id": "16901", "scenario": "email"}
+{"input": "please add event in calendar", "massive_id": "7585", "scenario": "calendar"}
+{"input": "please remind me of", "massive_id": "8802", "scenario": "calendar"}
+{"input": "olly where do the rocky mountains start", "massive_id": "15039", "scenario": "qa"}
+{"input": "how many people live in takjistan", "massive_id": "13433", "scenario": "qa"}
+{"input": "turn off my first alarm", "massive_id": "4921", "scenario": "alarm"}
+{"input": "who is going to the party", "massive_id": "7443", "scenario": "calendar"}
+{"input": "set a reminder on fifteenth march as meeting", "massive_id": "8279", "scenario": "calendar"}
+{"input": "what is the definition of a probiotic", "massive_id": "14828", "scenario": "qa"}
+{"input": "what is the home city of the bolshoi theater", "massive_id": "14489", "scenario": "qa"}
+{"input": "go to sleep", "massive_id": "3454", "scenario": "audio"}
+{"input": "do i have any meetings tomorrow", "massive_id": "6839", "scenario": "calendar"}
+{"input": "when is the doctor's appointment", "massive_id": "8717", "scenario": "calendar"}
+{"input": "i need a ticket on the train to new york city tomorrow", "massive_id": "12489", "scenario": "transport"}
+{"input": "convert ten inches to centimeters", "massive_id": "14216", "scenario": "qa"}
+{"input": "hey olly what time does the four train leave the station", "massive_id": "12921", "scenario": "transport"}
+{"input": "tell me when the event is happening", "massive_id": "9058", "scenario": "calendar"}
+{"input": "before this event set notification", "massive_id": "7652", "scenario": "calendar"}
+{"input": "send email to mom asking about the weather", "massive_id": "15860", "scenario": "email"}
+{"input": "find me news about trumps speech", "massive_id": "479", "scenario": "news"}
+{"input": "how is it outside", "massive_id": "4871", "scenario": "weather"}
+{"input": "i want to meet with sara tomorrow", "massive_id": "8606", "scenario": "calendar"}
+{"input": "will you remind me of my next dentist appointment one day before", "massive_id": "8172", "scenario": "calendar"}
+{"input": "what is on november twenty", "massive_id": "7945", "scenario": "calendar"}
+{"input": "the location is my office", "massive_id": "7433", "scenario": "calendar"}
+{"input": "outside traffic status please", "massive_id": "12424", "scenario": "transport"}
+{"input": "would like to know the alarm you sent", "massive_id": "6019", "scenario": "alarm"}
+{"input": "fix an alarm", "massive_id": "2194", "scenario": "alarm"}
+{"input": "wipe everything on my calendar", "massive_id": "9088", "scenario": "calendar"}
+{"input": "countdown for the birthday of my brother", "massive_id": "13482", "scenario": "calendar"}
+{"input": "is today saint patricks day", "massive_id": "8679", "scenario": "calendar"}
+{"input": "please write to this email", "massive_id": "17171", "scenario": "email"}
+{"input": "mention event in calendar with others", "massive_id": "8907", "scenario": "calendar"}
+{"input": "add this event to my calendar", "massive_id": "7683", "scenario": "calendar"}
+{"input": "clear my day on the twenty ninth", "massive_id": "9047", "scenario": "calendar"}
+{"input": "show me reviews of my nearest location food court", "massive_id": "11700", "scenario": "recommendation"}
+{"input": "call the customer cell through phones for direct response", "massive_id": "15523", "scenario": "social"}
+{"input": "information", "massive_id": "8898", "scenario": "calendar"}
+{"input": "what are we doing next week", "massive_id": "8024", "scenario": "calendar"}
+{"input": "wake me up at nine am on friday", "massive_id": "1", "scenario": "alarm"}
+{"input": "olly tweet google customer service their products are inferior", "massive_id": "15530", "scenario": "social"}
+{"input": "how is the weather right now", "massive_id": "1020", "scenario": "weather"}
+{"input": "upcoming events information", "massive_id": "8821", "scenario": "calendar"}
+{"input": "turn on an alarm for nine am", "massive_id": "537", "scenario": "alarm"}
+{"input": "give weather stat for the week", "massive_id": "724", "scenario": "weather"}
+{"input": "are there any events schedule for this week", "massive_id": "7396", "scenario": "calendar"}
+{"input": "remember to pick me up by twelve noon from the airport i have a three p. m. meeting", "massive_id": "7458", "scenario": "calendar"}
+{"input": "i need a six am wake up call", "massive_id": "3760", "scenario": "alarm"}
+{"input": "currency to currency rate", "massive_id": "14236", "scenario": "qa"}
+{"input": "set my alarm for six am", "massive_id": "5474", "scenario": "alarm"}
+{"input": "tell me time of alarm you set", "massive_id": "5983", "scenario": "alarm"}
+{"input": "let me know when i am three days out from this event in my calendar", "massive_id": "7934", "scenario": "calendar"}
+{"input": "what is my next event", "massive_id": "7188", "scenario": "calendar"}
+{"input": "who is scheduled for tomorrow's meeting", "massive_id": "6911", "scenario": "calendar"}
+{"input": "check inbox", "massive_id": "16270", "scenario": "email"}
+{"input": "security awareness", "massive_id": "11766", "scenario": "recommendation"}
+{"input": "tell me the meetings i have for the week", "massive_id": "8012", "scenario": "calendar"}
+{"input": "add event baseball practice five p. m. tonight", "massive_id": "7852", "scenario": "calendar"}
+{"input": "get me up in half an hour", "massive_id": "2167", "scenario": "alarm"}
+{"input": "is it going to rain later", "massive_id": "5433", "scenario": "weather"}
+{"input": "do i have any new emails from my contact q.", "massive_id": "16467", "scenario": "email"}
+{"input": "up coming events", "massive_id": "7505", "scenario": "calendar"}
+{"input": "list my today's meeting", "massive_id": "7581", "scenario": "calendar"}
+{"input": "do i have a lunch date today", "massive_id": "8075", "scenario": "calendar"}
+{"input": "is there a meeting on my calendar this afternoon", "massive_id": "9103", "scenario": "calendar"}
+{"input": "book a cab to office for me", "massive_id": "12844", "scenario": "transport"}
+{"input": "cancel the event valentine's day from the calendar", "massive_id": "7019", "scenario": "calendar"}
+{"input": "meeting reminders from three to five", "massive_id": "8525", "scenario": "calendar"}
+{"input": "i am unavailable from four to six in the evening tomorrow mark my calendar", "massive_id": "7292", "scenario": "calendar"}
+{"input": "set alarm for one hour from now", "massive_id": "4655", "scenario": "alarm"}
+{"input": "when is my next appointment", "massive_id": "8506", "scenario": "calendar"}
+{"input": "please put mary's birthday party on the twenty second at seven p. m.", "massive_id": "8113", "scenario": "calendar"}
+{"input": "i need a reminder at two hundred every day to check on my mother", "massive_id": "8365", "scenario": "calendar"}
+{"input": "what places can i order take-out from near by", "massive_id": "3134", "scenario": "takeaway"}
+{"input": "find me the cheapest place to buy a new backpack", "massive_id": "13343", "scenario": "recommendation"}
+{"input": "please delete my next calendar event", "massive_id": "7075", "scenario": "calendar"}
+{"input": "remove all the events from my whole calendar", "massive_id": "8927", "scenario": "calendar"}
+{"input": "directions", "massive_id": "12708", "scenario": "transport"}
+{"input": "do i have a date for tonight", "massive_id": "8015", "scenario": "calendar"}
+{"input": "can you set my alarm", "massive_id": "4852", "scenario": "alarm"}
+{"input": "can you delete the dentist appointment", "massive_id": "8182", "scenario": "calendar"}
+{"input": "reminders", "massive_id": "6511", "scenario": "calendar"}
+{"input": "is there anything new in my email folder", "massive_id": "16968", "scenario": "email"}
+{"input": "put this on my facebook", "massive_id": "15659", "scenario": "social"}
+{"input": "remove all the events on my calendar", "massive_id": "6808", "scenario": "calendar"}
+{"input": "what's my schedule today", "massive_id": "7771", "scenario": "calendar"}
+{"input": "events description", "massive_id": "7914", "scenario": "calendar"}
+{"input": "be silent for thirty minutes", "massive_id": "3690", "scenario": "audio"}
+{"input": "if there news about up politics what is that", "massive_id": "1979", "scenario": "news"}
+{"input": "what is the meaning of ultra", "massive_id": "13909", "scenario": "qa"}
+{"input": "thirty minute reminder on meeting for tuesday", "massive_id": "8269", "scenario": "calendar"}
+{"input": "set alarm for tomorrow at two p. m.", "massive_id": "8593", "scenario": "alarm"}
+{"input": "send an email to my boss", "massive_id": "15849", "scenario": "email"}
+{"input": "can you prepare a cheese sandwich", "massive_id": "10098", "scenario": "cooking"}
+{"input": "do you recommend any movies that are currently playing in me area", "massive_id": "11873", "scenario": "recommendation"}
+{"input": "show me my reminders", "massive_id": "7386", "scenario": "calendar"}
+{"input": "remove from my calendar meeting at nine am", "massive_id": "6761", "scenario": "calendar"}
+{"input": "can you convert my this money into", "massive_id": "15096", "scenario": "qa"}
+{"input": "notify me an hour before my two p. m. appointment at the car dealership", "massive_id": "8500", "scenario": "calendar"}
+{"input": "do i have an appointment for lunch tomorrow", "massive_id": "8212", "scenario": "calendar"}
+{"input": "run recent email", "massive_id": "17013", "scenario": "email"}
+{"input": "remind me about my schedule for the afternoon", "massive_id": "6725", "scenario": "calendar"}
+{"input": "my party planning", "massive_id": "11180", "scenario": "calendar"}
+{"input": "turn the sound off", "massive_id": "3074", "scenario": "audio"}
+{"input": "what have i got going on between three and four p. m. today", "massive_id": "7901", "scenario": "calendar"}
+{"input": "is the on the calendar for july two", "massive_id": "7498", "scenario": "calendar"}
+{"input": "find route", "massive_id": "14457", "scenario": "qa"}
+{"input": "go to the event month and delete", "massive_id": "8815", "scenario": "calendar"}
+{"input": "create an email that needs to go out to my family", "massive_id": "16307", "scenario": "email"}
+{"input": "how many reminders do i have", "massive_id": "6747", "scenario": "calendar"}
+{"input": "how many meetings are on my calendar today", "massive_id": "7507", "scenario": "calendar"}
+{"input": "tell me the locations of my meetings for today", "massive_id": "8581", "scenario": "calendar"}
+{"input": "let me know in two hours that i have to leave for my violin lesson that's at four p. m. at musicworkz", "massive_id": "7843", "scenario": "calendar"}
+{"input": "what's going on with the trump budget proposal", "massive_id": "5920", "scenario": "news"}
+{"input": "please create a new alarm", "massive_id": "5072", "scenario": "alarm"}
+{"input": "olly louder", "massive_id": "1298", "scenario": "audio"}
+{"input": "remind me after ten minutes", "massive_id": "3600", "scenario": "calendar"}
+{"input": "reply email received", "massive_id": "16946", "scenario": "email"}
+{"input": "will it rain tomorrow", "massive_id": "348", "scenario": "weather"}
+{"input": "cancel all my appointments after three p. m. today and inform me the details", "massive_id": "7660", "scenario": "calendar"}
+{"input": "tell me about my schedule for the next month", "massive_id": "7202", "scenario": "calendar"}
+{"input": "what happened in n. y. c. times square yesterday at noontime", "massive_id": "8307", "scenario": "news"}
+{"input": "how many times did ben email me", "massive_id": "16651", "scenario": "email"}
+{"input": "what's the headlines from bob's news", "massive_id": "2547", "scenario": "news"}
+{"input": "hey post my complaint to at microsoft on twitter", "massive_id": "15418", "scenario": "social"}
+{"input": "please set alarm at five p. m.", "massive_id": "1772", "scenario": "alarm"}
+{"input": "how many things do i have planned tonight", "massive_id": "7338", "scenario": "calendar"}
+{"input": "what's happening around the world", "massive_id": "2384", "scenario": "news"}
+{"input": "please delete all reminder of sunday", "massive_id": "8863", "scenario": "calendar"}
+{"input": "do i have a sales meeting today", "massive_id": "8058", "scenario": "calendar"}
+{"input": "do i have a meeting on friday", "massive_id": "8217", "scenario": "calendar"}
+{"input": "am i available at five p. m. on sunday", "massive_id": "7744", "scenario": "calendar"}
+{"input": "keep me up to date with today's n. b. a. scores", "massive_id": "2296", "scenario": "news"}
+{"input": "what was the upcoming event's", "massive_id": "7643", "scenario": "calendar"}
+{"input": "remind me of the event in my calendar", "massive_id": "8653", "scenario": "calendar"}
+{"input": "make sure to remind about tomorrows afternoon meeting", "massive_id": "8266", "scenario": "calendar"}
+{"input": "do i have anything scheduled today between three and four p. m.", "massive_id": "7900", "scenario": "calendar"}
+{"input": "remind me to start getting ready by five p. m. please", "massive_id": "7044", "scenario": "calendar"}
+{"input": "b. b. c.", "massive_id": "3990", "scenario": "news"}
+{"input": "cancel alarm", "massive_id": "2985", "scenario": "alarm"}
+{"input": "quiet time", "massive_id": "3460", "scenario": "audio"}
+{"input": "set an alarm", "massive_id": "2195", "scenario": "alarm"}
+{"input": "can you send an email to", "massive_id": "17011", "scenario": "email"}
+{"input": "send the following email to my sister", "massive_id": "16743", "scenario": "email"}
+{"input": "i'm in a meeting please do not speak", "massive_id": "3111", "scenario": "audio"}
+{"input": "do i have a lunch on friday", "massive_id": "8218", "scenario": "calendar"}
+{"input": "jonathan wants to meet up sundays at eleven can you remind me saturday night every week", "massive_id": "7172", "scenario": "calendar"}
+{"input": "show me all of my active alarms", "massive_id": "3933", "scenario": "alarm"}
+{"input": "please remove the alarm set for wednesday called kickball", "massive_id": "3903", "scenario": "alarm"}
+{"input": "can you check the facts on this issue", "massive_id": "6967", "scenario": "calendar"}
+{"input": "set an alarm for one p. m.", "massive_id": "538", "scenario": "alarm"}
+{"input": "should i wear winter boots when i go to the store", "massive_id": "5956", "scenario": "weather"}
+{"input": "list of the nearby restaurant", "massive_id": "10185", "scenario": "recommendation"}
+{"input": "unmute my sound", "massive_id": "4701", "scenario": "audio"}
+{"input": "send the email to john", "massive_id": "16396", "scenario": "email"}
+{"input": "is the celebrity single or married", "massive_id": "14833", "scenario": "qa"}
+{"input": "earth info", "massive_id": "14153", "scenario": "qa"}
+{"input": "please delete all of my calendar events for the rest of the day", "massive_id": "7064", "scenario": "calendar"}
+{"input": "when was the us got freedom", "massive_id": "13473", "scenario": "qa"}
+{"input": "depending on the role you are going for this will affect your answer", "massive_id": "13314", "scenario": "qa"}
+{"input": "set my alarm for seven am", "massive_id": "939", "scenario": "alarm"}
+{"input": "is there an alarm for ten am", "massive_id": "2957", "scenario": "alarm"}
+{"input": "the time the meeting start", "massive_id": "8082", "scenario": "calendar"}
+{"input": "j.", "massive_id": "9111", "scenario": "calendar"}
+{"input": "decrease twenty percent", "massive_id": "5823", "scenario": "audio"}
+{"input": "how long will my lunch meeting be on tuesday", "massive_id": "8230", "scenario": "calendar"}
+{"input": "set alarm reminder for calendar", "massive_id": "8376", "scenario": "calendar"}
+{"input": "is my daughter's play friday night", "massive_id": "8214", "scenario": "calendar"}
+{"input": "remove all the reminders from the calendar", "massive_id": "7821", "scenario": "calendar"}
+{"input": "show me future events", "massive_id": "7506", "scenario": "calendar"}
+{"input": "africa info", "massive_id": "14154", "scenario": "qa"}
+{"input": "set alarm six am", "massive_id": "5365", "scenario": "alarm"}
+{"input": "remove the upcoming calendar event", "massive_id": "8547", "scenario": "calendar"}
+{"input": "remove my dentist's appointment from today's schedule", "massive_id": "10772", "scenario": "calendar"}
+{"input": "respond to the email from john doe", "massive_id": "15950", "scenario": "email"}
+{"input": "what clothes store would you recommend here", "massive_id": "11799", "scenario": "recommendation"}
+{"input": "cancels lunch at the restaurant booked for march twenty five", "massive_id": "8713", "scenario": "calendar"}
+{"input": "tweet complaint to dominoes", "massive_id": "15571", "scenario": "social"}
+{"input": "set my alarm for six thirty in the morning tomorrow", "massive_id": "956", "scenario": "alarm"}
+{"input": "set reminder on calendar for", "massive_id": "8804", "scenario": "calendar"}
+{"input": "unmute the speaker now", "massive_id": "3793", "scenario": "audio"}
+{"input": "remind me to start supper this afternoon at five", "massive_id": "7863", "scenario": "calendar"}
+{"input": "please make a tweet to dell company about the faulty service of laptop", "massive_id": "15516", "scenario": "social"}
+{"input": "will i need my heavy coat after lunch today", "massive_id": "6080", "scenario": "weather"}
+{"input": "can you tell me about today", "massive_id": "6286", "scenario": "calendar"}
+{"input": "just see for me the alarms that you have set today morning", "massive_id": "5618", "scenario": "alarm"}
+{"input": "how cold is it", "massive_id": "568", "scenario": "weather"}
+{"input": "remind me at six thirty p. m.", "massive_id": "4490", "scenario": "alarm"}
+{"input": "tell me about the meeting this week", "massive_id": "7772", "scenario": "calendar"}
+{"input": "change my calendar for today", "massive_id": "7761", "scenario": "calendar"}
+{"input": "when is my next appointment and who do i contact to reschedule", "massive_id": "7256", "scenario": "calendar"}
+{"input": "what is the weather like", "massive_id": "301", "scenario": "weather"}
+{"input": "tell me how to make a poor boy sandwich", "massive_id": "10049", "scenario": "cooking"}
+{"input": "are there any upcoming events on my calendar", "massive_id": "7016", "scenario": "calendar"}
+{"input": "can you speak a little louder", "massive_id": "458", "scenario": "audio"}
+{"input": "give me to do list", "massive_id": "6980", "scenario": "calendar"}
+{"input": "what do i have planned today", "massive_id": "7974", "scenario": "calendar"}
+{"input": "when is madonna's birthday", "massive_id": "14805", "scenario": "qa"}
+{"input": "please list active alarms", "massive_id": "62", "scenario": "alarm"}
+{"input": "delete the scheduled meeting on fourth october twelve p. m.", "massive_id": "7696", "scenario": "calendar"}
+{"input": "take my calendar and clear it", "massive_id": "7297", "scenario": "calendar"}
+{"input": "remember that i need to turn in my math assignment tonight by eleven", "massive_id": "8747", "scenario": "calendar"}
+{"input": "calendar event with these people", "massive_id": "8895", "scenario": "calendar"}
+{"input": "ask a shopping malls in my area", "massive_id": "12037", "scenario": "recommendation"}
+{"input": "remove the appointment with george adams from my calendar", "massive_id": "7294", "scenario": "calendar"}
+{"input": "put me in on tuesday the twenty first at ten with al", "massive_id": "8698", "scenario": "calendar"}
+{"input": "contact walmart customer service with a complaint via tweet", "massive_id": "15604", "scenario": "social"}
+{"input": "i want to mute the speaker", "massive_id": "3794", "scenario": "audio"}
+{"input": "in my calendar delete all of my golf events for the current month", "massive_id": "7680", "scenario": "calendar"}
+{"input": "open my email account and check for new email", "massive_id": "16448", "scenario": "email"}
+{"input": "find my next event and delete it please", "massive_id": "8342", "scenario": "calendar"}
+{"input": "please remind me about the eleven am business meet", "massive_id": "7790", "scenario": "calendar"}
+{"input": "please cancel the next event on the calendar", "massive_id": "8549", "scenario": "calendar"}
+{"input": "what is the current share value for m. s. n. b. c.", "massive_id": "13611", "scenario": "qa"}
+{"input": "carlos linux upgrade email", "massive_id": "16124", "scenario": "email"}
+{"input": "what's on the calendar today", "massive_id": "7190", "scenario": "calendar"}
+{"input": "i need an alarm set for eight am", "massive_id": "4096", "scenario": "alarm"}
+{"input": "show future events", "massive_id": "6992", "scenario": "calendar"}
+{"input": "remind me about my business meeting at three and forty five p. m.", "massive_id": "8641", "scenario": "calendar"}
+{"input": "remove the event off the calendar", "massive_id": "8738", "scenario": "calendar"}
+{"input": "will it be a sticky night", "massive_id": "6023", "scenario": "weather"}
+{"input": "do i have alarms set for today", "massive_id": "2873", "scenario": "alarm"}
+{"input": "tell me about the next devil's hockey game friday", "massive_id": "7615", "scenario": "calendar"}
+{"input": "i am no longer going to wyatts birthday party", "massive_id": "7739", "scenario": "calendar"}
+{"input": "i need you to be quiet until tomorrow", "massive_id": "2511", "scenario": "audio"}
+{"input": "get local events", "massive_id": "8532", "scenario": "recommendation"}
+{"input": "should i go to the market day after tomorrow", "massive_id": "7819", "scenario": "calendar"}
+{"input": "find today's wapo articles about trump", "massive_id": "1180", "scenario": "news"}
+{"input": "make a calendar note exhibition two thousand and seventeen mass on mar twenty five", "massive_id": "9109", "scenario": "calendar"}
+{"input": "delete all dates", "massive_id": "8732", "scenario": "calendar"}
+{"input": "give me a recipe for meatballs", "massive_id": "10088", "scenario": "cooking"}
+{"input": "what is two times two", "massive_id": "13350", "scenario": "qa"}
+{"input": "cancel future event from place i worked", "massive_id": "8969", "scenario": "calendar"}
+{"input": "add a reminder on thursdays at eleven and thirty am and name it dance classes", "massive_id": "6825", "scenario": "calendar"}
+{"input": "add a notification from bob's news on the weather", "massive_id": "2618", "scenario": "news"}
+{"input": "next event is canceled", "massive_id": "7501", "scenario": "calendar"}
+{"input": "turn on an alarm for three thirty p. m. today", "massive_id": "4930", "scenario": "alarm"}
+{"input": "i have a event clock remind me", "massive_id": "7589", "scenario": "calendar"}
+{"input": "do i have any upcoming reminders", "massive_id": "7963", "scenario": "calendar"}
+{"input": "for how much can we exchange us dollar for indian rupee", "massive_id": "14883", "scenario": "qa"}
+{"input": "i want to send email to jack at gmail dot com", "massive_id": "16601", "scenario": "email"}
+{"input": "do i have any alarms set for tomorrow", "massive_id": "558", "scenario": "alarm"}
+{"input": "please delete all meetings of today after seven p. m.", "massive_id": "8862", "scenario": "calendar"}
+{"input": "is it a yes or a no that tomorrow's temperature will be hot", "massive_id": "1687", "scenario": "weather"}
+{"input": "set an alarm for four p. m. tuesday", "massive_id": "9049", "scenario": "alarm"}
+{"input": "define computer", "massive_id": "13723", "scenario": "qa"}
+{"input": "please mark my calendar for a holiday in cuba on april two", "massive_id": "7229", "scenario": "calendar"}
+{"input": "what do you know about mary", "massive_id": "16790", "scenario": "email"}
+{"input": "show me some news from b. b. c.", "massive_id": "245", "scenario": "news"}
+{"input": "how many alarms are set", "massive_id": "3964", "scenario": "alarm"}
+{"input": "tell me something to remind this week", "massive_id": "8968", "scenario": "calendar"}
+{"input": "what is the weather going to be like today in tucson", "massive_id": "4104", "scenario": "weather"}
+{"input": "what will the high be tomorrow in tucson", "massive_id": "4106", "scenario": "weather"}
+{"input": "fill my calendar with a meeting with garvin and trilly for december fifth at five hundred and thirty p. m.", "massive_id": "7717", "scenario": "calendar"}
+{"input": "delete trip scheduled july fourth", "massive_id": "8772", "scenario": "calendar"}
+{"input": "is there any reminder which is most urgent", "massive_id": "7480", "scenario": "calendar"}
+{"input": "can you please delete all events from my calendar", "massive_id": "7622", "scenario": "calendar"}
+{"input": "what happened on the walking dead", "massive_id": "4001", "scenario": "news"}
+{"input": "remind me about thing at time", "massive_id": "8222", "scenario": "calendar"}
+{"input": "ok google what is the weather going to be like on march twentieth two thousand and seventeen", "massive_id": "5302", "scenario": "weather"}
+{"input": "hey make sure i go to sarahs birthday party on the twelveth", "massive_id": "7267", "scenario": "calendar"}
+{"input": "dictate new email", "massive_id": "16756", "scenario": "email"}
+{"input": "ethics", "massive_id": "6712", "scenario": "news"}
+{"input": "any high priority emails", "massive_id": "17133", "scenario": "email"}
+{"input": "turn off the speakers", "massive_id": "3175", "scenario": "audio"}
+{"input": "give me information about the concert on tuesday night", "massive_id": "8152", "scenario": "calendar"}
+{"input": "format data from calendar", "massive_id": "8832", "scenario": "calendar"}
+{"input": "if there any alarm is set then let me know", "massive_id": "1976", "scenario": "alarm"}
+{"input": "set wake up thursday seven am", "massive_id": "174", "scenario": "alarm"}
+{"input": "please turn my speakers on google", "massive_id": "4702", "scenario": "audio"}
+{"input": "do i have any alarms set for today", "massive_id": "649", "scenario": "alarm"}
+{"input": "what time is my alarm set for tomorrow morning", "massive_id": "4079", "scenario": "alarm"}
+{"input": "show todays reminders", "massive_id": "8796", "scenario": "calendar"}
+{"input": "book me a train ticket to barcelona please", "massive_id": "12536", "scenario": "transport"}
+{"input": "read my unread emails", "massive_id": "16294", "scenario": "email"}
+{"input": "where is nayagara falls located", "massive_id": "14466", "scenario": "qa"}
+{"input": "turn off the alarm", "massive_id": "1774", "scenario": "alarm"}
+{"input": "please be quiet for the next two hours", "massive_id": "2509", "scenario": "audio"}
+{"input": "do i have any appointments set for tomorrow", "massive_id": "7897", "scenario": "calendar"}
+{"input": "find me the current weather condition", "massive_id": "2177", "scenario": "weather"}
+{"input": "do i have any tasks today", "massive_id": "10574", "scenario": "calendar"}
+{"input": "make an alarm for the morning", "massive_id": "3661", "scenario": "alarm"}
+{"input": "olly tell me my alarms", "massive_id": "2870", "scenario": "alarm"}
+{"input": "call me a taxi", "massive_id": "12300", "scenario": "transport"}
+{"input": "what are the events conducted in new york", "massive_id": "11586", "scenario": "recommendation"}
+{"input": "are there any local events being put on tonight", "massive_id": "12103", "scenario": "recommendation"}
+{"input": "tell me how to cook meatballs", "massive_id": "10081", "scenario": "cooking"}
+{"input": "which continent has highest growth of cotton and what is average production", "massive_id": "14446", "scenario": "qa"}
+{"input": "i'd like to set a date for this week", "massive_id": "8085", "scenario": "calendar"}
+{"input": "set a reminder for two days prior of the event", "massive_id": "7971", "scenario": "calendar"}
+{"input": "where is artic ocean", "massive_id": "14265", "scenario": "qa"}
+{"input": "avinash go with me on fifth april movie commando", "massive_id": "7564", "scenario": "calendar"}
+{"input": "on october first at two p. m. lunch with ann", "massive_id": "8837", "scenario": "calendar"}
+{"input": "i need a recipe that is from ingredients on my shopping list", "massive_id": "10031", "scenario": "cooking"}
+{"input": "could you repeat this event", "massive_id": "7122", "scenario": "calendar"}
+{"input": "give me a newspaper", "massive_id": "715", "scenario": "news"}
+{"input": "cancel medical engagements this weekend", "massive_id": "9048", "scenario": "calendar"}
+{"input": "what is my schedule like today", "massive_id": "8492", "scenario": "calendar"}
+{"input": "please remind me my doctor appointment on thirteenth july", "massive_id": "6989", "scenario": "calendar"}
+{"input": "when is bank holiday", "massive_id": "8356", "scenario": "calendar"}
+{"input": "i need a reminder every single day at nine am", "massive_id": "6908", "scenario": "calendar"}
+{"input": "search nandy containing payment", "massive_id": "17053", "scenario": "email"}
+{"input": "disable all alarms set for today", "massive_id": "4199", "scenario": "alarm"}
+{"input": "how many records did prince make", "massive_id": "15005", "scenario": "qa"}
+{"input": "turn up music please", "massive_id": "4902", "scenario": "audio"}
+{"input": "look up meal recipe", "massive_id": "10242", "scenario": "cooking"}
+{"input": "delete my alarm for eight am", "massive_id": "1002", "scenario": "alarm"}
+{"input": "change the plan of meeting", "massive_id": "8162", "scenario": "calendar"}
+{"input": "send email to daddy i'll be going to the birthday party", "massive_id": "16134", "scenario": "email"}
+{"input": "list the shops near me", "massive_id": "12033", "scenario": "recommendation"}
+{"input": "show me my contacts", "massive_id": "16819", "scenario": "email"}
+{"input": "please remove my alarm", "massive_id": "920", "scenario": "alarm"}
+{"input": "should i wear a hat today", "massive_id": "5230", "scenario": "weather"}
+{"input": "do i have the address for the apple store in my contacts", "massive_id": "15975", "scenario": "email"}
+{"input": "delete all my calendar events", "massive_id": "7063", "scenario": "calendar"}
+{"input": "what events do i have scheduled today", "massive_id": "8028", "scenario": "calendar"}
+{"input": "mike will send me an email tomorrow can you please set up an alarm fifteen minutes after receiving that email", "massive_id": "3156", "scenario": "alarm"}
+{"input": "list all set alarms", "massive_id": "5890", "scenario": "alarm"}
+{"input": "turn off eight am alarm", "massive_id": "560", "scenario": "alarm"}
+{"input": "what is the average temperature in march for pennsylvania and how does that compare to the last ten years", "massive_id": "14351", "scenario": "weather"}
+{"input": "bring up google calendar please add event for may fifth", "massive_id": "7048", "scenario": "calendar"}
+{"input": "please set a reminder for me to go to work in ten minutes", "massive_id": "8039", "scenario": "calendar"}
+{"input": "what meetings do i have this week", "massive_id": "7264", "scenario": "calendar"}
+{"input": "can you delete the next calendar event for which i was invited", "massive_id": "8744", "scenario": "calendar"}
+{"input": "olly do i have any openings on my schedule for tomorrow", "massive_id": "8515", "scenario": "calendar"}
+{"input": "what's my next events", "massive_id": "8175", "scenario": "calendar"}
+{"input": "remove events from calendar", "massive_id": "8670", "scenario": "calendar"}
+{"input": "take out available louies", "massive_id": "3021", "scenario": "takeaway"}
+{"input": "next month my brothers birthday", "massive_id": "9079", "scenario": "calendar"}
+{"input": "when is my mortgage due", "massive_id": "8065", "scenario": "calendar"}
+{"input": "do i have to do something later", "massive_id": "8560", "scenario": "calendar"}
+{"input": "today's events", "massive_id": "7943", "scenario": "calendar"}
+{"input": "what's the news from c. n. n.", "massive_id": "2725", "scenario": "news"}
+{"input": "please tell me what is the formula for the perimeter of a rectangle", "massive_id": "14124", "scenario": "qa"}
+{"input": "notify me the day before the horse race at santa anita on march seventh", "massive_id": "7325", "scenario": "calendar"}
+{"input": "what is scheduled for today", "massive_id": "7936", "scenario": "calendar"}
+{"input": "what happened in beirut this morning", "massive_id": "8489", "scenario": "news"}
+{"input": "how will be today for me", "massive_id": "6285", "scenario": "calendar"}
+{"input": "what is the weather in utah", "massive_id": "4863", "scenario": "weather"}
+{"input": "remind me that i have a birthday party on the thirtieth", "massive_id": "8585", "scenario": "calendar"}
+{"input": "remove event from calendar", "massive_id": "7648", "scenario": "calendar"}
+{"input": "set a new event", "massive_id": "8502", "scenario": "calendar"}
+{"input": "does monday's meeting at eight am include chuck ingerman", "massive_id": "7794", "scenario": "calendar"}
+{"input": "explain to me how gravity works", "massive_id": "14609", "scenario": "qa"}
+{"input": "what do i have pending", "massive_id": "8184", "scenario": "calendar"}
+{"input": "yes or no tomorrow's temperature is to be hot", "massive_id": "1684", "scenario": "weather"}
+{"input": "is today when my paper is due", "massive_id": "8076", "scenario": "calendar"}
+{"input": "olly do they deliver home", "massive_id": "171", "scenario": "takeaway"}
+{"input": "can i wear sandals", "massive_id": "4437", "scenario": "weather"}
+{"input": "please add to my contact lists and send them a reminder email", "massive_id": "16621", "scenario": "email"}
+{"input": "put my brother's birthday in my calendar for july fourth", "massive_id": "7099", "scenario": "calendar"}
+{"input": "snooze all today's alarms permanently", "massive_id": "4200", "scenario": "alarm"}
+{"input": "remind me to pick up mark at the airport at six p. m.", "massive_id": "8598", "scenario": "calendar"}
+{"input": "remove all of my alarms", "massive_id": "4014", "scenario": "alarm"}
+{"input": "did i get any messages from john", "massive_id": "16985", "scenario": "email"}
+{"input": "can you add to my calendar an event for next friday", "massive_id": "7991", "scenario": "calendar"}
+{"input": "do i have any remainder next sunday", "massive_id": "8151", "scenario": "calendar"}
+{"input": "add to my calendar daily call at five p. m.", "massive_id": "6745", "scenario": "calendar"}
+{"input": "answer this mathematical question", "massive_id": "13200", "scenario": "qa"}
+{"input": "add to calendar on this date and time with these people", "massive_id": "8703", "scenario": "calendar"}
+{"input": "can you add my brother's birthday dinner at rusk for march twenty third", "massive_id": "8818", "scenario": "calendar"}
+{"input": "please speak loud", "massive_id": "460", "scenario": "audio"}
+{"input": "softer", "massive_id": "331", "scenario": "audio"}
+{"input": "mute for fifteen minutes", "massive_id": "3812", "scenario": "audio"}
+{"input": "please schedule meeting with ri at ten am on april first", "massive_id": "8589", "scenario": "calendar"}
+{"input": "scheduled events more info", "massive_id": "7915", "scenario": "calendar"}
+{"input": "what events are going to happen in my city between two four p. m. today", "massive_id": "7321", "scenario": "calendar"}
+{"input": "what date is justin's school play", "massive_id": "8032", "scenario": "calendar"}
+{"input": "delete my dentist appointment", "massive_id": "7284", "scenario": "calendar"}
+{"input": "go to contacts and add a new email to the list", "massive_id": "15827", "scenario": "email"}
+{"input": "delete everything for this month", "massive_id": "8942", "scenario": "calendar"}
+{"input": "do i have any emails from robert", "massive_id": "15806", "scenario": "email"}
+{"input": "what is leonardo dicaprio's networth", "massive_id": "14308", "scenario": "qa"}
+{"input": "make an alarm for the meeting with bob at seven today", "massive_id": "8882", "scenario": "alarm"}
+{"input": "olly there's a good band playing tonight at nine at jazz bar i want to go", "massive_id": "6819", "scenario": "calendar"}
+{"input": "reply to johns email by saying yes i can", "massive_id": "16558", "scenario": "email"}
+{"input": "please set event on tuesday", "massive_id": "8902", "scenario": "calendar"}
+{"input": "what date is tomorrow", "massive_id": "8238", "scenario": "calendar"}
+{"input": "how do you make sunny side up eggs", "massive_id": "10159", "scenario": "cooking"}
+{"input": "what events do i have for this coming week", "massive_id": "8407", "scenario": "calendar"}
+{"input": "list current car stories", "massive_id": "3825", "scenario": "news"}
+{"input": "who are the greatest guitarists of all time", "massive_id": "13320", "scenario": "qa"}
+{"input": "cancel the breakfast at tiffany's house", "massive_id": "6728", "scenario": "calendar"}
+{"input": "i want the alarm set for six", "massive_id": "957", "scenario": "alarm"}
+{"input": "what's the weeks forecast", "massive_id": "99", "scenario": "weather"}
+{"input": "send email to mommy that i'll be going the party", "massive_id": "16133", "scenario": "email"}
+{"input": "please arrange to wake me up at three am alarm", "massive_id": "5507", "scenario": "alarm"}
+{"input": "is my order ready for pick up now", "massive_id": "6071", "scenario": "takeaway"}
+{"input": "which part of antarctica belongs to the us", "massive_id": "14855", "scenario": "qa"}
+{"input": "olly please speak up", "massive_id": "4396", "scenario": "audio"}
+{"input": "send email to daughter saying i love you", "massive_id": "16611", "scenario": "email"}
+{"input": "what is a transistor", "massive_id": "14842", "scenario": "qa"}
+{"input": "tweet at applebee my chicken was raw hashtag food poisoning", "massive_id": "15404", "scenario": "social"}
+{"input": "show me my alarms", "massive_id": "1633", "scenario": "alarm"}
+{"input": "compose email for robert", "massive_id": "17044", "scenario": "email"}
+{"input": "set the alarm for nine am on weekends", "massive_id": "4734", "scenario": "alarm"}
+{"input": "make sure there is no events on my calendar", "massive_id": "6958", "scenario": "calendar"}
+{"input": "has anyone commented on my status", "massive_id": "15321", "scenario": "social"}
+{"input": "am i busy today", "massive_id": "8574", "scenario": "calendar"}
+{"input": "give me news on president trump", "massive_id": "1759", "scenario": "news"}
+{"input": "i need a recipe of veg pulav", "massive_id": "10107", "scenario": "cooking"}
+{"input": "put my dinner at red lobster on the calendar for today at nine", "massive_id": "8765", "scenario": "calendar"}
+{"input": "please check and tell me about the reminders i have placed today", "massive_id": "7217", "scenario": "calendar"}
+{"input": "remind me everyday at two p. m. for lunch", "massive_id": "7520", "scenario": "calendar"}
+{"input": "is my meeting with bob tomorrow at three p. m.", "massive_id": "8401", "scenario": "calendar"}
+{"input": "please add this event", "massive_id": "8357", "scenario": "calendar"}
+{"input": "was my afternoon meeting canceled", "massive_id": "8202", "scenario": "calendar"}
+{"input": "do i have a meeting tomorrow", "massive_id": "7818", "scenario": "calendar"}
+{"input": "don't let me forget to call alex", "massive_id": "7789", "scenario": "calendar"}
+{"input": "what is the current state of the investigation into trump's ties with russia", "massive_id": "3214", "scenario": "news"}
+{"input": "set event in calendar repeat event every day", "massive_id": "6913", "scenario": "calendar"}
+{"input": "disable the alarm which is set at nine thirty p. m.", "massive_id": "5674", "scenario": "alarm"}
+{"input": "what is on the agenda for today", "massive_id": "10737", "scenario": "calendar"}
+{"input": "has the weather changed for wednesday at all", "massive_id": "2248", "scenario": "weather"}
+{"input": "please tell me my alarms", "massive_id": "357", "scenario": "alarm"}
+{"input": "save this event", "massive_id": "7157", "scenario": "calendar"}
+{"input": "i need an alarm for nine p. m.", "massive_id": "3399", "scenario": "alarm"}
+{"input": "is there anything new in my mailbox", "massive_id": "15785", "scenario": "email"}
+{"input": "check whether i have set any alarms for tomorrow morning", "massive_id": "1603", "scenario": "alarm"}
+{"input": "is tonight the full moon", "massive_id": "8138", "scenario": "calendar"}
+{"input": "how old is carrie underwood", "massive_id": "14324", "scenario": "qa"}
+{"input": "place alarm at five o'clock morning", "massive_id": "1134", "scenario": "alarm"}
+{"input": "please remind me of going to gym every monday morning on sunday night", "massive_id": "8169", "scenario": "calendar"}
+{"input": "olly what do i have planned next", "massive_id": "10832", "scenario": "calendar"}
+{"input": "should i close the window before i leave this afternoon", "massive_id": "6007", "scenario": "weather"}
+{"input": "show me route to my phone location on yesterday twelve p. m.", "massive_id": "12852", "scenario": "transport"}
+{"input": "remind me i have a meeting at seven p. m.", "massive_id": "7886", "scenario": "calendar"}
+{"input": "what does session mean", "massive_id": "13094", "scenario": "qa"}
+{"input": "olly do i have an alarm set for tomorrow", "massive_id": "3702", "scenario": "alarm"}
+{"input": "add an event labeled dan's graduation party may fifth in goshen", "massive_id": "8654", "scenario": "calendar"}
+{"input": "open recurring", "massive_id": "7238", "scenario": "calendar"}
+{"input": "change my plan erase my next event", "massive_id": "8009", "scenario": "calendar"}
+{"input": "have i received any mentions on twitter", "massive_id": "15391", "scenario": "social"}
+{"input": "what times are today's meetings", "massive_id": "8580", "scenario": "calendar"}
+{"input": "delete all my events for tomorrow", "massive_id": "7713", "scenario": "calendar"}
+{"input": "remind me at five p. m.", "massive_id": "4698", "scenario": "alarm"}
+{"input": "show me reminders on tomorrow", "massive_id": "7021", "scenario": "calendar"}
+{"input": "are there any alarms", "massive_id": "238", "scenario": "alarm"}
+{"input": "how long will it take to get to the airport", "massive_id": "12436", "scenario": "transport"}
+{"input": "what are the latest tweets on my twitter account", "massive_id": "15629", "scenario": "social"}
+{"input": "what time is the next event scheduled", "massive_id": "8840", "scenario": "calendar"}
+{"input": "i have dinner with my sister this saturday", "massive_id": "8690", "scenario": "calendar"}
+{"input": "google do i have any appointments on my calendar for friday", "massive_id": "8201", "scenario": "calendar"}
+{"input": "remind me to read book next week", "massive_id": "6756", "scenario": "calendar"}
+{"input": "tell me about any pending reminder", "massive_id": "7647", "scenario": "calendar"}
+{"input": "area of north america", "massive_id": "14786", "scenario": "qa"}
+{"input": "is my school alarm set", "massive_id": "1038", "scenario": "alarm"}
+{"input": "please mark the date first of february twenty seventeen and set the reminder at five p. m. to make an appointment with mr. richard", "massive_id": "7176", "scenario": "calendar"}
+{"input": "please stop for a bit", "massive_id": "1086", "scenario": "audio"}
+{"input": "please set an alarm for ten p. m.", "massive_id": "4694", "scenario": "alarm"}
+{"input": "hey olly what is the agenda for the date", "massive_id": "8644", "scenario": "calendar"}
+{"input": "do i have free time this weekend", "massive_id": "8213", "scenario": "calendar"}
+{"input": "clear calendar for this month", "massive_id": "7035", "scenario": "calendar"}
+{"input": "set alarm of whole week morning ten am in april month", "massive_id": "1721", "scenario": "alarm"}
+{"input": "calendar", "massive_id": "7089", "scenario": "calendar"}
+{"input": "please delete my lunch date from the march twenty third schedule", "massive_id": "8000", "scenario": "calendar"}
+{"input": "cancel my plans to pick up my parents from the airport", "massive_id": "9182", "scenario": "calendar"}
+{"input": "how old is miley cyrus", "massive_id": "13763", "scenario": "qa"}
+{"input": "is monday free after noon", "massive_id": "8339", "scenario": "calendar"}
+{"input": "remind me to do something then", "massive_id": "3212", "scenario": "calendar"}
+{"input": "remind it on tuesday", "massive_id": "7084", "scenario": "calendar"}
+{"input": "book a taxi to the airport for tomorrow morning", "massive_id": "12352", "scenario": "transport"}
+{"input": "what's my upcoming week look like", "massive_id": "6370", "scenario": "calendar"}
+{"input": "wake me up at this time", "massive_id": "3211", "scenario": "alarm"}
+{"input": "remind me when it is lunchtime", "massive_id": "7786", "scenario": "calendar"}
+{"input": "cancel my three p. m. alarm", "massive_id": "1207", "scenario": "alarm"}
+{"input": "will the restaurant deliver the order", "massive_id": "5403", "scenario": "takeaway"}
+{"input": "dollar rate at present", "massive_id": "13982", "scenario": "qa"}
+{"input": "please remove any alarms that i have set", "massive_id": "2879", "scenario": "alarm"}
+{"input": "may i ask you to remove next event from my calendar", "massive_id": "7435", "scenario": "calendar"}
+{"input": "get rid of all my scheduled events", "massive_id": "8431", "scenario": "calendar"}
+{"input": "ensure i have to get up at six in morning", "massive_id": "5635", "scenario": "alarm"}
+{"input": "how many people are coming to tonight's dinner", "massive_id": "8060", "scenario": "calendar"}
+{"input": "when will my alarm go off in the morning", "massive_id": "3150", "scenario": "alarm"}
+{"input": "what's going on in congress", "massive_id": "698", "scenario": "news"}
+{"input": "send the following email to bro hi come down for dinner tonight", "massive_id": "16278", "scenario": "email"}
+{"input": "do i have anything set for the fourth of july this year", "massive_id": "8846", "scenario": "calendar"}
+{"input": "please remove this event from my calendar", "massive_id": "9194", "scenario": "calendar"}
+{"input": "what do i have planned next monday from noon to three", "massive_id": "8742", "scenario": "calendar"}
+{"input": "what alarms did i set today", "massive_id": "4145", "scenario": "alarm"}
+{"input": "hey sound is low can you tune it up", "massive_id": "4763", "scenario": "audio"}
+{"input": "traffic status please", "massive_id": "12422", "scenario": "transport"}
+{"input": "will you turn the alarm off for me", "massive_id": "5492", "scenario": "alarm"}
+{"input": "is it true that asia has only two countries", "massive_id": "15001", "scenario": "qa"}
+{"input": "add bola birthday of twelveth july to my calendar", "massive_id": "7345", "scenario": "calendar"}
+{"input": "set the average of the device", "massive_id": "1986", "scenario": "audio"}
+{"input": "i have a new email address can you send an email", "massive_id": "16633", "scenario": "email"}
+{"input": "set event on recurring", "massive_id": "7516", "scenario": "calendar"}
+{"input": "remove next meeting today in my calendar", "massive_id": "6799", "scenario": "calendar"}
+{"input": "i want you to remove this event", "massive_id": "7431", "scenario": "calendar"}
+{"input": "my schedule", "massive_id": "6555", "scenario": "calendar"}
+{"input": "find a ride to the bar", "massive_id": "12546", "scenario": "transport"}
+{"input": "find me a ride to the mall of america please", "massive_id": "12712", "scenario": "transport"}
+{"input": "set calendar for date and time with this person", "massive_id": "8701", "scenario": "calendar"}
+{"input": "hey does that restaurant have take-out", "massive_id": "1324", "scenario": "takeaway"}
+{"input": "what do i have coming up", "massive_id": "7690", "scenario": "calendar"}
+{"input": "mute enabled until i say so", "massive_id": "3813", "scenario": "audio"}
+{"input": "set an alarm for six thirty am", "massive_id": "4654", "scenario": "alarm"}
+{"input": "what is the news from that newsource", "massive_id": "3060", "scenario": "news"}
+{"input": "solve this equation one plus one", "massive_id": "13595", "scenario": "qa"}
+{"input": "i need you to add this event to my calendar", "massive_id": "7950", "scenario": "calendar"}
+{"input": "what are my next three events", "massive_id": "7879", "scenario": "calendar"}
+{"input": "what is the temperature", "massive_id": "3936", "scenario": "weather"}
+{"input": "olly is there a well rated pizza place between fourteenth and eighteenth streets", "massive_id": "11630", "scenario": "recommendation"}
+{"input": "who is the wife of obama", "massive_id": "14320", "scenario": "qa"}
+{"input": "can you set the event for monday at six at mcdonalds", "massive_id": "8639", "scenario": "calendar"}
+{"input": "create an alarm for six am", "massive_id": "5083", "scenario": "alarm"}
+{"input": "can you sync my calendar with mark", "massive_id": "6869", "scenario": "calendar"}
+{"input": "i need next weeks lunch put on the calendar", "massive_id": "8249", "scenario": "calendar"}
+{"input": "can you find me a street fair in the neighborhood", "massive_id": "11804", "scenario": "recommendation"}
+{"input": "turn down speakers", "massive_id": "2895", "scenario": "audio"}
+{"input": "get me to alarm setting", "massive_id": "3476", "scenario": "alarm"}
+{"input": "send a replay email", "massive_id": "16496", "scenario": "email"}
+{"input": "go silent for a day", "massive_id": "2853", "scenario": "audio"}
+{"input": "do add this on my calendar", "massive_id": "9112", "scenario": "calendar"}
+{"input": "tell me what shops are nearby", "massive_id": "11959", "scenario": "recommendation"}
+{"input": "notify me when i am supposed to attend the dance recital on march fifth", "massive_id": "7324", "scenario": "calendar"}
+{"input": "what days do i have booked", "massive_id": "9121", "scenario": "calendar"}
+{"input": "is there a chili cook off this weekend", "massive_id": "8508", "scenario": "calendar"}
+{"input": "order take-out from pizza restaurant", "massive_id": "5490", "scenario": "takeaway"}
+{"input": "i have to go to a meting on friday at noon can you remind me", "massive_id": "8397", "scenario": "calendar"}
+{"input": "be mute", "massive_id": "4726", "scenario": "audio"}
+{"input": "did angelina jolie leave brad pitt", "massive_id": "14605", "scenario": "qa"}
+{"input": "what important dates are there in my calendar this month", "massive_id": "6874", "scenario": "calendar"}
+{"input": "open remainder and find meeting time", "massive_id": "8957", "scenario": "calendar"}
+{"input": "add events", "massive_id": "8989", "scenario": "calendar"}
+{"input": "add a reminder to my calendar every year on this date", "massive_id": "7004", "scenario": "calendar"}
+{"input": "when is the next warm day", "massive_id": "4531", "scenario": "weather"}
+{"input": "what's the price of ge right now", "massive_id": "14873", "scenario": "qa"}
+{"input": "do i have alarms set", "massive_id": "2872", "scenario": "alarm"}
+{"input": "show reminders", "massive_id": "6981", "scenario": "calendar"}
+{"input": "please tell me the main points of my two hundred meeting from this afternoon", "massive_id": "8490", "scenario": "calendar"}
+{"input": "what's up today", "massive_id": "7824", "scenario": "calendar"}
+{"input": "what's the average elevation of the united states", "massive_id": "13788", "scenario": "qa"}
+{"input": "order two pizzas from dominoes", "massive_id": "5827", "scenario": "takeaway"}
+{"input": "where is the kiss concert", "massive_id": "8672", "scenario": "calendar"}
+{"input": "what is next on my calendar", "massive_id": "6791", "scenario": "calendar"}
+{"input": "please unmute yourself", "massive_id": "5284", "scenario": "audio"}
+{"input": "do i have any meeting today", "massive_id": "6924", "scenario": "calendar"}
+{"input": "do i have a meeting this afternoon", "massive_id": "8782", "scenario": "calendar"}
+{"input": "do i have anything planned today", "massive_id": "8794", "scenario": "calendar"}
+{"input": "kickball is over i do not need the alarm for kickball on wednesday evening any longer", "massive_id": "3905", "scenario": "alarm"}
+{"input": "ok google schedule a meeting with the v. p. of the department on the twenty first of march two thousand and seventeen", "massive_id": "9002", "scenario": "calendar"}
+{"input": "delete meeting scheduled with john on twenty one march", "massive_id": "9094", "scenario": "calendar"}
+{"input": "please feed that i have meeting at five p. m.", "massive_id": "7298", "scenario": "calendar"}
+{"input": "please set a meeting to discuss terrorism with fred on the next available meeting day", "massive_id": "7598", "scenario": "calendar"}
+{"input": "what events are scheduled for this weekend in my area", "massive_id": "12023", "scenario": "recommendation"}
+{"input": "how far is florida from north carolina", "massive_id": "13775", "scenario": "qa"}
+{"input": "what did i get emailed about this week", "massive_id": "16368", "scenario": "email"}
+{"input": "set reminder for tomorrow for this item", "massive_id": "7541", "scenario": "calendar"}
+{"input": "remind me to look at the pasta in thirty minutes", "massive_id": "6812", "scenario": "calendar"}
+{"input": "remind me tonight to pick up my dry cleaning at eight p. m.", "massive_id": "7559", "scenario": "calendar"}
+{"input": "reminder", "massive_id": "4699", "scenario": "alarm"}
+{"input": "olly has mom sent me any emails", "massive_id": "16539", "scenario": "email"}
+{"input": "which route has less traffic today", "massive_id": "12885", "scenario": "transport"}
+{"input": "mute for volume", "massive_id": "3455", "scenario": "audio"}
+{"input": "is it joes birthday soon", "massive_id": "16242", "scenario": "email"}
+{"input": "what is my schedule for tomorrow morning", "massive_id": "8495", "scenario": "calendar"}
+{"input": "do you know the weather", "massive_id": "4689", "scenario": "weather"}
+{"input": "at what time have you set alarm for me", "massive_id": "5982", "scenario": "alarm"}
+{"input": "alexa give me my to do list for today", "massive_id": "7656", "scenario": "calendar"}
+{"input": "please define forensic", "massive_id": "12961", "scenario": "qa"}
+{"input": "mute speakers please", "massive_id": "3854", "scenario": "audio"}
+{"input": "iphone", "massive_id": "5798", "scenario": "news"}
+{"input": "add a lunch with mike", "massive_id": "7664", "scenario": "calendar"}
+{"input": "add this event with this people", "massive_id": "7156", "scenario": "calendar"}
+{"input": "send a message to national grid that the power is out again", "massive_id": "15474", "scenario": "social"}
+{"input": "evaporated", "massive_id": "9988", "scenario": "cooking"}
+{"input": "have you added a meeting with tom tomorrow at nine p. m.", "massive_id": "6827", "scenario": "calendar"}
+{"input": "read me a news article about jeff sessions", "massive_id": "3129", "scenario": "news"}
+{"input": "do i have anything planned", "massive_id": "7189", "scenario": "calendar"}
+{"input": "send mom an email now", "massive_id": "16377", "scenario": "email"}
+{"input": "what is the current weather condition in my place", "massive_id": "2178", "scenario": "weather"}
+{"input": "do i have any events scheduled today", "massive_id": "8691", "scenario": "calendar"}
+{"input": "any activity in the area", "massive_id": "12047", "scenario": "recommendation"}
+{"input": "when can we eat", "massive_id": "2164", "scenario": "takeaway"}
+{"input": "add work out to the calendar for monday through friday from five to six hundred am", "massive_id": "8327", "scenario": "calendar"}
+{"input": "anything interesting from bob's news", "massive_id": "2548", "scenario": "news"}
+{"input": "how long until my next doctor appointment", "massive_id": "8337", "scenario": "calendar"}
+{"input": "am i free on sunday day", "massive_id": "8092", "scenario": "calendar"}
+{"input": "look up in contacts", "massive_id": "17089", "scenario": "email"}
+{"input": "reset all events in calendar", "massive_id": "9092", "scenario": "calendar"}
+{"input": "set first week of june as holiday in my calendar", "massive_id": "6746", "scenario": "calendar"}
+{"input": "delete my eight p. m. alarm", "massive_id": "5435", "scenario": "alarm"}
+{"input": "set this before event", "massive_id": "7651", "scenario": "calendar"}
+{"input": "from dollar to euro", "massive_id": "13896", "scenario": "qa"}
+{"input": "olly cancel alarms", "massive_id": "5099", "scenario": "alarm"}
+{"input": "show up the events for me today", "massive_id": "6851", "scenario": "calendar"}
+{"input": "when and where is june's birthday party", "massive_id": "8338", "scenario": "calendar"}
+{"input": "find shoe shopping near my home", "massive_id": "12115", "scenario": "recommendation"}
+{"input": "please provide me with notifications on the election results", "massive_id": "2295", "scenario": "news"}
+{"input": "is this week trash pickup week", "massive_id": "8059", "scenario": "calendar"}
+{"input": "alert me at ten am please", "massive_id": "6084", "scenario": "alarm"}
+{"input": "what events are this week", "massive_id": "6933", "scenario": "calendar"}
+{"input": "what are my reminders for this month", "massive_id": "8458", "scenario": "calendar"}
+{"input": "get rid of my eight am alarm", "massive_id": "562", "scenario": "alarm"}
+{"input": "and the pound is doing how badly against the euro", "massive_id": "14423", "scenario": "qa"}
+{"input": "can you get me news from ny times", "massive_id": "3866", "scenario": "news"}
+{"input": "have i got any alarms set", "massive_id": "1863", "scenario": "alarm"}
+{"input": "tell me to go to the grocery store after work", "massive_id": "8205", "scenario": "calendar"}
+{"input": "what is the financial capital of canada", "massive_id": "12973", "scenario": "qa"}
+{"input": "olly speak loudly", "massive_id": "3591", "scenario": "audio"}
+{"input": "remove finlee's bedtime alarm", "massive_id": "4971", "scenario": "alarm"}
+{"input": "i wanna get up at six am", "massive_id": "5162", "scenario": "alarm"}
+{"input": "remove the board meeting and reschedule for next wednesday", "massive_id": "7148", "scenario": "calendar"}
+{"input": "remind me about the meeting with dentist on the twenty third of may", "massive_id": "9173", "scenario": "calendar"}
+{"input": "set alarm for eight every weekday", "massive_id": "95", "scenario": "alarm"}
+{"input": "contact pizza hut and order a large pizza with ham and mushrooms", "massive_id": "4617", "scenario": "takeaway"}
+{"input": "am i booked for something", "massive_id": "7315", "scenario": "calendar"}
+{"input": "can you check to see if i have any recent email alerts", "massive_id": "16303", "scenario": "email"}
+{"input": "show me my husbands facebook posts today", "massive_id": "15343", "scenario": "social"}
+{"input": "schedule an alarm to wake me up after three hours", "massive_id": "723", "scenario": "alarm"}
+{"input": "what time is friday's doctor's appointment", "massive_id": "7796", "scenario": "calendar"}
+{"input": "don't let me forget to buy a gift for my sister", "massive_id": "8206", "scenario": "calendar"}
+{"input": "when is the wedding scheduled", "massive_id": "7373", "scenario": "calendar"}
+{"input": "tell me what happened today from eight am to nine am", "massive_id": "7552", "scenario": "news"}
+{"input": "update my status", "massive_id": "15741", "scenario": "social"}
+{"input": "delete the alarm i just set", "massive_id": "201", "scenario": "alarm"}
+{"input": "do i have any new tinder matches", "massive_id": "13938", "scenario": "calendar"}
+{"input": "my weekly plan", "massive_id": "6414", "scenario": "calendar"}
+{"input": "check for emails from steve", "massive_id": "16353", "scenario": "email"}
+{"input": "add my doctor appointment for the fifteenth", "massive_id": "7097", "scenario": "calendar"}
+{"input": "remove all the events on dec twenty sixth", "massive_id": "9178", "scenario": "calendar"}
+{"input": "set an alarm for me at eight am", "massive_id": "416", "scenario": "alarm"}
+{"input": "schedule my meeting with tom cruise today evening at six p. m.", "massive_id": "8368", "scenario": "calendar"}
+{"input": "please give me update of cricket", "massive_id": "1764", "scenario": "news"}
+{"input": "where is baseball practice happening tomorrow", "massive_id": "7858", "scenario": "calendar"}
+{"input": "clear my entire calendar", "massive_id": "7078", "scenario": "calendar"}
+{"input": "how many meetings do i have next week", "massive_id": "8046", "scenario": "calendar"}
+{"input": "what are my alarms", "massive_id": "4724", "scenario": "alarm"}
+{"input": "what are the events taking place in new york today", "massive_id": "11647", "scenario": "recommendation"}
+{"input": "is mothers day on a sunday", "massive_id": "8768", "scenario": "calendar"}
+{"input": "open my reminders", "massive_id": "7802", "scenario": "calendar"}
+{"input": "cancel my birthday party", "massive_id": "8981", "scenario": "calendar"}
+{"input": "i need to get up at ten tomorrow", "massive_id": "4319", "scenario": "alarm"}
+{"input": "what is the weather forecast for today", "massive_id": "4525", "scenario": "weather"}
+{"input": "olly help me remember to call janice at four p. m.", "massive_id": "6816", "scenario": "calendar"}
+{"input": "list the latest apple stock prices", "massive_id": "13673", "scenario": "qa"}
+{"input": "what is my schedule for june fourteenth two thousand and seventeen", "massive_id": "8859", "scenario": "calendar"}
+{"input": "olly find me a zoo or animal park in chicago that open this weekend", "massive_id": "11869", "scenario": "recommendation"}
+{"input": "what reminders do i have currently", "massive_id": "9060", "scenario": "calendar"}
+{"input": "speak louder please", "massive_id": "3140", "scenario": "audio"}
+{"input": "remove my next scheduled appointment please", "massive_id": "8276", "scenario": "calendar"}
+{"input": "show alarms", "massive_id": "205", "scenario": "alarm"}
+{"input": "tell me when the event starts", "massive_id": "8633", "scenario": "calendar"}
+{"input": "start reply", "massive_id": "17015", "scenario": "email"}
+{"input": "show chicken tikka recipe", "massive_id": "10189", "scenario": "cooking"}
+{"input": "set an alarm for five o'clock this evening labeled taxi", "massive_id": "5793", "scenario": "alarm"}
+{"input": "twelve am removed", "massive_id": "1183", "scenario": "alarm"}
+{"input": "delete my meeting for two o'clock p. m. today", "massive_id": "8562", "scenario": "calendar"}
+{"input": "could you delete all events on my calendar", "massive_id": "8180", "scenario": "calendar"}
+{"input": "cancel my eight am alarm", "massive_id": "561", "scenario": "alarm"}
+{"input": "enter silence mode", "massive_id": "5549", "scenario": "audio"}
+{"input": "please add shopping at mall on twenty six march at twelve p. m.", "massive_id": "8398", "scenario": "calendar"}
+{"input": "tell me what reminders i have for today", "massive_id": "8801", "scenario": "calendar"}
+{"input": "do i have any reminders", "massive_id": "6784", "scenario": "calendar"}
+{"input": "what do i have to do on monday", "massive_id": "7753", "scenario": "calendar"}
+{"input": "send a reply to the last email", "massive_id": "16630", "scenario": "email"}
+{"input": "when does the train arrive at kings cross station", "massive_id": "12880", "scenario": "transport"}
+{"input": "tell me the soup of the day at panera bread restaurant", "massive_id": "13325", "scenario": "takeaway"}
+{"input": "artificial intelligence", "massive_id": "6610", "scenario": "news"}
+{"input": "hey olly on the twentieth clear my calendar", "massive_id": "8371", "scenario": "calendar"}
+{"input": "have i received any emails about jared's birthday", "massive_id": "16616", "scenario": "email"}
+{"input": "please delete all my calendar events", "massive_id": "7620", "scenario": "calendar"}
+{"input": "is there an alarm at four am", "massive_id": "4108", "scenario": "alarm"}
+{"input": "format the calendar", "massive_id": "7962", "scenario": "calendar"}
+{"input": "can you schedule me for a hair cut on april first in saskatoon", "massive_id": "7227", "scenario": "calendar"}
+{"input": "tell me about the alarm timings", "massive_id": "5867", "scenario": "alarm"}
+{"input": "set a recurring event in my calendar", "massive_id": "7754", "scenario": "calendar"}
+{"input": "i can barely hear you", "massive_id": "261", "scenario": "audio"}
+{"input": "show me my alarms i have set", "massive_id": "3162", "scenario": "alarm"}
+{"input": "give me my facebook update every three hours", "massive_id": "15205", "scenario": "social"}
+{"input": "repeat alarm", "massive_id": "7577", "scenario": "alarm"}
+{"input": "what is the size of a small cub", "massive_id": "14353", "scenario": "qa"}
+{"input": "open email for unread mails", "massive_id": "16169", "scenario": "email"}
+{"input": "set event on repeat", "massive_id": "7514", "scenario": "calendar"}
+{"input": "delete all of my appointments with doctor smith this week", "massive_id": "7681", "scenario": "calendar"}
+{"input": "remove seven am alarm", "massive_id": "5434", "scenario": "alarm"}
+{"input": "good", "massive_id": "6887", "scenario": "calendar"}
+{"input": "do i have any new tweets", "massive_id": "15327", "scenario": "social"}
+{"input": "what time does my next meeting start", "massive_id": "8041", "scenario": "calendar"}
+{"input": "cancel my meeting on the fourteenth", "massive_id": "8146", "scenario": "calendar"}
+{"input": "show me tomorrow's weather in this area", "massive_id": "5720", "scenario": "weather"}
+{"input": "what is computer game", "massive_id": "13267", "scenario": "qa"}
+{"input": "please add an event to my schedule", "massive_id": "7835", "scenario": "calendar"}
+{"input": "turn up the sound", "massive_id": "5511", "scenario": "audio"}
+{"input": "book me a cab olly", "massive_id": "12124", "scenario": "transport"}
+{"input": "when are holiday in current month", "massive_id": "8941", "scenario": "calendar"}
+{"input": "erase my calendar", "massive_id": "7878", "scenario": "calendar"}
+{"input": "what alarms will wake me up tomorrow", "massive_id": "846", "scenario": "alarm"}
+{"input": "could you speak a little more softly", "massive_id": "1716", "scenario": "audio"}
+{"input": "add event every second friday of the month", "massive_id": "8615", "scenario": "calendar"}
+{"input": "fast and the furious", "massive_id": "12105", "scenario": "recommendation"}
+{"input": "alarm time for twelve p. m.", "massive_id": "5042", "scenario": "alarm"}

@@ -1,0 +1,85 @@
+{
+ "items": 1403,
+ "from_routing": 1361,
+ "long_over_snippet_rows": 34,
+ "long_recovered_full": 21,
+ "from_history_slash": 21,
+ "history_slash_not_in_spec": {
+  "/archive": 79,
+  "/reload": 77,
+  "/agent": 44,
+  "/exit": 32,
+  "/queue": 6,
+  "/unarchive": 5,
+  "/bin/sh:": 4,
+  "/sub": 4,
+  "/steps": 4,
+  "/do": 3,
+  "/LOG": 2,
+  "/reloa": 2,
+  "/usr/bin/python3:": 2,
+  "/opt/yarn-v1.22.22.venv/usr/bin/python3/bin/python3#!/bin/sh#": 2,
+  "/usr/bin/sh:": 2
+ },
+ "secret_redacted_routing": 0,
+ "split_sizes": {
+  "train": 872,
+  "val": 128,
+  "test": 281
+ },
+ "split_bounds": {
+  "train": [
+   "2026-12-03T23:49:30.065430+07:00",
+   "2026-12-18T10:07:40.728144+00:00"
+  ],
+  "val": [
+   "2026-12-18T10:10:18.316965+00:00",
+   "2026-12-19T09:28:13.721516+00:00"
+  ],
+  "test": [
+   "2026-12-19T09:28:50.742100+00:00",
+   "2026-12-22T09:49:15.366286+00:00"
+  ]
+ },
+ "stage12_dropped_from": {
+  "train": 110,
+  "val": 12
+ },
+ "stage12_in_test": 28,
+ "strata": {
+  "train": {
+   "slash": 20,
+   "short": 56,
+   "long": 240,
+   "vi": 64,
+   "offered": 482,
+   "longfull": 10
+  },
+  "val": {
+   "longfull": 5,
+   "offered": 73,
+   "long": 40,
+   "vi": 5,
+   "short": 4,
+   "slash": 1
+  },
+  "test": {
+   "short": 25,
+   "offered": 133,
+   "longfull": 6,
+   "long": 91,
+   "vi": 26
+  }
+ },
+ "escalated": {
+  "train": 0,
+  "val": 0,
+  "test": 19
+ },
+ "diff": {
+  "train": 214,
+  "val": 24,
+  "test": 51
+ },
+ "test_sha256": "9f245b8c0eb054dbf62a96bcbef8d228157b0711be5de0b894c9b85954d9109d"
+}

@@ -1,0 +1,265 @@
+{
+  "dev_sha256": "18b3a0c6cdd2a36926366440d29ec1ad966e79dc33403f83eafa76eea247b56c",
+  "families": {
+    "baseline": {
+      "1.0": {
+        "label_acc": 60.38,
+        "macro_label_acc": 58.95,
+        "exact": 50.94,
+        "per_class_label_acc": {
+          "create_event": 50.0,
+          "set_reminder": 64.29,
+          "missing_calendar": 79.45,
+          "missing_volume": 72.73,
+          "out_of_scope": 28.3
+        },
+        "day_acc_tool_items": 54.76,
+        "abstain_rate": 71.7,
+        "abstain_on_tool_items": 14,
+        "n_tool_items": 42
+      },
+      "0.75": {
+        "label_acc": 60.85,
+        "macro_label_acc": 62.21,
+        "exact": 49.53,
+        "per_class_label_acc": {
+          "create_event": 57.14,
+          "set_reminder": 78.57,
+          "missing_calendar": 78.08,
+          "missing_volume": 72.73,
+          "out_of_scope": 24.53
+        },
+        "day_acc_tool_items": 54.76,
+        "abstain_rate": 66.04,
+        "abstain_on_tool_items": 10,
+        "n_tool_items": 42
+      },
+      "0.5": {
+        "label_acc": 59.43,
+        "macro_label_acc": 61.98,
+        "exact": 47.17,
+        "per_class_label_acc": {
+          "create_event": 64.29,
+          "set_reminder": 78.57,
+          "missing_calendar": 73.97,
+          "missing_volume": 70.45,
+          "out_of_scope": 22.64
+        },
+        "day_acc_tool_items": 57.14,
+        "abstain_rate": 59.91,
+        "abstain_on_tool_items": 5,
+        "n_tool_items": 42
+      },
+      "0.25": {
+        "label_acc": 54.72,
+        "macro_label_acc": 59.55,
+        "exact": 41.98,
+        "per_class_label_acc": {
+          "create_event": 64.29,
+          "set_reminder": 85.71,
+          "missing_calendar": 67.12,
+          "missing_volume": 63.64,
+          "out_of_scope": 16.98
+        },
+        "day_acc_tool_items": 57.14,
+        "abstain_rate": 51.89,
+        "abstain_on_tool_items": 2,
+        "n_tool_items": 42
+      },
+      "0.1": {
+        "label_acc": 49.53,
+        "macro_label_acc": 55.79,
+        "exact": 36.79,
+        "per_class_label_acc": {
+          "create_event": 64.29,
+          "set_reminder": 85.71,
+          "missing_calendar": 58.9,
+          "missing_volume": 56.82,
+          "out_of_scope": 13.21
+        },
+        "day_acc_tool_items": 57.14,
+        "abstain_rate": 45.28,
+        "abstain_on_tool_items": 2,
+        "n_tool_items": 42
+      }
+    },
+    "primary": {
+      "1.0": {
+        "label_acc": 59.43,
+        "macro_label_acc": 53.8,
+        "exact": 55.19,
+        "per_class_label_acc": {
+          "create_event": 25.0,
+          "set_reminder": 42.86,
+          "missing_calendar": 69.86,
+          "missing_volume": 84.09,
+          "out_of_scope": 47.17
+        },
+        "day_acc_tool_items": 30.95,
+        "abstain_rate": 83.96,
+        "abstain_on_tool_items": 28,
+        "n_tool_items": 42
+      },
+      "0.75": {
+        "label_acc": 59.43,
+        "macro_label_acc": 54.57,
+        "exact": 54.25,
+        "per_class_label_acc": {
+          "create_event": 32.14,
+          "set_reminder": 42.86,
+          "missing_calendar": 68.49,
+          "missing_volume": 84.09,
+          "out_of_scope": 45.28
+        },
+        "day_acc_tool_items": 35.71,
+        "abstain_rate": 81.13,
+        "abstain_on_tool_items": 26,
+        "n_tool_items": 42
+      },
+      "0.5": {
+        "label_acc": 58.02,
+        "macro_label_acc": 54.17,
+        "exact": 51.89,
+        "per_class_label_acc": {
+          "create_event": 39.29,
+          "set_reminder": 42.86,
+          "missing_calendar": 65.75,
+          "missing_volume": 79.55,
+          "out_of_scope": 43.4
+        },
+        "day_acc_tool_items": 40.48,
+        "abstain_rate": 75.47,
+        "abstain_on_tool_items": 22,
+        "n_tool_items": 42
+      },
+      "0.25": {
+        "label_acc": 57.08,
+        "macro_label_acc": 56.71,
+        "exact": 48.58,
+        "per_class_label_acc": {
+          "create_event": 50.0,
+          "set_reminder": 57.14,
+          "missing_calendar": 60.27,
+          "missing_volume": 72.73,
+          "out_of_scope": 43.4
+        },
+        "day_acc_tool_items": 47.62,
+        "abstain_rate": 68.4,
+        "abstain_on_tool_items": 16,
+        "n_tool_items": 42
+      },
+      "0.1": {
+        "label_acc": 50.47,
+        "macro_label_acc": 54.49,
+        "exact": 40.09,
+        "per_class_label_acc": {
+          "create_event": 57.14,
+          "set_reminder": 71.43,
+          "missing_calendar": 49.32,
+          "missing_volume": 56.82,
+          "out_of_scope": 37.74
+        },
+        "day_acc_tool_items": 57.14,
+        "abstain_rate": 53.3,
+        "abstain_on_tool_items": 11,
+        "n_tool_items": 42
+      }
+    },
+    "B": {
+      "1.0": {
+        "label_acc": 52.83,
+        "macro_label_acc": 57.75,
+        "exact": 46.7,
+        "per_class_label_acc": {
+          "create_event": 28.57,
+          "set_reminder": 85.71,
+          "missing_calendar": 23.29,
+          "missing_volume": 56.82,
+          "out_of_scope": 94.34
+        },
+        "day_acc_tool_items": 45.24,
+        "abstain_rate": 86.32,
+        "abstain_on_tool_items": 22,
+        "n_tool_items": 42
+      },
+      "0.75": {
+        "label_acc": 52.83,
+        "macro_label_acc": 58.9,
+        "exact": 46.23,
+        "per_class_label_acc": {
+          "create_event": 28.57,
+          "set_reminder": 92.86,
+          "missing_calendar": 21.92,
+          "missing_volume": 56.82,
+          "out_of_scope": 94.34
+        },
+        "day_acc_tool_items": 47.62,
+        "abstain_rate": 84.43,
+        "abstain_on_tool_items": 21,
+        "n_tool_items": 42
+      },
+      "0.5": {
+        "label_acc": 52.83,
+        "macro_label_acc": 59.78,
+        "exact": 45.28,
+        "per_class_label_acc": {
+          "create_event": 35.71,
+          "set_reminder": 92.86,
+          "missing_calendar": 19.18,
+          "missing_volume": 56.82,
+          "out_of_scope": 94.34
+        },
+        "day_acc_tool_items": 52.38,
+        "abstain_rate": 81.6,
+        "abstain_on_tool_items": 19,
+        "n_tool_items": 42
+      },
+      "0.25": {
+        "label_acc": 51.89,
+        "macro_label_acc": 59.57,
+        "exact": 44.34,
+        "per_class_label_acc": {
+          "create_event": 39.29,
+          "set_reminder": 92.86,
+          "missing_calendar": 16.44,
+          "missing_volume": 56.82,
+          "out_of_scope": 92.45
+        },
+        "day_acc_tool_items": 54.76,
+        "abstain_rate": 78.3,
+        "abstain_on_tool_items": 18,
+        "n_tool_items": 42
+      },
+      "0.1": {
+        "label_acc": 52.83,
+        "macro_label_acc": 63.19,
+        "exact": 42.45,
+        "per_class_label_acc": {
+          "create_event": 57.14,
+          "set_reminder": 100,
+          "missing_calendar": 13.7,
+          "missing_volume": 54.55,
+          "out_of_scope": 90.57
+        },
+        "day_acc_tool_items": 66.67,
+        "abstain_rate": 71.23,
+        "abstain_on_tool_items": 12,
+        "n_tool_items": 42
+      }
+    }
+  },
+  "scales": {
+    "baseline_dev": 0.75,
+    "A": 1.0,
+    "B": 1.0,
+    "C": 1.0
+  },
+  "arm_dev_label_acc": {
+    "A": 59.43,
+    "B": 52.83,
+    "C": 52.83
+  },
+  "baseline_dev_label_acc": 60.85,
+  "chosen": "A",
+  "rule": "for each of baseline, A, C: s = argmax massive_dev label accuracy (tie -> larger s); chosen arm = argmax massive_dev label accuracy over {A, B, C} (tie -> A, then B, then C)"
+}

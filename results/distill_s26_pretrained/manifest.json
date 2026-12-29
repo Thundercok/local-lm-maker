@@ -1,0 +1,36 @@
+{
+  "n": 386,
+  "by_kind": {
+    "set_volume": 45,
+    "missing_reminder": 25,
+    "create_event": 32,
+    "set_timer": 45,
+    "missing_volume": 25,
+    "missing_convert": 9,
+    "out_of_scope": 100,
+    "missing_event": 21,
+    "convert_units": 45,
+    "missing_timer": 25,
+    "set_reminder": 14
+  },
+  "available": {
+    "out_of_scope": 2698,
+    "set_timer": 78,
+    "missing_timer": 40,
+    "missing_reminder": 96,
+    "set_reminder": 14,
+    "missing_event": 21,
+    "set_volume": 54,
+    "missing_volume": 62,
+    "convert_units": 64,
+    "missing_convert": 9,
+    "create_event": 32
+  },
+  "seed": 26,
+  "test_sha256": "c2b8e439f11c6ec799369bc1ddce8056431fe2d3e99a366ce42e2e1487e74ae7",
+  "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "prereg_sha256": "7c9bbbd8130a7667bf970b47426694f59eea1340ed82b11500c9d60a0865d5c8",
+  "source": "https://github.com/clinc/oos-eval data/data_full.json @ 828f8093932c8fe6ca7936c3d2e52903b1c523de",
+  "license": "CC BY 3.0",
+  "frozen_at": "2026-12-29T13:50:28"
+}

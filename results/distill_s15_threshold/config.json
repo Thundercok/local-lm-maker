@@ -1,0 +1,5 @@
+{
+ "stage": 15,
+ "fixed_before_scoring": "Stage 15: a cost-based operating point for the stage-14 edit score (flag prompts likely to need file edits).\n\nNo refit: uses the stage-14 students and the stage-11 `final` student as they are. Private data stays in runs/.\n\nFixed before scoring:\n  scores    edits_ctx and edits_text: P(yes); final_mapped: summed P(route_cheap/routine/complex); keyword rule: 0/1.\n  threshold per score, on val only: the highest threshold whose val recall of edits is >= the target (70%, also 50%).\n  test      the stage-13/14 frozen test (sha checked), same targets as stage 14. This is the test's second use for these\n            models (stage 14 scored them at argmax); nothing is tuned on it.\n  report    flag rate, recall, precision, and lift = precision / base rate; bootstrap 95% CI (2,000 draws, seed 15) of the\n            precision difference ctx - final_mapped at the 70% target.\n\n  python -m tool_lm.distill.stage15\n",
+ "test_sha256": "9f245b8c0eb054dbf62a96bcbef8d228157b0711be5de0b894c9b85954d9109d"
+}

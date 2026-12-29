@@ -1,0 +1,54 @@
+{
+  "note": "ensemble@n vs each single seed at n=2670 (stage 19); seeds 42,1,2; fixed = ensemble right, single wrong",
+  "335": [
+    {
+      "fixed": 71,
+      "broken": 60,
+      "p": 0.38
+    },
+    {
+      "fixed": 50,
+      "broken": 67,
+      "p": 0.14
+    },
+    {
+      "fixed": 39,
+      "broken": 75,
+      "p": 0.00096
+    }
+  ],
+  "670": [
+    {
+      "fixed": 46,
+      "broken": 45,
+      "p": 1.0
+    },
+    {
+      "fixed": 31,
+      "broken": 58,
+      "p": 0.0055
+    },
+    {
+      "fixed": 30,
+      "broken": 76,
+      "p": 9.1e-06
+    }
+  ],
+  "1340": [
+    {
+      "fixed": 60,
+      "broken": 40,
+      "p": 0.057
+    },
+    {
+      "fixed": 43,
+      "broken": 51,
+      "p": 0.47
+    },
+    {
+      "fixed": 35,
+      "broken": 62,
+      "p": 0.008
+    }
+  ]
+}

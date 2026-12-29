@@ -1,0 +1,49 @@
+{
+ "stage": 12,
+ "question": "how do the students and the teacher do on the user's real RAT prompts, labelled by the user?",
+ "written_before_labelling_and_scoring": true,
+ "data": {
+  "source": "~/.local/state/rat routing.jsonl + sessions (read-only), 2026-12-11..2026-12-23",
+  "sampler": "tool_lm/distill/stage12_sample.py, seed 12",
+  "n": 150,
+  "strata_quota": {
+   "offered": 25,
+   "slash": 15,
+   "vi": 30,
+   "short": 30,
+   "long": 50
+  },
+  "strata_taken": {
+   "offered": 25,
+   "slash": 5,
+   "vi": 30,
+   "short": 30,
+   "long": 60
+  },
+  "excluded": "real_v1 test 200 (labelled by Claude earlier), duplicates, exact matches with any train/pool/test/rewrite input",
+  "redaction": "RAT rat.secret_guard on prompts and previous replies (0 prompts needed it)",
+  "frozen_sha256": "aa6d1c85b07aa354f6c44ac4a8d489587252fceb23553a6c723f0de172a52c16",
+  "privacy": "private user data; stays under git-ignored runs/distill_s12_real; no prompt text in RESULTS.md or docs"
+ },
+ "arms": {
+  "final": "stage-11 final recipe student (base + 90 + 20 top-up + pooled4 rewrites + top-up rewrites)",
+  "a0": "no-human-labels student (base only)",
+  "teacher": "Qwen3-8B-4bit via tool_lm/distill/label.py, spec v2, prompt only"
+ },
+ "scoring": {
+  "one_shot": "each arm scored once on the frozen 150 after the labels are in",
+  "primary": "outcome-labelled subset of the frozen 150: repo recall and exact tier; McNemar final vs a0",
+  "also": [
+   "accuracy per stratum and per label group",
+   "unsure rate and none_fits rate",
+   "teacher accuracy and McNemar vs each student",
+   "escalate threshold tau = 5th percentile of the student's max-prob on val (as stage 8): coverage and accuracy on covered items",
+   "the natural mix is 52% offered options (608/1161 candidates); the sample caps them at 25/150, so per-stratum numbers are given and the overall number is not traffic-weighted"
+  ]
+ },
+ "revised_2026-12-26": {
+  "why": "the user will not label; human labels dropped before any label or score existed. label_me.html deleted.",
+  "labels": "automatic only: logged outcome (agent diff -> repo + size tier), explicit slash commands, teacher 5-sample self-consistency (>=4/5)",
+  "fixed_before_scoring": "see tool_lm/distill/stage12.py docstring (thresholds, arms, tau rule)"
+ }
+}

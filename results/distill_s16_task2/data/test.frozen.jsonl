@@ -1,0 +1,400 @@
+{"input": "begin a countdown of 68 minutes thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":68}}", "kind": "set_timer"}
+{"input": "ok finish the job thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ok dig up files about chemistry homework asap", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"chemistry homework\"}}", "kind": "search_files"}
+{"input": "shift recipes.jpg over to Projects", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"recipes.jpg\"}}", "kind": "move_file"}
+{"input": "draft a note titled yoga class under Desktop asap", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Desktop\",\"title\":\"yoga class\"}}", "kind": "create_note+opt"}
+{"input": "give me a countdown of 57 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":57}}", "kind": "set_timer"}
+{"input": "ok hunt through my files", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "ok don't let me forget to buy milk on saturday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"buy milk\"}}", "kind": "set_reminder"}
+{"input": "get me a taxi to Paris thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ensure i remember to feed the cat tomorrow thank you", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"feed the cat\"}}", "kind": "set_reminder"}
+{"input": "load taxes_2025.pdf for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.pdf\"}}", "kind": "open_file"}
+{"input": "nudge me to pay rent on saturday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"pay rent\"}}", "kind": "set_reminder"}
+{"input": "could you alert me after 88 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":88}}", "kind": "set_timer"}
+{"input": "ok what is 6.34 ounces expressed in grams", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"ounces\",\"to_unit\":\"grams\",\"value\":6.34}}", "kind": "convert_units"}
+{"input": "i need you to don't let me forget to pay rent on monday from 2pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"pay rent\",\"time\":\"2pm\"}}", "kind": "set_reminder+opt"}
+{"input": "let me see syllabus.pptx", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"syllabus.pptx\"}}", "kind": "open_file"}
+{"input": "view syllabus.jpg", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"syllabus.jpg\"}}", "kind": "open_file"}
+{"input": "ok relocate lease.pptx to Receipts thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Receipts\",\"path\":\"lease.pptx\"}}", "kind": "move_file"}
+{"input": "ok load invoice_march.pdf for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice_march.pdf\"}}", "kind": "open_file"}
+{"input": "could you don't let me forget on thursday asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "nudge me to feed the cat on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"feed the cat\"}}", "kind": "set_reminder"}
+{"input": "begin a countdown of 78 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":78}}", "kind": "set_timer"}
+{"input": "express 397 gallons in liters asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":397}}", "kind": "convert_units"}
+{"input": "recalculate it as celsius thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "fire up Safari", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "pay my electricity bill thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "could you count down for eggs", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "transfer meeting_notes.pdf into Desktop", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"meeting_notes.pdf\"}}", "kind": "move_file"}
+{"input": "relocate budget.pptx", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "could you count down for tea asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "just make it happen thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "calendar entry book club on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"book club\"}}", "kind": "create_event"}
+{"input": "let me see trip_plan.pptx", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"trip_plan.pptx\"}}", "kind": "open_file"}
+{"input": "could you nudge me to feed the cat tomorrow asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"feed the cat\"}}", "kind": "set_reminder"}
+{"input": "express 319 ounces in grams asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"ounces\",\"to_unit\":\"grams\",\"value\":319}}", "kind": "convert_units"}
+{"input": "could you bump the sound level to 94 thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":94}}", "kind": "set_volume"}
+{"input": "i need you to nudge me to call mom on monday from 11:15am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"call mom\",\"time\":\"11:15am\"}}", "kind": "set_reminder+opt"}
+{"input": "ok fire up Safari", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "transfer thesis_draft.pages into Projects asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"thesis_draft.pages\"}}", "kind": "move_file"}
+{"input": "jot down a note called parent teacher night asap", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"parent teacher night\"}}", "kind": "create_note"}
+{"input": "text Linh that i am late", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to what is 6.79 gallons expressed in liters thank you", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":6.79}}", "kind": "convert_units"}
+{"input": "could you hunt through my files thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "i need you to scan for wifi password", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"wifi password\"}}", "kind": "search_files"}
+{"input": "repeat what you did before", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ok repeat what you did before thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "write a fresh note named team standup thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team standup\"}}", "kind": "create_note"}
+{"input": "locate anything on tax receipts within Projects asap", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Projects\",\"query\":\"tax receipts\"}}", "kind": "search_files+opt"}
+{"input": "i need you to draft a note titled budget meeting within Taxes", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Taxes\",\"title\":\"budget meeting\"}}", "kind": "create_note+opt"}
+{"input": "jot down a note thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "view meeting_notes.csv asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"meeting_notes.csv\"}}", "kind": "open_file"}
+{"input": "adjust sound to 23", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":23}}", "kind": "set_volume"}
+{"input": "dig up files about lecture slides", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lecture slides\"}}", "kind": "search_files"}
+{"input": "ok log team standup in my calendar on sunday starting 11:15am thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"11:15am\",\"title\":\"team standup\"}}", "kind": "create_event+opt"}
+{"input": "could you express 4.3 feet somehow", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "could you give me a countdown of 58 minutes labelled break thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"break\",\"minutes\":58}}", "kind": "set_timer+opt"}
+{"input": "i need you to switch to Spotify", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "could you transfer it into Inbox asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "could you hunt for meeting recording asap", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"meeting recording\"}}", "kind": "search_files"}
+{"input": "could you locate anything on tax receipts within Desktop thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Desktop\",\"query\":\"tax receipts\"}}", "kind": "search_files+opt"}
+{"input": "let me see taxes_2025.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.csv\"}}", "kind": "open_file"}
+{"input": "bring up cover_letter.jpg thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"cover_letter.jpg\"}}", "kind": "open_file"}
+{"input": "could you bump the sound level to 91", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":91}}", "kind": "set_volume"}
+{"input": "shift thesis_draft.csv over to Receipts", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Receipts\",\"path\":\"thesis_draft.csv\"}}", "kind": "move_file"}
+{"input": "block out time for project review tomorrow asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"project review\"}}", "kind": "create_event"}
+{"input": "i need you to tomorrow car service asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "i need you to pencil in dentist appointment on monday from 11:15am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"11:15am\",\"title\":\"dentist appointment\"}}", "kind": "create_event+opt"}
+{"input": "i need you to block out time for lunch with Sam on friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"lunch with Sam\"}}", "kind": "create_event"}
+{"input": "adjust sound to 23 thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":23}}", "kind": "set_volume"}
+{"input": "dial audio to 63 % thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":63}}", "kind": "set_volume"}
+{"input": "alert me after 74 minutes thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":74}}", "kind": "set_timer"}
+{"input": "hunt through my files thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "i need you to adjust sound to 81 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":81}}", "kind": "set_volume"}
+{"input": "could you don't let me forget on thursday thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "i need you to recalculate 159 inches as cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":159}}", "kind": "convert_units"}
+{"input": "adjust sound to 84", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":84}}", "kind": "set_volume"}
+{"input": "jot down a note called project review", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"project review\"}}", "kind": "create_note"}
+{"input": "get Xcode running thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "log dentist appointment in my calendar tomorrow starting 10am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"10am\",\"title\":\"dentist appointment\"}}", "kind": "create_event+opt"}
+{"input": "i need you to pencil in project review", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "pencil in car service on thursday asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"car service\"}}", "kind": "create_event"}
+{"input": "i need you to log team standup in my calendar on saturday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"team standup\"}}", "kind": "create_event"}
+{"input": "switch to Xcode thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "draft a note within Taxes", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "i need you to dial audio to 39 %", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":39}}", "kind": "set_volume"}
+{"input": "could you relocate budget.jpg to Desktop", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"budget.jpg\"}}", "kind": "move_file"}
+{"input": "i need you to log parent teacher night in my calendar on sunday starting 10am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"10am\",\"title\":\"parent teacher night\"}}", "kind": "create_event+opt"}
+{"input": "nudge me to take my pills on friday from 10am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"take my pills\",\"time\":\"10am\"}}", "kind": "set_reminder+opt"}
+{"input": "draft a note titled project review", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"project review\"}}", "kind": "create_note"}
+{"input": "could you recalculate 455 gallons as liters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":455}}", "kind": "convert_units"}
+{"input": "express 5.68 ounces somehow", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "i need you to bump the sound level to 98 thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":98}}", "kind": "set_volume"}
+{"input": "i need you to block out time on sunday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "could you log lunch with Sam in my calendar on friday from 9am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"9am\",\"title\":\"lunch with Sam\"}}", "kind": "create_event+opt"}
+{"input": "i need you to load lease.pdf for me thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"lease.pdf\"}}", "kind": "open_file"}
+{"input": "block out time for budget meeting tomorrow thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"budget meeting\"}}", "kind": "create_event"}
+{"input": "ok express 3.37 gallons in liters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":3.37}}", "kind": "convert_units"}
+{"input": "i need you to view resume.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"resume.csv\"}}", "kind": "open_file"}
+{"input": "could you ensure i remember to pay rent on saturday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"pay rent\"}}", "kind": "set_reminder"}
+{"input": "count down 75 minutes named eggs", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"eggs\",\"minutes\":75}}", "kind": "set_timer+opt"}
+{"input": "on friday project review", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "i need you to recalculate 5.47 inches as cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":5.47}}", "kind": "convert_units"}
+{"input": "could you express 8.1 inches in cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":8.1}}", "kind": "convert_units"}
+{"input": "could you fire up Terminal thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Terminal\"}}", "kind": "open_app"}
+{"input": "i need you to don't let me forget on tuesday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "transfer budget.pages into Taxes", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Taxes\",\"path\":\"budget.pages\"}}", "kind": "move_file"}
+{"input": "could you scan within Taxes thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "could you get Terminal running asap", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Terminal\"}}", "kind": "open_app"}
+{"input": "i need you to give me a countdown of 97 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":97}}", "kind": "set_timer"}
+{"input": "i need you to bring up the file", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "could you relocate lease.jpg to Receipts", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Receipts\",\"path\":\"lease.jpg\"}}", "kind": "move_file"}
+{"input": "ok dig up files about rent contract", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"rent contract\"}}", "kind": "search_files"}
+{"input": "could you transfer it into Desktop asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "go ahead with that asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "get me a taxi to Hanoi", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "relocate resume.pptx to Receipts asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Receipts\",\"path\":\"resume.pptx\"}}", "kind": "move_file"}
+{"input": "boot up Notes", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Notes\"}}", "kind": "open_app"}
+{"input": "finish the job", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "transfer it into Receipts asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "could you bring up workout_log.csv asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"workout_log.csv\"}}", "kind": "open_file"}
+{"input": "ok ensure i remember to submit the report on wednesday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"submit the report\"}}", "kind": "set_reminder"}
+{"input": "ok nudge me to submit the report", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "could you get me a taxi to Tokyo asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "write a fresh note named yoga class", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"yoga class\"}}", "kind": "create_note"}
+{"input": "could you ensure i remember to take my pills on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "i need you to dig up files about wifi password thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"wifi password\"}}", "kind": "search_files"}
+{"input": "transfer recipes.csv into Projects asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"recipes.csv\"}}", "kind": "move_file"}
+{"input": "adjust sound to 78", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":78}}", "kind": "set_volume"}
+{"input": "ok begin a countdown of 67 minutes named pasta thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pasta\",\"minutes\":67}}", "kind": "set_timer+opt"}
+{"input": "i need you to get me a taxi to Paris thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok you know what to do", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ok give me a countdown of 97 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":97}}", "kind": "set_timer"}
+{"input": "dig up files about rent contract", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"rent contract\"}}", "kind": "search_files"}
+{"input": "shift workout_log.pages over to Desktop thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"workout_log.pages\"}}", "kind": "move_file"}
+{"input": "adjust sound to 84 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":84}}", "kind": "set_volume"}
+{"input": "give me a countdown of 66 minutes named laundry", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laundry\",\"minutes\":66}}", "kind": "set_timer+opt"}
+{"input": "could you recalculate it as celsius thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "ok view that document", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "could you don't let me forget to submit the report tomorrow", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"submit the report\"}}", "kind": "set_reminder"}
+{"input": "i need you to nudge me to call mom on thursday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"call mom\"}}", "kind": "set_reminder"}
+{"input": "recalculate it as meters", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "ok begin a countdown of 73 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":73}}", "kind": "set_timer"}
+{"input": "ok dial audio to 68 %", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":68}}", "kind": "set_volume"}
+{"input": "i need you to adjust sound to 21 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":21}}", "kind": "set_volume"}
+{"input": "ok shift taxes_2025.pages over to Inbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"taxes_2025.pages\"}}", "kind": "move_file"}
+{"input": "recalculate it as cm thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "ok stream a movie on netflix asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "jot down a note called parent teacher night", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"parent teacher night\"}}", "kind": "create_note"}
+{"input": "write a fresh note named car service within Projects thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Projects\",\"title\":\"car service\"}}", "kind": "create_note+opt"}
+{"input": "could you adjust sound to 1 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":1}}", "kind": "set_volume"}
+{"input": "i need you to adjust the sound", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "i need you to load budget.jpg for me thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"budget.jpg\"}}", "kind": "open_file"}
+{"input": "relocate resume.pages to Projects thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"resume.pages\"}}", "kind": "move_file"}
+{"input": "i need you to calendar entry budget meeting on sunday from 3:30pm thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"3:30pm\",\"title\":\"budget meeting\"}}", "kind": "create_event+opt"}
+{"input": "give me a countdown of 57 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":57}}", "kind": "set_timer"}
+{"input": "ok let me see resume.jpg", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"resume.jpg\"}}", "kind": "open_file"}
+{"input": "ok recalculate 155 inches as cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":155}}", "kind": "convert_units"}
+{"input": "reserve a table in Tokyo asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "recalculate it as liters", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "shift cover_letter.pptx over to Inbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"cover_letter.pptx\"}}", "kind": "move_file"}
+{"input": "begin a countdown of 60 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":60}}", "kind": "set_timer"}
+{"input": "could you express 331 gallons in liters thank you", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":331}}", "kind": "convert_units"}
+{"input": "could you don't let me forget to call mom on saturday starting 9am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"call mom\",\"time\":\"9am\"}}", "kind": "set_reminder+opt"}
+{"input": "could you give me a countdown of 57 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":57}}", "kind": "set_timer"}
+{"input": "could you don't let me forget to take my pills tomorrow", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "i need you to alert me after 95 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":95}}", "kind": "set_timer"}
+{"input": "ok alert me after 59 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":59}}", "kind": "set_timer"}
+{"input": "shift budget.jpg over to Taxes asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Taxes\",\"path\":\"budget.jpg\"}}", "kind": "move_file"}
+{"input": "could you dig up files about tax receipts within Receipts", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Receipts\",\"query\":\"tax receipts\"}}", "kind": "search_files+opt"}
+{"input": "jot down a note called car service", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"car service\"}}", "kind": "create_note"}
+{"input": "i need you to count down 79 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":79}}", "kind": "set_timer"}
+{"input": "could you don't let me forget to pay rent today starting 11:15am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"pay rent\",\"time\":\"11:15am\"}}", "kind": "set_reminder+opt"}
+{"input": "i need you to write a fresh note named dentist appointment asap", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"dentist appointment\"}}", "kind": "create_note"}
+{"input": "could you reserve a table in Paris thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to adjust sound to 84", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":84}}", "kind": "set_volume"}
+{"input": "ok nudge me to pay rent on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"pay rent\"}}", "kind": "set_reminder"}
+{"input": "i need you to get Safari running thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "i need you to relocate trip_plan.csv", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "write a fresh note named car service within Taxes", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Taxes\",\"title\":\"car service\"}}", "kind": "create_note+opt"}
+{"input": "bump the sound level to 22", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":22}}", "kind": "set_volume"}
+{"input": "ok get Xcode running thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "boot up Xcode", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "reserve a table in Hanoi", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to pencil in parent teacher night on tuesday asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"parent teacher night\"}}", "kind": "create_event"}
+{"input": "shift invoice_march.jpg over to Desktop asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"invoice_march.jpg\"}}", "kind": "move_file"}
+{"input": "draft a note titled yoga class asap", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"yoga class\"}}", "kind": "create_note"}
+{"input": "view trip_plan.pptx thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"trip_plan.pptx\"}}", "kind": "open_file"}
+{"input": "ok dig up files about wifi password asap", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"wifi password\"}}", "kind": "search_files"}
+{"input": "i need you to get Safari running", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "express 131 fahrenheit in celsius asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":131}}", "kind": "convert_units"}
+{"input": "ok get Xcode running", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "count down 57 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":57}}", "kind": "set_timer"}
+{"input": "i need you to pencil in lunch with Sam thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "relocate trip_plan.csv to Inbox", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"trip_plan.csv\"}}", "kind": "move_file"}
+{"input": "i need you to relocate invoice_march.csv to Taxes", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Taxes\",\"path\":\"invoice_march.csv\"}}", "kind": "move_file"}
+{"input": "begin a countdown of 98 minutes labelled pasta", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pasta\",\"minutes\":98}}", "kind": "set_timer+opt"}
+{"input": "could you transfer it into Projects asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "could you get Spotify running thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "ok shift cover_letter.pptx over to Desktop thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"cover_letter.pptx\"}}", "kind": "move_file"}
+{"input": "let me see lease.pages asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"lease.pages\"}}", "kind": "open_file"}
+{"input": "i need you to pencil in dentist appointment on sunday starting 9am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"9am\",\"title\":\"dentist appointment\"}}", "kind": "create_event+opt"}
+{"input": "ok pay my electricity bill thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok alter the audio", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "i need you to repeat what you did before asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "boot up the program", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "ok locate anything on birthday photos within Taxes", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Taxes\",\"query\":\"birthday photos\"}}", "kind": "search_files+opt"}
+{"input": "boot up Terminal", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Terminal\"}}", "kind": "open_app"}
+{"input": "i need you to let me see workout_log.jpg thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"workout_log.jpg\"}}", "kind": "open_file"}
+{"input": "finish the job thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "could you ensure i remember to feed the cat on thursday from 10am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"feed the cat\",\"time\":\"10am\"}}", "kind": "set_reminder+opt"}
+{"input": "could you pay my electricity bill", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "dial audio to 91 %", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":91}}", "kind": "set_volume"}
+{"input": "could you load taxes_2025.csv for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.csv\"}}", "kind": "open_file"}
+{"input": "express 2.32 fahrenheit in celsius", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":2.32}}", "kind": "convert_units"}
+{"input": "could you switch to Calendar asap", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calendar\"}}", "kind": "open_app"}
+{"input": "could you pencil in book club on friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"book club\"}}", "kind": "create_event"}
+{"input": "i need you to jot down a note called yoga class under Desktop", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Desktop\",\"title\":\"yoga class\"}}", "kind": "create_note+opt"}
+{"input": "could you draft a note titled project review thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"project review\"}}", "kind": "create_note"}
+{"input": "don't let me forget to water the plants on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"water the plants\"}}", "kind": "set_reminder"}
+{"input": "ok text Priya that i am late", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "transfer resume.pages into Inbox thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"resume.pages\"}}", "kind": "move_file"}
+{"input": "i need you to locate anything on rent contract thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"rent contract\"}}", "kind": "search_files"}
+{"input": "could you express 183 gallons somehow asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "stream a movie on netflix thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok begin a countdown of 57 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":57}}", "kind": "set_timer"}
+{"input": "could you shift lab_report.jpg over to Inbox thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"lab_report.jpg\"}}", "kind": "move_file"}
+{"input": "i need you to repeat what you did before", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "i need you to get me a taxi to Paris asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "could you bring up workout_log.jpg thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"workout_log.jpg\"}}", "kind": "open_file"}
+{"input": "express 2.47 fahrenheit in celsius", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":2.47}}", "kind": "convert_units"}
+{"input": "ok count down 75 minutes labelled break thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"break\",\"minutes\":75}}", "kind": "set_timer+opt"}
+{"input": "dig up files about meeting recording under Projects thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Projects\",\"query\":\"meeting recording\"}}", "kind": "search_files+opt"}
+{"input": "ok draft a note within Inbox", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "count down 99 minutes labelled eggs", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"eggs\",\"minutes\":99}}", "kind": "set_timer+opt"}
+{"input": "i need you to check the stock price of apple", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "block out time for lunch with Sam on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"lunch with Sam\"}}", "kind": "create_event"}
+{"input": "could you fire up Spotify", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "could you switch to Xcode", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "could you begin a countdown of 56 minutes labelled tea", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"tea\",\"minutes\":56}}", "kind": "set_timer+opt"}
+{"input": "i need you to locate anything on meeting recording within Desktop thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Desktop\",\"query\":\"meeting recording\"}}", "kind": "search_files+opt"}
+{"input": "on thursday team standup thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ok relocate syllabus.pages to Projects asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"syllabus.pages\"}}", "kind": "move_file"}
+{"input": "adjust sound to 99 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":99}}", "kind": "set_volume"}
+{"input": "ok what is 7.28 feet expressed in meters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"feet\",\"to_unit\":\"meters\",\"value\":7.28}}", "kind": "convert_units"}
+{"input": "could you log car service in my calendar on sunday starting 10am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"10am\",\"title\":\"car service\"}}", "kind": "create_event+opt"}
+{"input": "pencil in dentist appointment tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"dentist appointment\"}}", "kind": "create_event"}
+{"input": "ok load taxes_2025.jpg for me thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.jpg\"}}", "kind": "open_file"}
+{"input": "i need you to boot up Spotify asap", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "could you recalculate 155 feet as meters thank you", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"feet\",\"to_unit\":\"meters\",\"value\":155}}", "kind": "convert_units"}
+{"input": "let me see trip_plan.csv asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"trip_plan.csv\"}}", "kind": "open_file"}
+{"input": "i need you to calendar entry car service on thursday asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"car service\"}}", "kind": "create_event"}
+{"input": "ok pay my electricity bill", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "could you dial audio to 18 %", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":18}}", "kind": "set_volume"}
+{"input": "could you ensure i remember to water the plants tomorrow", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"water the plants\"}}", "kind": "set_reminder"}
+{"input": "ok scan for chemistry homework under Desktop", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Desktop\",\"query\":\"chemistry homework\"}}", "kind": "search_files+opt"}
+{"input": "i need you to bump the sound level to 86", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":86}}", "kind": "set_volume"}
+{"input": "could you load taxes_2025.pptx for me", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.pptx\"}}", "kind": "open_file"}
+{"input": "could you jot down a note called project review thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"project review\"}}", "kind": "create_note"}
+{"input": "could you nudge me to submit the report on saturday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"submit the report\"}}", "kind": "set_reminder"}
+{"input": "pencil in parent teacher night on monday thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"parent teacher night\"}}", "kind": "create_event"}
+{"input": "i need you to alert me after 61 minutes thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":61}}", "kind": "set_timer"}
+{"input": "locate anything on lecture slides", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lecture slides\"}}", "kind": "search_files"}
+{"input": "ok draft a note titled project review under Projects thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Projects\",\"title\":\"project review\"}}", "kind": "create_note+opt"}
+{"input": "nudge me to take my pills asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "i need you to begin a countdown of 91 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":91}}", "kind": "set_timer"}
+{"input": "i need you to view resume.jpg thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"resume.jpg\"}}", "kind": "open_file"}
+{"input": "i need you to nudge me to pay rent asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "express 328 feet in meters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"feet\",\"to_unit\":\"meters\",\"value\":328}}", "kind": "convert_units"}
+{"input": "ok express 271 fahrenheit in celsius", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":271}}", "kind": "convert_units"}
+{"input": "i need you to block out time for lunch with Sam on thursday starting 10am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"10am\",\"title\":\"lunch with Sam\"}}", "kind": "create_event+opt"}
+{"input": "could you nudge me to water the plants", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "nudge me to water the plants tomorrow thank you", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"water the plants\"}}", "kind": "set_reminder"}
+{"input": "could you switch to Xcode thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "ok dial audio to 11 % thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":11}}", "kind": "set_volume"}
+{"input": "could you hunt for flight tickets asap", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"flight tickets\"}}", "kind": "search_files"}
+{"input": "could you get me a taxi to Tokyo thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to jot down a note called budget meeting thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"budget meeting\"}}", "kind": "create_note"}
+{"input": "what is 96 gallons expressed in liters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":96}}", "kind": "convert_units"}
+{"input": "could you write a fresh note named car service thank you", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"car service\"}}", "kind": "create_note"}
+{"input": "i need you to count down 80 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":80}}", "kind": "set_timer"}
+{"input": "could you count down for laundry asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "ok reserve a table in Paris", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to begin a countdown asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "could you bump the sound level to 79 asap", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":79}}", "kind": "set_volume"}
+{"input": "ok transfer meeting_notes.jpg into Receipts", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Receipts\",\"path\":\"meeting_notes.jpg\"}}", "kind": "move_file"}
+{"input": "bump the sound level to 54", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":54}}", "kind": "set_volume"}
+{"input": "express 6.73 inches in cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":6.73}}", "kind": "convert_units"}
+{"input": "bump the sound level to 84", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":84}}", "kind": "set_volume"}
+{"input": "get Safari running thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "bring up budget.jpg asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"budget.jpg\"}}", "kind": "open_file"}
+{"input": "i need you to hunt for tax receipts within Receipts", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Receipts\",\"query\":\"tax receipts\"}}", "kind": "search_files+opt"}
+{"input": "i need you to view recipes.pptx thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"recipes.pptx\"}}", "kind": "open_file"}
+{"input": "ok don't let me forget to buy milk on monday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"buy milk\"}}", "kind": "set_reminder"}
+{"input": "i need you to shift resume.pdf over to Desktop asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"resume.pdf\"}}", "kind": "move_file"}
+{"input": "could you don't let me forget to pay rent today starting 3:30pm asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"pay rent\",\"time\":\"3:30pm\"}}", "kind": "set_reminder+opt"}
+{"input": "ok shift taxes_2025.pages over to Projects", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"taxes_2025.pages\"}}", "kind": "move_file"}
+{"input": "could you go ahead with that", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "draft a note titled team standup under Projects asap", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Projects\",\"title\":\"team standup\"}}", "kind": "create_note+opt"}
+{"input": "don't let me forget to buy milk on wednesday from 9am asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"buy milk\",\"time\":\"9am\"}}", "kind": "set_reminder+opt"}
+{"input": "i need you to let me see lease.pdf asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"lease.pdf\"}}", "kind": "open_file"}
+{"input": "could you jot down a note asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "ok load trip_plan.pdf for me asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"trip_plan.pdf\"}}", "kind": "open_file"}
+{"input": "bump the sound level to 68 thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":68}}", "kind": "set_volume"}
+{"input": "could you calendar entry parent teacher night on monday starting 2pm asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"2pm\",\"title\":\"parent teacher night\"}}", "kind": "create_event+opt"}
+{"input": "what is 222 inches expressed in cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":222}}", "kind": "convert_units"}
+{"input": "alter the audio", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "i need you to adjust sound to 29", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":29}}", "kind": "set_volume"}
+{"input": "could you recalculate 143 feet as meters asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"feet\",\"to_unit\":\"meters\",\"value\":143}}", "kind": "convert_units"}
+{"input": "shift resume.pages over to Desktop", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Desktop\",\"path\":\"resume.pages\"}}", "kind": "move_file"}
+{"input": "the regular one", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "load cover_letter.csv for me thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"cover_letter.csv\"}}", "kind": "open_file"}
+{"input": "ok pencil in yoga class on saturday from 9am thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"time\":\"9am\",\"title\":\"yoga class\"}}", "kind": "create_event+opt"}
+{"input": "i need you to count down 77 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":77}}", "kind": "set_timer"}
+{"input": "load taxes_2025.pages for me thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"taxes_2025.pages\"}}", "kind": "open_file"}
+{"input": "could you text Alex that i am late", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok nudge me to water the plants on saturday asap", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"water the plants\"}}", "kind": "set_reminder"}
+{"input": "nudge me to take my pills on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "ok transfer taxes_2025.jpg into Taxes asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Taxes\",\"path\":\"taxes_2025.jpg\"}}", "kind": "move_file"}
+{"input": "get me a taxi to Tokyo", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to write a fresh note named book club", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"book club\"}}", "kind": "create_note"}
+{"input": "view syllabus.pptx", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"syllabus.pptx\"}}", "kind": "open_file"}
+{"input": "ok recalculate 5.82 inches as cm", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"cm\",\"value\":5.82}}", "kind": "convert_units"}
+{"input": "i need you to shift lab_report.csv over to Taxes asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Taxes\",\"path\":\"lab_report.csv\"}}", "kind": "move_file"}
+{"input": "block out time for book club tomorrow from 10am asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"10am\",\"title\":\"book club\"}}", "kind": "create_event+opt"}
+{"input": "view that document asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "ok get Safari running", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "just make it happen", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "recalculate 301 feet as meters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"feet\",\"to_unit\":\"meters\",\"value\":301}}", "kind": "convert_units"}
+{"input": "shift groceries.pages over to Inbox asap", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"groceries.pages\"}}", "kind": "move_file"}
+{"input": "switch to Spotify", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "begin a countdown", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "alter the audio asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "alert me after 61 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":61}}", "kind": "set_timer"}
+{"input": "i need you to on tuesday yoga class thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "calendar entry team standup on wednesday from 11:15am thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"11:15am\",\"title\":\"team standup\"}}", "kind": "create_event+opt"}
+{"input": "could you get Spotify running asap", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "could you nudge me to take my pills on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "dial audio to 28 %", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":28}}", "kind": "set_volume"}
+{"input": "give me a countdown of 81 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":81}}", "kind": "set_timer"}
+{"input": "ensure i remember to feed the cat on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"feed the cat\"}}", "kind": "set_reminder"}
+{"input": "could you begin a countdown", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "ok reserve a table in Hanoi asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to alert me after 95 minutes labelled laundry", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"laundry\",\"minutes\":95}}", "kind": "set_timer+opt"}
+{"input": "nudge me to buy milk on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"buy milk\"}}", "kind": "set_reminder"}
+{"input": "don't let me forget to feed the cat on tuesday thank you", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"feed the cat\"}}", "kind": "set_reminder"}
+{"input": "could you don't let me forget to buy milk on saturday thank you", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"buy milk\"}}", "kind": "set_reminder"}
+{"input": "log lunch with Sam in my calendar on tuesday asap", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"lunch with Sam\"}}", "kind": "create_event"}
+{"input": "could you adjust sound to 33", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":33}}", "kind": "set_volume"}
+{"input": "i need you to fire up Spotify", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "get Terminal running", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Terminal\"}}", "kind": "open_app"}
+{"input": "ok don't let me forget to take my pills on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "let me see invoice_march.pptx asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice_march.pptx\"}}", "kind": "open_file"}
+{"input": "i need you to text Alex that i am late asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "could you bring up budget.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"budget.csv\"}}", "kind": "open_file"}
+{"input": "could you just make it happen asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "could you bump the sound level to 36", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":36}}", "kind": "set_volume"}
+{"input": "ok jot down a note called book club", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"book club\"}}", "kind": "create_note"}
+{"input": "bump the sound level to 23", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":23}}", "kind": "set_volume"}
+{"input": "bring up lab_report.pptx", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"lab_report.pptx\"}}", "kind": "open_file"}
+{"input": "i need you to relocate meeting_notes.pptx to Projects", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"meeting_notes.pptx\"}}", "kind": "move_file"}
+{"input": "ok adjust sound to 3 thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":3}}", "kind": "set_volume"}
+{"input": "could you begin a countdown of 81 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":81}}", "kind": "set_timer"}
+{"input": "transfer groceries.pages into Inbox thank you", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Inbox\",\"path\":\"groceries.pages\"}}", "kind": "move_file"}
+{"input": "boot up Safari", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "i need you to alert me after 59 minutes thank you", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":59}}", "kind": "set_timer"}
+{"input": "ensure i remember to take my pills on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"take my pills\"}}", "kind": "set_reminder"}
+{"input": "ok fire up an app", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "ok just make it happen thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "i need you to block out time for lunch with Sam on monday thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"lunch with Sam\"}}", "kind": "create_event"}
+{"input": "ok relocate resume.pptx to Projects", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Projects\",\"path\":\"resume.pptx\"}}", "kind": "move_file"}
+{"input": "i need you to don't let me forget to pay rent on wednesday from 10am thank you", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"pay rent\",\"time\":\"10am\"}}", "kind": "set_reminder+opt"}
+{"input": "express 149 fahrenheit in celsius asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":149}}", "kind": "convert_units"}
+{"input": "ok stream a movie on netflix", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "i need you to boot up Xcode thank you", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Xcode\"}}", "kind": "open_app"}
+{"input": "ok draft a note within Receipts", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "i need you to let me see trip_plan.jpg asap", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"trip_plan.jpg\"}}", "kind": "open_file"}
+{"input": "reserve a table in Hanoi thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok alter the audio asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "ok get me a taxi to Tokyo", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "scan for birthday photos thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"birthday photos\"}}", "kind": "search_files"}
+{"input": "log book club in my calendar on tuesday from 2pm thank you", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"time\":\"2pm\",\"title\":\"book club\"}}", "kind": "create_event+opt"}
+{"input": "draft a note titled budget meeting within Receipts", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Receipts\",\"title\":\"budget meeting\"}}", "kind": "create_note+opt"}
+{"input": "i need you to jot down a note called book club within Receipts", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Receipts\",\"title\":\"book club\"}}", "kind": "create_note+opt"}
+{"input": "could you express 391 fahrenheit in celsius", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fahrenheit\",\"to_unit\":\"celsius\",\"value\":391}}", "kind": "convert_units"}
+{"input": "get Spotify running", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}", "kind": "open_app"}
+{"input": "dial audio to 88 % thank you", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":88}}", "kind": "set_volume"}
+{"input": "fire up Safari asap", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Safari\"}}", "kind": "open_app"}
+{"input": "recalculate 3.74 gallons as liters asap", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":3.74}}", "kind": "convert_units"}
+{"input": "ok begin a countdown of 89 minutes asap", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":89}}", "kind": "set_timer"}
+{"input": "count down 78 minutes named pasta", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pasta\",\"minutes\":78}}", "kind": "set_timer+opt"}
+{"input": "i need you to write a fresh note named budget meeting within Taxes", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Taxes\",\"title\":\"budget meeting\"}}", "kind": "create_note+opt"}
+{"input": "nudge me to pay rent", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "bring up recipes.pdf thank you", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"recipes.pdf\"}}", "kind": "open_file"}
+{"input": "pencil in parent teacher night today", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"parent teacher night\"}}", "kind": "create_event"}
+{"input": "ok reserve a table in Tokyo thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "reserve a table in Paris thank you", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "ok dig up files about birthday photos under Projects thank you", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Projects\",\"query\":\"birthday photos\"}}", "kind": "search_files+opt"}
+{"input": "pencil in project review on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"project review\"}}", "kind": "create_event"}
+{"input": "i need you to just make it happen asap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "i need you to bump the sound level to 96", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":96}}", "kind": "set_volume"}

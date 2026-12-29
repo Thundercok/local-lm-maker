@@ -1,0 +1,237 @@
+{
+  "stage": 23,
+  "git": "008574d2",
+  "prereg_sha256": "9a95777f47ab6ee602203b1ed1f025c36d18d40f47f523754458db1c6f65b9b6",
+  "prereg_written_at": "2026-12-28T23:39:24",
+  "test_v3_sha256": "6b2d614888bceb428ad95e46025cd3be66e4853a08471a8b38e642bcefe31f10",
+  "test_v3_frozen_at": "2026-12-28T23:42:07",
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "config": {
+    "arms": {
+      "primary": {
+        "desc": "masked n=2670, 3 seeds, avg_prob ensemble, ab_scale=1.0 (no tuning)",
+        "ckpts": [
+          "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+        ],
+        "method": "avg_prob"
+      },
+      "cmp_unmasked_2670_avg_prob": {
+        "desc": "unmasked n=2670 (stage 19 checkpoints), 3 seeds, avg_prob",
+        "ckpts": [
+          "runs/distill_s19_t2budget/arms/n2670_s42/best.pt",
+          "runs/distill_s19_t2budget/arms/n2670_s1/best.pt",
+          "runs/distill_s19_t2budget/arms/n2670_s2/best.pt"
+        ],
+        "method": "avg_prob"
+      },
+      "cmp_masked_2670_single": {
+        "desc": "masked n=2670, each seed alone; report mean, sd and per seed",
+        "ckpts": [
+          "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+        ],
+        "method": "single"
+      },
+      "secondary_masked_7104_avg_prob": {
+        "desc": "masked n=7104, 3 seeds, avg_prob",
+        "ckpts": [
+          "runs/distill_s22_mask_tags/arms/n7104_s42/best.pt",
+          "runs/distill_s22_mask_tags/arms/n7104_s1/best.pt",
+          "runs/distill_s22_mask_tags/arms/n7104_s2/best.pt"
+        ],
+        "method": "avg_prob"
+      },
+      "recipe_masked_2670_vote": {
+        "desc": "masked n=2670, 3 seeds, vote (the current RECIPE rule); only for the RECIPE decision",
+        "ckpts": [
+          "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+          "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+        ],
+        "method": "vote"
+      },
+      "teacher": {
+        "desc": "Qwen3-8B-4bit (mlx_lm), stage 16 few-shot labeler (fewshot_seed 42), greedy, batch 4, inputs <= 2000 chars, progress saved every batch"
+      }
+    },
+    "ab_scale": 1.0,
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 23
+    }
+  },
+  "checkpoint_sha256": {
+    "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt": "d805e24ed3418b1dcf1f04222bbc79c3b00b43d863720f42cd9e0065051dbec2",
+    "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt": "a6e2edc3f1021a70326e4faadfd3e8fa3d50281e31d78a698434a7125660d1da",
+    "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt": "99c6642b386aeca85bb845a81bae73cb55c3c42463cca12953c2219e382c8f52",
+    "runs/distill_s19_t2budget/arms/n2670_s42/best.pt": "c65a9663a47b699940b55f73ecd25d0ee01c6253f8f29477c912f9dd79a95deb",
+    "runs/distill_s19_t2budget/arms/n2670_s1/best.pt": "a5118865d6f6a2a84e153c083f46967559548acd7135abc1a859b19b30e0d956",
+    "runs/distill_s19_t2budget/arms/n2670_s2/best.pt": "352898148f0fe91d94523aefbbfb70f39f9a9888cbd1202b7ba2ece4aaab5285",
+    "runs/distill_s22_mask_tags/arms/n7104_s42/best.pt": "22f29ee8bd3d453c1c47d8ba2f964128a4c21b08e7f1a78b05216d9bd7854560",
+    "runs/distill_s22_mask_tags/arms/n7104_s1/best.pt": "f7764796ecbc05a6dd17a727cebfdbed53c50d3ceb751edaef42249be1a405b9",
+    "runs/distill_s22_mask_tags/arms/n7104_s2/best.pt": "89ba41cbd5a563eb40c955bdb72e007eec8e3730ad1c1bab17c9cba0891f1540"
+  },
+  "teacher": {
+    "n": 400,
+    "exact": 70.75,
+    "valid_json": 98.75,
+    "valid_schema": 98.75,
+    "tool_acc": 79.25,
+    "arg_exact": 75.95,
+    "per_slot": 83.63,
+    "n_calls": 291,
+    "n_slots": 501,
+    "gpu_min": 20.3
+  },
+  "arms": {
+    "primary": {
+      "n": 400,
+      "exact": 58.5,
+      "valid_json": 100.0,
+      "valid_schema": 96.0,
+      "tool_acc": 68.0,
+      "arg_exact": 63.23,
+      "per_slot": 70.26,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 82.7
+    },
+    "cmp_unmasked_2670_avg_prob": {
+      "n": 400,
+      "exact": 52.5,
+      "valid_json": 100.0,
+      "valid_schema": 86.25,
+      "tool_acc": 71.0,
+      "arg_exact": 53.95,
+      "per_slot": 64.87,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 74.2
+    },
+    "secondary_masked_7104_avg_prob": {
+      "n": 400,
+      "exact": 56.25,
+      "valid_json": 100.0,
+      "valid_schema": 92.75,
+      "tool_acc": 69.0,
+      "arg_exact": 60.48,
+      "per_slot": 69.86,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 79.5
+    },
+    "recipe_masked_2670_vote": {
+      "n": 400,
+      "exact": 53.75,
+      "valid_json": 100.0,
+      "valid_schema": 96.0,
+      "tool_acc": 62.25,
+      "arg_exact": 55.33,
+      "per_slot": 61.08,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 76.0
+    },
+    "cmp_masked_2670_single_s42": {
+      "n": 400,
+      "exact": 53.5,
+      "valid_json": 100.0,
+      "valid_schema": 94.0,
+      "tool_acc": 63.5,
+      "arg_exact": 56.01,
+      "per_slot": 63.67,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 75.6
+    },
+    "cmp_masked_2670_single_s1": {
+      "n": 400,
+      "exact": 42.75,
+      "valid_json": 100.0,
+      "valid_schema": 92.0,
+      "tool_acc": 52.25,
+      "arg_exact": 41.92,
+      "per_slot": 45.71,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 60.4
+    },
+    "cmp_masked_2670_single_s2": {
+      "n": 400,
+      "exact": 56.0,
+      "valid_json": 100.0,
+      "valid_schema": 92.5,
+      "tool_acc": 70.25,
+      "arg_exact": 58.42,
+      "per_slot": 68.06,
+      "n_calls": 291,
+      "n_slots": 501,
+      "pct_of_teacher": 79.2
+    }
+  },
+  "masked_2670_single_mean": {
+    "exact_mean": 50.75,
+    "exact_sd_sample": 7.04,
+    "per_seed": [
+      53.5,
+      42.75,
+      56.0
+    ],
+    "pct_of_teacher": 71.7
+  },
+  "mcnemar_primary_vs": {
+    "cmp_unmasked_2670_avg_prob": {
+      "fixed": 47,
+      "broken": 23,
+      "p": 0.0056
+    },
+    "secondary_masked_7104_avg_prob": {
+      "fixed": 45,
+      "broken": 36,
+      "p": 0.37
+    },
+    "recipe_masked_2670_vote": {
+      "fixed": 27,
+      "broken": 8,
+      "p": 0.0019
+    },
+    "cmp_masked_2670_single_s42": {
+      "fixed": 44,
+      "broken": 24,
+      "p": 0.021
+    },
+    "cmp_masked_2670_single_s1": {
+      "fixed": 76,
+      "broken": 13,
+      "p": 5.4e-12
+    },
+    "cmp_masked_2670_single_s2": {
+      "fixed": 32,
+      "broken": 22,
+      "p": 0.22
+    },
+    "teacher": {
+      "fixed": 58,
+      "broken": 107,
+      "p": 0.00017
+    }
+  },
+  "primary_diff_ci95": {
+    "diff": 6.0,
+    "lo": 2.0,
+    "hi": 10.0,
+    "resamples": 10000,
+    "seed": 23
+  },
+  "verdict": {
+    "primary_claim_holds": true,
+    "recipe_switch_to_avg_prob": true
+  }
+}

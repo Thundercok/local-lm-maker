@@ -1,0 +1,400 @@
+{"input": "yo browse my files for pet records when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"pet records\"}}", "kind": "search_files"}
+{"input": "figure out 6618 quarts in deciliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"quarts\",\"to_unit\":\"deciliters\",\"value\":6618}}", "kind": "convert_units"}
+{"input": "pls park quote_v4.odt in Studio when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"quote_v4.odt\"}}", "kind": "move_file"}
+{"input": "pls figure out 2846 acres in hectares ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":2846}}", "kind": "convert_units"}
+{"input": "level the audio at 73", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":73}}", "kind": "set_volume"}
+{"input": "yo usual drill please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pin orthodontist visit to my calendar on monday beginning 2:50pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"2:50pm\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "author a note titled drum lesson located in Legal", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Legal\",\"title\":\"drum lesson\"}}", "kind": "create_note+opt"}
+{"input": "assistant, around 4:20pm staff retreat", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls alarm in 206 minutes with the label sauna when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"sauna\",\"minutes\":206}}", "kind": "set_timer+opt"}
+{"input": "wire money to Yuki", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo flag a reminder to call grandpa on saturday when you can", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"call grandpa\"}}", "kind": "set_reminder"}
+{"input": "shuffle coupon_list.epub over to Clips when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Clips\",\"path\":\"coupon_list.epub\"}}", "kind": "move_file"}
+{"input": "yo rate the restaurant online when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "rate the restaurant online", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "activate Zed", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zed\"}}", "kind": "open_app"}
+{"input": "examine mortgage_docs.odt ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"mortgage_docs.odt\"}}", "kind": "open_file"}
+{"input": "tune the volume to 89 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":89}}", "kind": "set_volume"}
+{"input": "around 10:10pm passport pickup", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, author a note titled orthodontist visit located in Garden ty", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Garden\",\"title\":\"orthodontist visit\"}}", "kind": "create_note+opt"}
+{"input": "yo shuffle guest_menu.tex over to Legal when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Legal\",\"path\":\"guest_menu.tex\"}}", "kind": "move_file"}
+{"input": "assistant, warn me to pay the water bill today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"pay the water bill\"}}", "kind": "set_reminder"}
+{"input": "assistant, craft a note located in Studio", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "yo wire money to Tariq", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "power up Brave", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Brave\"}}", "kind": "open_app"}
+{"input": "pls dm Tariq a joke", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "flag a reminder to call grandpa on saturday at exactly 11am ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"call grandpa\",\"time\":\"11am\"}}", "kind": "set_reminder+opt"}
+{"input": "tune the volume to 71 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":71}}", "kind": "set_volume"}
+{"input": "yo track down trip receipts located in Legal when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Legal\",\"query\":\"trip receipts\"}}", "kind": "search_files+opt"}
+{"input": "pls tune the volume ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "relaunch Brave", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Brave\"}}", "kind": "open_app"}
+{"input": "yo migrate speech_notes.webp into Studio ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"speech_notes.webp\"}}", "kind": "move_file"}
+{"input": "pls subscribe me to a newsletter", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls examine tax_form_b.epub when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"tax_form_b.epub\"}}", "kind": "open_file"}
+{"input": "yo flag a reminder to buy stamps on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"buy stamps\"}}", "kind": "set_reminder"}
+{"input": "pls figure out 6810 acres", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "pls warn me to buy stamps on thursday ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"buy stamps\"}}", "kind": "set_reminder"}
+{"input": "level the audio at 71 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":71}}", "kind": "set_volume"}
+{"input": "yo quantify 8306 acres into hectares", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":8306}}", "kind": "convert_units"}
+{"input": "figure out 6773 quarts in deciliters ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"quarts\",\"to_unit\":\"deciliters\",\"value\":6773}}", "kind": "convert_units"}
+{"input": "assistant, author a note", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "wake up Weather when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "craft a note named staff retreat", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"staff retreat\"}}", "kind": "create_note"}
+{"input": "proceed like always when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "yo alarm in 213 minutes ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":213}}", "kind": "set_timer"}
+{"input": "assistant, level the audio ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "pls relaunch Godot", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Godot\"}}", "kind": "open_app"}
+{"input": "pls quantify 1977 tablespoons into teaspoons ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":1977}}", "kind": "convert_units"}
+{"input": "yo countdown of 202 minutes marked sauna", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"sauna\",\"minutes\":202}}", "kind": "set_timer+opt"}
+{"input": "browse my files for soccer photos", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"soccer photos\"}}", "kind": "search_files"}
+{"input": "pls access mortgage_docs.tex when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"mortgage_docs.tex\"}}", "kind": "open_file"}
+{"input": "enter passport pickup in the calendar on friday beginning 2:50pm when you can", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"2:50pm\",\"title\":\"passport pickup\"}}", "kind": "create_event+opt"}
+{"input": "yo examine bio_lab.tex", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"bio_lab.tex\"}}", "kind": "open_file"}
+{"input": "yo register science fair on sunday when you can", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"science fair\"}}", "kind": "create_event"}
+{"input": "pls park bio_lab.odt in Legal", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Legal\",\"path\":\"bio_lab.odt\"}}", "kind": "move_file"}
+{"input": "pls wake up the program when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "yo register housewarming in my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "pin something tomorrow", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "yo tell me to pay the water bill on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"pay the water bill\"}}", "kind": "set_reminder"}
+{"input": "pls access floorplan.webp", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"floorplan.webp\"}}", "kind": "open_file"}
+{"input": "assistant, usual drill please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls craft a note located in Retired ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "pin orthodontist visit to my calendar on wednesday beginning 10:10pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"10:10pm\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "yo hail a cab to Lisbon ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "park speech_notes.tex in Studio", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"speech_notes.tex\"}}", "kind": "move_file"}
+{"input": "pin staff retreat to my calendar on tuesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"staff retreat\"}}", "kind": "create_event"}
+{"input": "yo browse my files for water bills", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"water bills\"}}", "kind": "search_files"}
+{"input": "yo wake up the program", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "evaluate 1270 acres in hectares ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":1270}}", "kind": "convert_units"}
+{"input": "assistant, flag a reminder to rake the leaves on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"rake the leaves\"}}", "kind": "set_reminder"}
+{"input": "pls glance at quote_v4.tex", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"quote_v4.tex\"}}", "kind": "open_file"}
+{"input": "around 10:10pm science fair", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, warn me to pay the water bill on saturday ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"pay the water bill\"}}", "kind": "set_reminder"}
+{"input": "yo subscribe me to a newsletter", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "park speech_notes.epub in Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"speech_notes.epub\"}}", "kind": "move_file"}
+{"input": "as discussed earlier", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "yo quantify 5013 acres into hectares", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":5013}}", "kind": "convert_units"}
+{"input": "yo level the audio at 57", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":57}}", "kind": "set_volume"}
+{"input": "drop mortgage_docs.odt into Retired", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"mortgage_docs.odt\"}}", "kind": "move_file"}
+{"input": "alarm in 195 minutes with the label popcorn", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"popcorn\",\"minutes\":195}}", "kind": "set_timer+opt"}
+{"input": "warn me to sign the form today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"sign the form\"}}", "kind": "set_reminder"}
+{"input": "assistant, author a note titled orthodontist visit ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"orthodontist visit\"}}", "kind": "create_note"}
+{"input": "lookup hotels in Nairobi when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo countdown of 212 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":212}}", "kind": "set_timer"}
+{"input": "warn me to buy stamps on friday at exactly 4:20pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"buy stamps\",\"time\":\"4:20pm\"}}", "kind": "set_reminder+opt"}
+{"input": "warn me to renew my license tomorrow", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"renew my license\"}}", "kind": "set_reminder"}
+{"input": "assistant, quantify 8784 quarts into deciliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"quarts\",\"to_unit\":\"deciliters\",\"value\":8784}}", "kind": "convert_units"}
+{"input": "yo browse my files for tax refunds", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"tax refunds\"}}", "kind": "search_files"}
+{"input": "examine that document", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "power up Calculator", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "register orthodontist visit tomorrow ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"orthodontist visit\"}}", "kind": "create_event"}
+{"input": "pls migrate floorplan.webp into Retired ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"floorplan.webp\"}}", "kind": "move_file"}
+{"input": "tune the volume to 89", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":89}}", "kind": "set_volume"}
+{"input": "yo register passport pickup today ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"passport pickup\"}}", "kind": "create_event"}
+{"input": "assistant, speakers to 74", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":74}}", "kind": "set_volume"}
+{"input": "assistant, wake up Calculator ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "pls wire money to Ines", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls alarm please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "speakers to 69", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":69}}", "kind": "set_volume"}
+{"input": "assistant, as discussed earlier ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, register housewarming in my calendar ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "assistant, alarm in 221 minutes when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":221}}", "kind": "set_timer"}
+{"input": "usual drill please ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "yo warn me to buy stamps on tuesday at exactly 10:10pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"buy stamps\",\"time\":\"10:10pm\"}}", "kind": "set_reminder+opt"}
+{"input": "warn me to call grandpa", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "pls around 5:45am science fair ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, migrate floorplan.webp somewhere", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "yo track down water bills when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"water bills\"}}", "kind": "search_files"}
+{"input": "pls figure out 4856 cups in milliliters when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":4856}}", "kind": "convert_units"}
+{"input": "reopen fundraiser.epub when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"fundraiser.epub\"}}", "kind": "open_file"}
+{"input": "evaluate 2745 cups in milliliters ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":2745}}", "kind": "convert_units"}
+{"input": "pls tell me to call grandpa on saturday when you can", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"call grandpa\"}}", "kind": "set_reminder"}
+{"input": "pls reopen recital_program.tex ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"recital_program.tex\"}}", "kind": "open_file"}
+{"input": "pls tell me to call grandpa on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"call grandpa\"}}", "kind": "set_reminder"}
+{"input": "execute the plan when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls usual drill please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls execute the plan", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, park coupon_list.odt in Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"coupon_list.odt\"}}", "kind": "move_file"}
+{"input": "pls author a note titled orthodontist visit when you can", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"orthodontist visit\"}}", "kind": "create_note"}
+{"input": "assistant, shuffle quote_v4.epub over to Studio ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"quote_v4.epub\"}}", "kind": "move_file"}
+{"input": "pls whichever one ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls pin drum lesson to my calendar tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"drum lesson\"}}", "kind": "create_event"}
+{"input": "pls quantify 8404 tablespoons into teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":8404}}", "kind": "convert_units"}
+{"input": "drop speech_notes.tex into Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"speech_notes.tex\"}}", "kind": "move_file"}
+{"input": "pls as discussed earlier", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "yo park coupon_list.odt in Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"coupon_list.odt\"}}", "kind": "move_file"}
+{"input": "yo author a note when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "rate the restaurant online ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo power up Books", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Books\"}}", "kind": "open_app"}
+{"input": "quantify it into hectares", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "glance at fundraiser.webp ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"fundraiser.webp\"}}", "kind": "open_file"}
+{"input": "pls access tax_form_b.webp when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"tax_form_b.webp\"}}", "kind": "open_file"}
+{"input": "craft a note named passport pickup from my Legal directory", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Legal\",\"title\":\"passport pickup\"}}", "kind": "create_note+opt"}
+{"input": "yo execute the plan when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "countdown of 223 minutes ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":223}}", "kind": "set_timer"}
+{"input": "yo wake up Books", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Books\"}}", "kind": "open_app"}
+{"input": "clock 183 minutes marked dough when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"dough\",\"minutes\":183}}", "kind": "set_timer+opt"}
+{"input": "warn me to sign the form when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "pls flag a reminder to buy stamps on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"buy stamps\"}}", "kind": "set_reminder"}
+{"input": "craft a note named passport pickup ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"passport pickup\"}}", "kind": "create_note"}
+{"input": "access yearbook.epub", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"yearbook.epub\"}}", "kind": "open_file"}
+{"input": "hold a 196 minute countdown", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":196}}", "kind": "set_timer"}
+{"input": "warn me to renew my license today at exactly 10:10pm when you can", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"renew my license\",\"time\":\"10:10pm\"}}", "kind": "set_reminder+opt"}
+{"input": "assistant, subscribe me to a newsletter when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "examine coupon_list.tex when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"coupon_list.tex\"}}", "kind": "open_file"}
+{"input": "assistant, whichever one", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "dm Ines a joke", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls access yearbook.webp", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"yearbook.webp\"}}", "kind": "open_file"}
+{"input": "produce a note titled orthodontist visit located in Studio when you can", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Studio\",\"title\":\"orthodontist visit\"}}", "kind": "create_note+opt"}
+{"input": "assistant, drop bio_lab.odt into Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"bio_lab.odt\"}}", "kind": "move_file"}
+{"input": "register passport pickup tomorrow ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"passport pickup\"}}", "kind": "create_event"}
+{"input": "pls flag a reminder to renew my license on saturday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"renew my license\"}}", "kind": "set_reminder"}
+{"input": "pls around 5:45am passport pickup ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "assistant, enter housewarming in the calendar tomorrow at exactly 5:45am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"5:45am\",\"title\":\"housewarming\"}}", "kind": "create_event+opt"}
+{"input": "reopen tax_form_b.tex when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"tax_form_b.tex\"}}", "kind": "open_file"}
+{"input": "assistant, shuffle bio_lab.odt over to Studio ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"bio_lab.odt\"}}", "kind": "move_file"}
+{"input": "hail a cab to Nairobi", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "register passport pickup today", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"passport pickup\"}}", "kind": "create_event"}
+{"input": "yo craft a note named passport pickup located in Legal", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Legal\",\"title\":\"passport pickup\"}}", "kind": "create_note+opt"}
+{"input": "assistant, lookup hotels in Lisbon ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "access the file when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "pls tune the volume to 82", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":82}}", "kind": "set_volume"}
+{"input": "yo enter orthodontist visit in the calendar tomorrow beginning 11am ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"11am\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "relaunch Calculator", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "pls wake up Zed", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zed\"}}", "kind": "open_app"}
+{"input": "assistant, rate the restaurant online ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo clock 202 minutes ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":202}}", "kind": "set_timer"}
+{"input": "assistant, evaluate 8793 acres in hectares", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":8793}}", "kind": "convert_units"}
+{"input": "tune the volume when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "rummage for tax refunds from my Retired directory", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Retired\",\"query\":\"tax refunds\"}}", "kind": "search_files+opt"}
+{"input": "clock 230 minutes marked sauna", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"sauna\",\"minutes\":230}}", "kind": "set_timer+opt"}
+{"input": "relaunch Godot when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Godot\"}}", "kind": "open_app"}
+{"input": "pls alarm in 240 minutes marked dough ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"dough\",\"minutes\":240}}", "kind": "set_timer+opt"}
+{"input": "rummage for tax refunds from my Clips directory ty", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Clips\",\"query\":\"tax refunds\"}}", "kind": "search_files+opt"}
+{"input": "assistant, speakers to 38 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":38}}", "kind": "set_volume"}
+{"input": "yo countdown marked popcorn when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "assistant, rummage for water bills ty", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"water bills\"}}", "kind": "search_files"}
+{"input": "author a note when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "pls subscribe me to a newsletter ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "examine mortgage_docs.epub", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"mortgage_docs.epub\"}}", "kind": "open_file"}
+{"input": "yo rummage through my files ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "pls level the audio at 41 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":41}}", "kind": "set_volume"}
+{"input": "usual drill please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "track down water bills located in Legal", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Legal\",\"query\":\"water bills\"}}", "kind": "search_files+opt"}
+{"input": "assistant, subscribe me to a newsletter", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls level the audio at 12 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":12}}", "kind": "set_volume"}
+{"input": "assistant, pin something on friday ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hold a 197 minute countdown marked dough ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"dough\",\"minutes\":197}}", "kind": "set_timer+opt"}
+{"input": "pls figure out 8784 tablespoons in teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":8784}}", "kind": "convert_units"}
+{"input": "evaluate 8289 tablespoons in teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":8289}}", "kind": "convert_units"}
+{"input": "pls wire money to Tariq", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls pin something on saturday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "pls as discussed earlier when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls hold a 212 minute countdown with the label dough ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"dough\",\"minutes\":212}}", "kind": "set_timer+opt"}
+{"input": "relaunch Weather ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "assistant, lookup hotels in Lisbon when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "dm Yuki a joke ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "relaunch Weather", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "shuffle recital_program.odt over to Legal ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Legal\",\"path\":\"recital_program.odt\"}}", "kind": "move_file"}
+{"input": "produce a note titled housewarming", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"housewarming\"}}", "kind": "create_note"}
+{"input": "pls park tickets_june.webp in Clips", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Clips\",\"path\":\"tickets_june.webp\"}}", "kind": "move_file"}
+{"input": "yo wake up Calculator", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "subscribe me to a newsletter when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "assistant, access speech_notes.epub when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"speech_notes.epub\"}}", "kind": "open_file"}
+{"input": "yo rummage for tax refunds ty", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"tax refunds\"}}", "kind": "search_files"}
+{"input": "assistant, craft a note named orthodontist visit ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"orthodontist visit\"}}", "kind": "create_note"}
+{"input": "yo clock 219 minutes when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":219}}", "kind": "set_timer"}
+{"input": "pls author a note titled staff retreat", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"staff retreat\"}}", "kind": "create_note"}
+{"input": "yo migrate quote_v4.odt somewhere", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "glance at quote_v4.epub when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"quote_v4.epub\"}}", "kind": "open_file"}
+{"input": "pls examine mortgage_docs.epub", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"mortgage_docs.epub\"}}", "kind": "open_file"}
+{"input": "yo sift through my files for recipe cards located in Clips", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Clips\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "speakers to 41", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":41}}", "kind": "set_volume"}
+{"input": "track down recipe cards from my Retired directory", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Retired\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "pls migrate yearbook.epub into Retired ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"yearbook.epub\"}}", "kind": "move_file"}
+{"input": "assistant, craft a note named passport pickup", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"passport pickup\"}}", "kind": "create_note"}
+{"input": "execute the plan", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "enter orthodontist visit in the calendar on thursday at exactly 10:10pm ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"10:10pm\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "warn me to buy stamps today ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"buy stamps\"}}", "kind": "set_reminder"}
+{"input": "lookup hotels in Nairobi", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo around 5:45am housewarming ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls tell me to call grandpa on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"call grandpa\"}}", "kind": "set_reminder"}
+{"input": "assistant, warn me to renew my license today beginning 2:50pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"renew my license\",\"time\":\"2:50pm\"}}", "kind": "set_reminder+opt"}
+{"input": "assistant, quantify 6435 cups into milliliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":6435}}", "kind": "convert_units"}
+{"input": "proceed like always ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "quantify it into milliliters", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "assistant, warn me to pay the water bill ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "craft a note located in Studio", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "alarm in 231 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":231}}", "kind": "set_timer"}
+{"input": "pls pin something on saturday ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "tell me to pay the water bill tomorrow when you can", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"pay the water bill\"}}", "kind": "set_reminder"}
+{"input": "pls park it in Clips", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "pls activate Calculator when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "pls craft a note named passport pickup from my Garden directory", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Garden\",\"title\":\"passport pickup\"}}", "kind": "create_note+opt"}
+{"input": "tune the volume to 97", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":97}}", "kind": "set_volume"}
+{"input": "assistant, power up Calculator", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "enter staff retreat in the calendar on thursday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"staff retreat\"}}", "kind": "create_event"}
+{"input": "yo reopen floorplan.tex", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"floorplan.tex\"}}", "kind": "open_file"}
+{"input": "yo access floorplan.tex", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"floorplan.tex\"}}", "kind": "open_file"}
+{"input": "shuffle floorplan.epub over to Studio", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"floorplan.epub\"}}", "kind": "move_file"}
+{"input": "pls dm Ines a joke", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo register drum lesson on friday beginning 5:45am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"5:45am\",\"title\":\"drum lesson\"}}", "kind": "create_event+opt"}
+{"input": "yo quantify 5863 tablespoons into teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":5863}}", "kind": "convert_units"}
+{"input": "pls track down tax refunds located in Studio", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Studio\",\"query\":\"tax refunds\"}}", "kind": "search_files+opt"}
+{"input": "register drum lesson on wednesday ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"drum lesson\"}}", "kind": "create_event"}
+{"input": "countdown of 240 minutes when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":240}}", "kind": "set_timer"}
+{"input": "pls lookup hotels in Nairobi ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "assistant, tune the volume to 58", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":58}}", "kind": "set_volume"}
+{"input": "activate Godot ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Godot\"}}", "kind": "open_app"}
+{"input": "yo level the audio at 71 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":71}}", "kind": "set_volume"}
+{"input": "yo shuffle fundraiser.odt over to Legal when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Legal\",\"path\":\"fundraiser.odt\"}}", "kind": "move_file"}
+{"input": "tell me to rake the leaves tomorrow ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"rake the leaves\"}}", "kind": "set_reminder"}
+{"input": "park guest_menu.odt in Studio", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Studio\",\"path\":\"guest_menu.odt\"}}", "kind": "move_file"}
+{"input": "yo quantify 4764 tablespoons into teaspoons when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":4764}}", "kind": "convert_units"}
+{"input": "assistant, flag a reminder to sign the form on saturday beginning 2:50pm ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"sign the form\",\"time\":\"2:50pm\"}}", "kind": "set_reminder+opt"}
+{"input": "yo power up Books ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Books\"}}", "kind": "open_app"}
+{"input": "evaluate 7382 acres in hectares ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":7382}}", "kind": "convert_units"}
+{"input": "assistant, craft a note named drum lesson located in Clips", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Clips\",\"title\":\"drum lesson\"}}", "kind": "create_note+opt"}
+{"input": "assistant, warn me to sign the form on sunday ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"sign the form\"}}", "kind": "set_reminder"}
+{"input": "yo countdown of 221 minutes ty", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":221}}", "kind": "set_timer"}
+{"input": "assistant, activate Weather when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "assistant, relaunch Calculator", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "assistant, flag a reminder to call grandpa today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"call grandpa\"}}", "kind": "set_reminder"}
+{"input": "assistant, reopen recital_program.webp", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"recital_program.webp\"}}", "kind": "open_file"}
+{"input": "tune the volume to 83 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":83}}", "kind": "set_volume"}
+{"input": "figure out 9639 acres when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "assistant, shuffle mortgage_docs.odt over to Retired ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"mortgage_docs.odt\"}}", "kind": "move_file"}
+{"input": "tune the volume to 49", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":49}}", "kind": "set_volume"}
+{"input": "lookup hotels in Quito when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo register orthodontist visit on friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"orthodontist visit\"}}", "kind": "create_event"}
+{"input": "yo tune the volume to 82 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":82}}", "kind": "set_volume"}
+{"input": "yo migrate coupon_list.tex into Garden", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"coupon_list.tex\"}}", "kind": "move_file"}
+{"input": "pin something on monday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "quantify 6810 tablespoons into teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":6810}}", "kind": "convert_units"}
+{"input": "flag a reminder to buy stamps on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"buy stamps\"}}", "kind": "set_reminder"}
+{"input": "pls execute the plan when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "tune the volume", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "yo tune the volume to 32 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":32}}", "kind": "set_volume"}
+{"input": "yo pin something on friday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "assistant, activate an application when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "pls around 2:50pm orthodontist visit ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "track down tax refunds when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"tax refunds\"}}", "kind": "search_files"}
+{"input": "yo warn me to renew my license when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "as discussed earlier ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "migrate speech_notes.tex somewhere when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "yo register drum lesson on wednesday when you can", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"drum lesson\"}}", "kind": "create_event"}
+{"input": "pls drop bio_lab.webp into Clips when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Clips\",\"path\":\"bio_lab.webp\"}}", "kind": "move_file"}
+{"input": "wake up Calculator ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "assistant, park it in Garden ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "assistant, rate the restaurant online when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "pls pin orthodontist visit to my calendar on tuesday beginning 4:20pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"time\":\"4:20pm\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "yo proceed like always when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "rummage for recipe cards located in Clips when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Clips\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "yo pin staff retreat to my calendar on wednesday beginning 4:20pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"4:20pm\",\"title\":\"staff retreat\"}}", "kind": "create_event+opt"}
+{"input": "hail a cab to Nairobi ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo access tax_form_b.webp", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"tax_form_b.webp\"}}", "kind": "open_file"}
+{"input": "assistant, quantify 6767 quarts into deciliters when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"quarts\",\"to_unit\":\"deciliters\",\"value\":6767}}", "kind": "convert_units"}
+{"input": "countdown of 204 minutes with the label sauna when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"sauna\",\"minutes\":204}}", "kind": "set_timer+opt"}
+{"input": "pls register passport pickup on friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"passport pickup\"}}", "kind": "create_event"}
+{"input": "yo author a note titled passport pickup ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"passport pickup\"}}", "kind": "create_note"}
+{"input": "yo hold a 191 minute countdown", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":191}}", "kind": "set_timer"}
+{"input": "level the audio at 92 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":92}}", "kind": "set_volume"}
+{"input": "sift through my files for tax refunds when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"tax refunds\"}}", "kind": "search_files"}
+{"input": "rummage for water bills", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"water bills\"}}", "kind": "search_files"}
+{"input": "yo speakers to 48", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":48}}", "kind": "set_volume"}
+{"input": "tune the volume to 6 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":6}}", "kind": "set_volume"}
+{"input": "yo enter drum lesson in the calendar today ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"drum lesson\"}}", "kind": "create_event"}
+{"input": "yo warn me to rake the leaves on saturday when you can", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"rake the leaves\"}}", "kind": "set_reminder"}
+{"input": "assistant, around 10:10pm drum lesson", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "level the audio at 47 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":47}}", "kind": "set_volume"}
+{"input": "figure out 9650 cups in milliliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":9650}}", "kind": "convert_units"}
+{"input": "pls figure out 2940 quarts when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "pls hold a 240 minute countdown", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":240}}", "kind": "set_timer"}
+{"input": "assistant, evaluate 5172 cups in milliliters ty", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":5172}}", "kind": "convert_units"}
+{"input": "evaluate 1004 tablespoons in teaspoons when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":1004}}", "kind": "convert_units"}
+{"input": "pls reopen floorplan.epub", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"floorplan.epub\"}}", "kind": "open_file"}
+{"input": "yo register passport pickup in my calendar ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "pls figure out 2365 tablespoons in teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":2365}}", "kind": "convert_units"}
+{"input": "level the audio at 74 ty", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":74}}", "kind": "set_volume"}
+{"input": "assistant, insert orthodontist visit into my schedule on wednesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"orthodontist visit\"}}", "kind": "create_event"}
+{"input": "yo relaunch Calculator when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Calculator\"}}", "kind": "open_app"}
+{"input": "yo wake up Godot ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Godot\"}}", "kind": "open_app"}
+{"input": "pls browse my files for recipe cards from my Studio directory when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Studio\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "yo craft a note located in Garden ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "pls figure out 8047 acres in hectares when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":8047}}", "kind": "convert_units"}
+{"input": "pls access the file", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "figure out 2551 tablespoons in teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":2551}}", "kind": "convert_units"}
+{"input": "assistant, activate Books", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Books\"}}", "kind": "open_app"}
+{"input": "assistant, craft a note located in Garden when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "assistant, wake up Zed ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zed\"}}", "kind": "open_app"}
+{"input": "yo sift through my files for water bills", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"water bills\"}}", "kind": "search_files"}
+{"input": "level the audio at 6 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":6}}", "kind": "set_volume"}
+{"input": "pls relaunch Weather ty", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "insert passport pickup into my schedule on saturday beginning 4:20pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"time\":\"4:20pm\",\"title\":\"passport pickup\"}}", "kind": "create_event+opt"}
+{"input": "flag a reminder on saturday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "pin science fair to my calendar on saturday ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"science fair\"}}", "kind": "create_event"}
+{"input": "pls drop tax_form_b.odt into Garden when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Garden\",\"path\":\"tax_form_b.odt\"}}", "kind": "move_file"}
+{"input": "pls migrate fundraiser.webp somewhere ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "pls access recital_program.webp ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"recital_program.webp\"}}", "kind": "open_file"}
+{"input": "yo level the audio at 32", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":32}}", "kind": "set_volume"}
+{"input": "assistant, craft a note located in Studio when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "sift through my files for recipe cards located in Clips ty", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Clips\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "pls evaluate 3169 cups in milliliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"cups\",\"to_unit\":\"milliliters\",\"value\":3169}}", "kind": "convert_units"}
+{"input": "assistant, usual drill please when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "migrate floorplan.epub into Retired ty", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"floorplan.epub\"}}", "kind": "move_file"}
+{"input": "migrate fundraiser.webp into Retired", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"fundraiser.webp\"}}", "kind": "move_file"}
+{"input": "figure out 7915 tablespoons in teaspoons", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"tablespoons\",\"to_unit\":\"teaspoons\",\"value\":7915}}", "kind": "convert_units"}
+{"input": "wake up Zed", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zed\"}}", "kind": "open_app"}
+{"input": "assistant, countdown of 194 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":194}}", "kind": "set_timer"}
+{"input": "sift through my files for water bills from my Garden directory ty", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Garden\",\"query\":\"water bills\"}}", "kind": "search_files+opt"}
+{"input": "yo register passport pickup on thursday beginning 5:45am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"5:45am\",\"title\":\"passport pickup\"}}", "kind": "create_event+opt"}
+{"input": "warn me to sign the form tomorrow at exactly 5:45am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"sign the form\",\"time\":\"5:45am\"}}", "kind": "set_reminder+opt"}
+{"input": "insert staff retreat into my schedule on friday at exactly 11am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"11am\",\"title\":\"staff retreat\"}}", "kind": "create_event+opt"}
+{"input": "craft a note named drum lesson from my Clips directory when you can", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Clips\",\"title\":\"drum lesson\"}}", "kind": "create_note+opt"}
+{"input": "hold a 224 minute countdown", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":224}}", "kind": "set_timer"}
+{"input": "rummage for soccer photos ty", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"soccer photos\"}}", "kind": "search_files"}
+{"input": "pls warn me to sign the form on wednesday ty", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"sign the form\"}}", "kind": "set_reminder"}
+{"input": "activate Weather", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "yo lookup hotels in Lisbon when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo examine coupon_list.odt ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"coupon_list.odt\"}}", "kind": "open_file"}
+{"input": "pls relaunch Brave when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Brave\"}}", "kind": "open_app"}
+{"input": "migrate quote_v4.epub into Retired", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"quote_v4.epub\"}}", "kind": "move_file"}
+{"input": "pls craft a note named housewarming ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"housewarming\"}}", "kind": "create_note"}
+{"input": "browse my files for recipe cards", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"recipe cards\"}}", "kind": "search_files"}
+{"input": "pls browse my files for pet records", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"pet records\"}}", "kind": "search_files"}
+{"input": "power up Weather", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}
+{"input": "register science fair on sunday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"science fair\"}}", "kind": "create_event"}
+{"input": "assistant, author a note titled passport pickup from my Legal directory ty", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Legal\",\"title\":\"passport pickup\"}}", "kind": "create_note+opt"}
+{"input": "pls produce a note titled staff retreat ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"staff retreat\"}}", "kind": "create_note"}
+{"input": "rummage for pet records", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"pet records\"}}", "kind": "search_files"}
+{"input": "examine bio_lab.webp ty", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"bio_lab.webp\"}}", "kind": "open_file"}
+{"input": "craft a note named science fair from my Retired directory when you can", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Retired\",\"title\":\"science fair\"}}", "kind": "create_note+opt"}
+{"input": "rummage for soccer photos located in Legal", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Legal\",\"query\":\"soccer photos\"}}", "kind": "search_files+opt"}
+{"input": "alarm in 188 minutes marked mask when you can", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"mask\",\"minutes\":188}}", "kind": "set_timer+opt"}
+{"input": "yo tune the volume to 38", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":38}}", "kind": "set_volume"}
+{"input": "yo figure out 4590 acres in hectares", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":4590}}", "kind": "convert_units"}
+{"input": "pls rate the restaurant online ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "yo sift through Legal", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "pls rummage for recipe cards from my Garden directory ty", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Garden\",\"query\":\"recipe cards\"}}", "kind": "search_files+opt"}
+{"input": "tune the volume to 64", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":64}}", "kind": "set_volume"}
+{"input": "yo wire money to Ines ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "glance at speech_notes.tex when you can", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"speech_notes.tex\"}}", "kind": "open_file"}
+{"input": "yo rummage for trip receipts from my Retired directory when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Retired\",\"query\":\"trip receipts\"}}", "kind": "search_files+opt"}
+{"input": "pls level the audio at 51 when you can", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":51}}", "kind": "set_volume"}
+{"input": "yo whichever one ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "pls craft a note named science fair ty", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"science fair\"}}", "kind": "create_note"}
+{"input": "pls usual drill please ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "drop coupon_list.odt into Legal", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Legal\",\"path\":\"coupon_list.odt\"}}", "kind": "move_file"}
+{"input": "park fundraiser.tex in Retired when you can", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Retired\",\"path\":\"fundraiser.tex\"}}", "kind": "move_file"}
+{"input": "pls enter housewarming in the calendar on thursday at exactly 10:10pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"10:10pm\",\"title\":\"housewarming\"}}", "kind": "create_event+opt"}
+{"input": "subscribe me to a newsletter ty", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "evaluate 1707 quarts in deciliters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"quarts\",\"to_unit\":\"deciliters\",\"value\":1707}}", "kind": "convert_units"}
+{"input": "yo examine tax_form_b.odt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"tax_form_b.odt\"}}", "kind": "open_file"}
+{"input": "yo sift through my files for pet records when you can", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"pet records\"}}", "kind": "search_files"}
+{"input": "yo register science fair on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"science fair\"}}", "kind": "create_event"}
+{"input": "register science fair on saturday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"science fair\"}}", "kind": "create_event"}
+{"input": "register orthodontist visit tomorrow beginning 11am ty", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"11am\",\"title\":\"orthodontist visit\"}}", "kind": "create_event+opt"}
+{"input": "flag a reminder on monday when you can", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "yo quantify 4149 acres into hectares when you can", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"acres\",\"to_unit\":\"hectares\",\"value\":4149}}", "kind": "convert_units"}
+{"input": "yo power up Weather when you can", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Weather\"}}", "kind": "open_app"}

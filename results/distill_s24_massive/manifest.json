@@ -1,0 +1,56 @@
+{
+  "n": 400,
+  "by_class": {
+    "out_of_scope": 100,
+    "missing_calendar": 50,
+    "create_event": 100,
+    "missing_volume": 50,
+    "set_reminder": 100
+  },
+  "available_by_class": {
+    "out_of_scope": 7280,
+    "missing_volume": 140,
+    "missing_calendar": 196,
+    "create_event": 138,
+    "set_reminder": 119
+  },
+  "by_scenario_oos": {
+    "social": 11,
+    "qa": 11,
+    "transport": 11,
+    "news": 11,
+    "weather": 12,
+    "cooking": 11,
+    "takeaway": 11,
+    "email": 11,
+    "recommendation": 11
+  },
+  "by_partition": {
+    "train": 297,
+    "dev": 46,
+    "test": 57
+  },
+  "seed": 24,
+  "sha256": "3a05967d039b6707719774c610aad51b5c2efa37f040836daa3e072d9e60024c",
+  "source": "MASSIVE 1.1 en-US, CC BY 4.0, https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz",
+  "archive_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "git": "008574d2",
+  "frozen_at": "2026-12-28T23:53:48",
+  "prereg": {
+    "question": "Does the task-2 recipe (rule data + teacher data + span student) carry over to human-written requests?",
+    "test": "400 MASSIVE en-US utterances (all partitions; no student or teacher ever trained on MASSIVE), labels by the rules in map_row",
+    "primary_metric": "label accuracy: tool name, or abstain reason, equal to the rule label (stage16.score tool_acc)",
+    "arms": {
+      "primary": "masked n=2670 3-seed avg_prob ensemble (stage 22 checkpoints; the stage 23 primary arm)",
+      "baseline": "n=0 3-seed avg_prob ensemble (stage 19 checkpoints: rule data only, no teacher data)",
+      "unmasked_2670": "n=2670 3-seed avg_prob ensemble (stage 19 checkpoints)",
+      "masked_2670_singles": "each masked n=2670 seed alone (mean, sd, per seed)",
+      "teacher": "Qwen3-8B-4bit with the stage 16 few-shot labeler (fewshot seed 42)"
+    },
+    "Q1_teacher_data_transfers": "GO if primary label acc > baseline and exact two-sided McNemar p < 0.05; KILL (teacher data does not help on human text) if primary <= baseline",
+    "Q2_gap_to_teacher": "ratio = primary label acc / teacher label acc on MASSIVE, compared with the same ratio on test_v3 (stage 23 saved predictions, not re-scored). GO (recipe transfers) if MASSIVE ratio >= test_v3 ratio - 10 points; KILL the claim 'the recipe generalizes beyond its own generator' if MASSIVE ratio < test_v3 ratio - 20 points; between: ITERATE",
+    "secondary": "exact match and day-slot accuracy on tool items (convention-dependent), per-class label accuracy, confusion counts",
+    "scoring_once": "each predictor scored on the frozen file once (sha checked first); predictions saved; a rerun refuses to overwrite",
+    "no_training": "no training, no new teacher data; only existing checkpoints"
+  }
+}

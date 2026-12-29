@@ -1,0 +1,24 @@
+ft_base_s1 {'all': 67.36, 'tool': 90.06, 'missing': 78.1, 'oos': 15.0, 'all-but-oos': 85.66}
+ft_base_s2 {'all': 66.84, 'tool': 86.19, 'missing': 71.43, 'oos': 27.0, 'all-but-oos': 80.77}
+ft_base_s42 {'all': 67.88, 'tool': 88.95, 'missing': 76.19, 'oos': 21.0, 'all-but-oos': 84.27}
+ft_teacher_s1 {'all': 78.24, 'tool': 87.29, 'missing': 90.48, 'oos': 49.0, 'all-but-oos': 88.46}
+ft_teacher_s2 {'all': 84.72, 'tool': 90.06, 'missing': 84.76, 'oos': 75.0, 'all-but-oos': 88.11}
+ft_teacher_s42 {'all': 90.16, 'tool': 93.37, 'missing': 86.67, 'oos': 88.0, 'all-but-oos': 90.91}
+scratch_base {'all': 68.13, 'tool': 80.66, 'missing': 88.57, 'oos': 24.0, 'all-but-oos': 83.57}
+scratch_teacher {'all': 74.61, 'tool': 75.69, 'missing': 90.48, 'oos': 56.0, 'all-but-oos': 81.12}
+small_prompt {'all': 51.04, 'tool': 88.4, 'missing': 5.71, 'oos': 31.0, 'all-but-oos': 58.04}
+teacher {'all': 80.57, 'tool': 97.24, 'missing': 36.19, 'oos': 97.0, 'all-but-oos': 74.83}
+n {'all': 386, 'tool': 181, 'missing': 105, 'oos': 100, 'all-but-oos': 286}
+ft_teacher_s42 scratch_teacher {'all': (66, 6, 7.3e-14), 'tool': (33, 1, 4.1e-09), 'missing': (0, 4, 0.12), 'oos': (33, 1, 4.1e-09), 'all-but-oos': (33, 5, 4.3e-06)}
+ft_teacher_s42 scratch_base {'all': (96, 11, 4.3e-18), 'tool': (26, 3, 1.5e-05), 'missing': (6, 8, 0.79), 'oos': (64, 0, 1.1e-19), 'all-but-oos': (32, 11, 0.0019)}
+ft_teacher_s1 scratch_teacher {'all': (44, 30, 0.13), 'tool': (25, 4, 0.0001), 'missing': (4, 4, 1.0), 'oos': (15, 22, 0.32), 'all-but-oos': (29, 8, 0.00075)}
+ft_teacher_s1 scratch_base {'all': (62, 23, 2.8e-05), 'tool': (23, 11, 0.058), 'missing': (4, 2, 0.69), 'oos': (35, 10, 0.00025), 'all-but-oos': (27, 13, 0.038)}
+ft_teacher_s2 scratch_teacher {'all': (58, 19, 9.8e-06), 'tool': (31, 5, 1.3e-05), 'missing': (0, 6, 0.031), 'oos': (27, 8, 0.0019), 'all-but-oos': (31, 11, 0.0029)}
+ft_teacher_s2 scratch_base {'all': (85, 21, 2.6e-10), 'tool': (26, 9, 0.006), 'missing': (6, 10, 0.45), 'oos': (53, 2, 8.6e-14), 'all-but-oos': (32, 19, 0.092)}
+clusters 196 largest [19, 20, 22, 23, 42]
+cluster CI ft_teacher_s42 scratch_teacher 9.6 22.0
+cluster CI ft_teacher_s42 scratch_base 15.2 31.1
+cluster CI ft_teacher_s1 scratch_teacher -3.4 10.2
+cluster CI ft_teacher_s1 scratch_base 4.5 16.1
+cluster CI ft_teacher_s2 scratch_teacher 3.8 16.4
+cluster CI ft_teacher_s2 scratch_base 10.3 25.1

@@ -78,6 +78,8 @@ Train and score the example model, which routes short requests, on the data in t
 
 | Path | Contents |
 |---|---|
+| [`docs/START_HERE.md`](docs/START_HERE.md) | Start here: each question, its stage, its code, its evidence, and how to re-check it on a CPU |
+| [`results/`](results/README.md) | Committed evidence of every finished stage (frozen tests, teacher labels, predictions, metrics) |
 | [`docs/RECIPE.md`](docs/RECIPE.md) | The method, step by step, with costs |
 | [`docs/REPORT.md`](docs/REPORT.md) | The experiments and their limits |
 | [`docs/INTERNALS.md`](docs/INTERNALS.md) | Code layout, the learn-from-corrections loop, research tracks |

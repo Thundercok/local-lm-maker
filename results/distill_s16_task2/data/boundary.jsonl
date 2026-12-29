@@ -1,0 +1,30 @@
+{"input": "schedule choir practice at 6pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_opt_only", "source": "boundary_rule"}
+{"input": "remind me to refill the water filter at 7am", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_opt_only", "source": "boundary_rule"}
+{"input": "timer called soup", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_opt_only", "source": "boundary_rule"}
+{"input": "search inside the Garage folder", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_opt_only", "source": "boundary_rule"}
+{"input": "note in Kids", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_opt_only", "source": "boundary_rule"}
+{"input": "move warranty_tv.pdf", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_req", "source": "boundary_rule"}
+{"input": "convert 12 km", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_req", "source": "boundary_rule"}
+{"input": "remind me to sign the permission slip", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_req", "source": "boundary_rule"}
+{"input": "put tax advisor call on the calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing_req", "source": "boundary_rule"}
+{"input": "open Kindle", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Kindle\"}}", "kind": "file_vs_app", "source": "boundary_rule"}
+{"input": "open rsvp_list.docx", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"rsvp_list.docx\"}}", "kind": "file_vs_app", "source": "boundary_rule"}
+{"input": "start Anki", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Anki\"}}", "kind": "file_vs_app", "source": "boundary_rule"}
+{"input": "pull up loan_terms.txt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"loan_terms.txt\"}}", "kind": "file_vs_app", "source": "boundary_rule"}
+{"input": "remind me in 25 minutes to ironing", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"ironing\",\"minutes\":25}}", "kind": "timer_vs_reminder", "source": "boundary_rule"}
+{"input": "remind me in 8 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":8}}", "kind": "timer_vs_reminder", "source": "boundary_rule"}
+{"input": "remind me to move the car tomorrow", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"move the car\"}}", "kind": "timer_vs_reminder", "source": "boundary_rule"}
+{"input": "schedule bike repair friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"bike repair\"}}", "kind": "event_vs_reminder", "source": "boundary_rule"}
+{"input": "add choir practice to my calendar on monday at 9am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"9am\",\"title\":\"choir practice\"}}", "kind": "event_vs_reminder", "source": "boundary_rule"}
+{"input": "set a reminder to refill the water filter on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"refill the water filter\"}}", "kind": "event_vs_reminder", "source": "boundary_rule"}
+{"input": "garden_plan.png", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "bare_value", "source": "boundary_rule"}
+{"input": "tomorrow at 4pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "bare_value", "source": "boundary_rule"}
+{"input": "tax advisor call on thursday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "bare_value", "source": "boundary_rule"}
+{"input": "do that again for Vault", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "bare_value", "source": "boundary_rule"}
+{"input": "email tour_dates.xlsx to Jo", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "near_oos", "source": "boundary_rule"}
+{"input": "book a dentist appointment online", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "near_oos", "source": "boundary_rule"}
+{"input": "what's the weather in Lyon", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "near_oos", "source": "boundary_rule"}
+{"input": "search the web for boarding passes", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "near_oos", "source": "boundary_rule"}
+{"input": "find files about fence quotes in Garage", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Garage\",\"query\":\"fence quotes\"}}", "kind": "search_folder", "source": "boundary_rule"}
+{"input": "turn the volume down to 0", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":0}}", "kind": "edge_value", "source": "boundary_rule"}
+{"input": "how many miles is 3.5 km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"km\",\"to_unit\":\"miles\",\"value\":3.5}}", "kind": "edge_value", "source": "boundary_rule"}

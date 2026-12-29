@@ -1,0 +1,20 @@
+{"input": "prompt me to buy batteries on tuesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"buy batteries\"}}", "kind": "set_reminder"}
+{"input": "kindly file brochure.rtf under Family cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"brochure.rtf\"}}", "kind": "move_file"}
+{"input": "quick summon Steam now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Steam\"}}", "kind": "open_app"}
+{"input": "would you compose a note titled team lunch", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team lunch\"}}", "kind": "create_note"}
+{"input": "would you spin up a note named team lunch", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team lunch\"}}", "kind": "create_note"}
+{"input": "time 161 minutes for me cheers", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":161}}", "kind": "set_timer"}
+{"input": "quick compose a note cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "whatsapp Viktor hello cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick spin up a note named kids recital at Old now", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Old\",\"title\":\"kids recital\"}}", "kind": "create_note+opt"}
+{"input": "kindly time 124 minutes for me tagged cookies", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"cookies\",\"minutes\":124}}", "kind": "set_timer+opt"}
+{"input": "google the news cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "crank the speakers to 35 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "quick file rental_agreement.zip under Scans cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Scans\",\"path\":\"rental_agreement.zip\"}}", "kind": "move_file"}
+{"input": "whatever is needed cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "kindly trawl for holiday cards in the folder Scans cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Scans\",\"query\":\"holiday cards\"}}", "kind": "search_files+opt"}
+{"input": "inspect seating_chart.heic", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"seating_chart.heic\"}}", "kind": "open_file"}
+{"input": "would you drag rental_agreement.zip into Old", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"rental_agreement.zip\"}}", "kind": "move_file"}
+{"input": "quick trawl in Family now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "quick file brochure.key under Uni", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"brochure.key\"}}", "kind": "move_file"}
+{"input": "work out 230.5 yards as meters now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":230.5}}", "kind": "convert_units"}

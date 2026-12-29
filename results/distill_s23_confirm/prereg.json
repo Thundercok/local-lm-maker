@@ -1,0 +1,83 @@
+{
+  "stage": 23,
+  "written_at": "2026-12-28T23:39:24",
+  "git": "008574d2",
+  "status": "written before test_v3 exists; no arm has seen test_v3",
+  "test": {
+    "name": "test_v3",
+    "n": 400,
+    "split": "v3",
+    "seed": 23,
+    "rule": "same generator as test_v2 (t2_spec.make_row, kinds_mix); new templates, leading verbs, fillers and slot values; disjoint from train, val, old test, val_hard, test_v2, boundary items and every teacher pool input; disjointness asserted in code; frozen with sha256 before any scoring; no hand labels"
+  },
+  "arms": {
+    "primary": {
+      "desc": "masked n=2670, 3 seeds, avg_prob ensemble, ab_scale=1.0 (no tuning)",
+      "ckpts": [
+        "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+      ],
+      "method": "avg_prob"
+    },
+    "cmp_unmasked_2670_avg_prob": {
+      "desc": "unmasked n=2670 (stage 19 checkpoints), 3 seeds, avg_prob",
+      "ckpts": [
+        "runs/distill_s19_t2budget/arms/n2670_s42/best.pt",
+        "runs/distill_s19_t2budget/arms/n2670_s1/best.pt",
+        "runs/distill_s19_t2budget/arms/n2670_s2/best.pt"
+      ],
+      "method": "avg_prob"
+    },
+    "cmp_masked_2670_single": {
+      "desc": "masked n=2670, each seed alone; report mean, sd and per seed",
+      "ckpts": [
+        "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+      ],
+      "method": "single"
+    },
+    "secondary_masked_7104_avg_prob": {
+      "desc": "masked n=7104, 3 seeds, avg_prob",
+      "ckpts": [
+        "runs/distill_s22_mask_tags/arms/n7104_s42/best.pt",
+        "runs/distill_s22_mask_tags/arms/n7104_s1/best.pt",
+        "runs/distill_s22_mask_tags/arms/n7104_s2/best.pt"
+      ],
+      "method": "avg_prob"
+    },
+    "recipe_masked_2670_vote": {
+      "desc": "masked n=2670, 3 seeds, vote (the current RECIPE rule); only for the RECIPE decision",
+      "ckpts": [
+        "runs/distill_s22_mask_tags/arms/n2670_s42/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s1/best.pt",
+        "runs/distill_s22_mask_tags/arms/n2670_s2/best.pt"
+      ],
+      "method": "vote"
+    },
+    "teacher": {
+      "desc": "Qwen3-8B-4bit (mlx_lm), stage 16 few-shot labeler (fewshot_seed 42), greedy, batch 4, inputs <= 2000 chars, progress saved every batch"
+    }
+  },
+  "why_these": "all choices fixed by val_hard and earlier stages: mask_abstain_tags (stage 22), avg_prob beat vote on val_hard at n=2670 (49.00 vs 47.67) and n=7104 (55.67 vs 55.00); n=2670 vs 7104 from stage 21/22",
+  "no_training": "reuse existing best.pt checkpoints only; no retraining, no new teacher labels for training",
+  "metrics": [
+    "exact",
+    "tool_acc",
+    "arg_exact",
+    "valid_json",
+    "pct_of_teacher (exact / teacher exact)"
+  ],
+  "primary_test": {
+    "compare": "primary vs cmp_unmasked_2670_avg_prob, paired on the 400 test_v3 items",
+    "test": "exact two-sided McNemar (stage16.mcnemar)",
+    "alpha": 0.05,
+    "claim_holds_if": "p < 0.05 and primary exact > unmasked exact",
+    "ci": "95% paired bootstrap CI of the exact difference (primary - unmasked), 10000 resamples of items, seed 23, percentile"
+  },
+  "secondary_tests": "McNemar (fixed/broken, p) of primary vs each masked single seed, vs masked 7104 avg_prob, vs masked 2670 vote; reported, not used for the primary claim; no multiple-comparison correction",
+  "recipe_rule": "RECIPE ensemble rule changes from vote to avg_prob only if on test_v3 recipe_masked_2670_vote exact <= primary exact (avg_prob not worse); otherwise RECIPE keeps vote and states what test_v3 shows",
+  "scoring_once": "every arm scored on test_v3 exactly once, sha256 checked before scoring; predictions saved; a second run refuses to overwrite",
+  "after": "test_v2 becomes a dev set (it was scored many times in stages 21-22)"
+}

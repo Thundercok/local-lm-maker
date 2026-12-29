@@ -1,0 +1,43 @@
+{
+  "log_rows": 2348,
+  "log_from": "2026-12-11T02:31:30.871413+00:00",
+  "log_to": "2026-12-23T19:21:40.543793+00:00",
+  "dropped": {
+    "in_real_v1_test": 200,
+    "not_typed": 721,
+    "cut_by_log": 34,
+    "duplicate": 231,
+    "in_train_pool_or_test": 1
+  },
+  "candidates": 1161,
+  "candidates_by_stratum": {
+    "short": 90,
+    "long": 352,
+    "offered": 608,
+    "vi": 106,
+    "slash": 5
+  },
+  "quota": {
+    "offered": 25,
+    "slash": 15,
+    "vi": 30,
+    "short": 30,
+    "long": 50
+  },
+  "taken": {
+    "offered": 25,
+    "slash": 5,
+    "vi": 30,
+    "short": 30,
+    "long": 60
+  },
+  "n": 150,
+  "prompts_with_secret_redacted": 0,
+  "context": {
+    "found": 123,
+    "chat_start": 18,
+    "unknown": 9
+  },
+  "seed": 12,
+  "sha256": "aa6d1c85b07aa354f6c44ac4a8d489587252fceb23553a6c723f0de172a52c16"
+}

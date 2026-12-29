@@ -1,0 +1,49 @@
+{
+  "prereg_sha256": "dd1339f4a1e93cc00958c750f349bbff6689df93e509834c4cde13d74ded1bf6",
+  "test2_sha256": "9f1615472bb73a37c0aefee1829c38c514098fda8673e1af7634369a09dada2b",
+  "dev_sha256": "18b3a0c6cdd2a36926366440d29ec1ad966e79dc33403f83eafa76eea247b56c",
+  "pool_sha256": "5d5e1b447e1f901ce09439a361dfe1e92f985466b420fd2dc706838c6d4aa26b",
+  "s24_test_sha256": "3a05967d039b6707719774c610aad51b5c2efa37f040836daa3e072d9e60024c",
+  "archive_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+  "available_unused": {
+    "out_of_scope": 7135,
+    "missing_volume": 89,
+    "missing_calendar": 146,
+    "create_event": 56,
+    "set_reminder": 28
+  },
+  "dev_by_class": {
+    "missing_volume": 44,
+    "missing_calendar": 73,
+    "out_of_scope": 53,
+    "set_reminder": 14,
+    "create_event": 28
+  },
+  "test2_by_class": {
+    "missing_volume": 45,
+    "missing_calendar": 73,
+    "out_of_scope": 53,
+    "create_event": 28,
+    "set_reminder": 14
+  },
+  "pool_by_scenario": {
+    "qa": 119,
+    "audio": 87,
+    "transport": 43,
+    "calendar": 696,
+    "takeaway": 21,
+    "email": 111,
+    "news": 56,
+    "alarm": 217,
+    "recommendation": 34,
+    "weather": 66,
+    "cooking": 18,
+    "social": 32
+  },
+  "n_dev": 212,
+  "n_test2": 213,
+  "n_pool": 1500,
+  "seed": 25,
+  "git": "887bbed0",
+  "frozen_at": "2026-12-29T06:23:59"
+}

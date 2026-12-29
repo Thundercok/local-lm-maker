@@ -1,0 +1,29 @@
+{"source": "remind me to refill the water filter at 7am", "cand": "could you remind me to replace the water filter at seven o'clock in the morning", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "Please relocate the warranty document", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "Transfer the warranty file", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "Could you shift the warranty PDF", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "Move the warranty document over", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "Send the warranty file somewhere", "why": "lost_specific"}
+{"source": "move warranty_tv.pdf", "cand": "I need to transfer the warranty PDF", "why": "lost_specific"}
+{"source": "remind me in 25 minutes to ironing", "cand": "Please remind me to iron in 25 minutes", "why": "lost_value"}
+{"source": "remind me in 25 minutes to ironing", "cand": "Could you remind me to iron in 25 minutes", "why": "lost_value"}
+{"source": "remind me in 25 minutes to ironing", "cand": "I should be reminded to iron in 25 minutes", "why": "lost_value"}
+{"source": "remind me to move the car tomorrow", "cand": "Remind me tomorrow about moving the car", "why": "lost_value"}
+{"source": "schedule bike repair friday", "cand": "I would like to schedule the bike repair on Friday.", "why": "lost_value"}
+{"source": "schedule bike repair friday", "cand": "Please schedule the bike repair for Friday.", "why": "lost_value"}
+{"source": "schedule bike repair friday", "cand": "Set the bike repair appointment for Friday.", "why": "lost_value"}
+{"source": "add choir practice to my calendar on monday at 9am", "cand": "Please schedule choir practice on my calendar for Monday at 9am.", "why": "lost_value"}
+{"source": "add choir practice to my calendar on monday at 9am", "cand": "I would like to add choir practice to my calendar on Monday at 9am.", "why": "lost_value"}
+{"source": "add choir practice to my calendar on monday at 9am", "cand": "Add choir practice to my calendar for Monday at 9am.", "why": "lost_value"}
+{"source": "add choir practice to my calendar on monday at 9am", "cand": "Please include choir practice in my calendar for Monday at 9am.", "why": "lost_value"}
+{"source": "set a reminder to refill the water filter on sunday", "cand": "set a reminder for refilling the water filter on Sunday", "why": "lost_value"}
+{"source": "set a reminder to refill the water filter on sunday", "cand": "set a reminder to refill the water filter on Sunday please", "why": "duplicate"}
+{"source": "email tour_dates.xlsx to Jo", "cand": "I\u2019d like to email Jo the tour_dates.xlsx spreadsheet.", "why": "non_ascii"}
+{"source": "what's the weather in Lyon", "cand": "What's the weather like in Lyon today?", "why": "new_specific"}
+{"source": "turn the volume down to 0", "cand": "Please reduce the volume to 0.", "why": "lost_value"}
+{"source": "turn the volume down to 0", "cand": "Set the volume to 0.", "why": "lost_value"}
+{"source": "turn the volume down to 0", "cand": "Make the volume 0.", "why": "lost_value"}
+{"source": "turn the volume down to 0", "cand": "Switch the volume down to 0.", "why": "lost_value"}
+{"source": "how many miles is 3.5 km", "cand": "Convert 3.5 kilometers to miles", "why": "lost_value"}
+{"source": "how many miles is 3.5 km", "cand": "Please convert 3.5 kilometers to miles", "why": "lost_value"}
+{"source": "how many miles is 3.5 km", "cand": "How do I convert 3.5 kilometers to miles?", "why": "lost_value"}

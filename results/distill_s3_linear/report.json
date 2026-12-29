@@ -1,0 +1,379 @@
+{
+  "ablation": {
+    "orig": {
+      "test_id": 98.67,
+      "test_ood": 60.67,
+      "test_ood_strict": 70.06,
+      "test_ood_strict_v2": 66.67
+    },
+    "orig+para": {
+      "test_id": 98.0,
+      "test_ood": 67.33,
+      "test_ood_strict": 64.33,
+      "test_ood_strict_v2": 68.12
+    },
+    "orig+pool": {
+      "test_id": 98.33,
+      "test_ood": 63.67,
+      "test_ood_strict": 71.97,
+      "test_ood_strict_v2": 76.81
+    },
+    "orig+para+pool": {
+      "test_id": 98.33,
+      "test_ood": 73.33,
+      "test_ood_strict": 71.97,
+      "test_ood_strict_v2": 75.36
+    }
+  },
+  "deploy": {
+    "n_params": 1828978,
+    "fp32_mb": 7.0,
+    "n_features": 48130,
+    "latency_ms_median": 0.166
+  },
+  "mcnemar": {
+    "orig -> orig+para": {
+      "test_id": {
+        "fixed": 0,
+        "broken": 2,
+        "p": 0.5
+      },
+      "test_ood": {
+        "fixed": 35,
+        "broken": 15,
+        "p": 0.006600447966810918
+      },
+      "test_ood_strict_v2": {
+        "fixed": 2,
+        "broken": 1,
+        "p": 1.0
+      }
+    },
+    "orig -> orig+pool": {
+      "test_id": {
+        "fixed": 0,
+        "broken": 1,
+        "p": 1.0
+      },
+      "test_ood": {
+        "fixed": 27,
+        "broken": 18,
+        "p": 0.23269319190831084
+      },
+      "test_ood_strict_v2": {
+        "fixed": 8,
+        "broken": 1,
+        "p": 0.0390625
+      }
+    },
+    "orig+para -> orig+pool": {
+      "test_id": {
+        "fixed": 2,
+        "broken": 1,
+        "p": 1.0
+      },
+      "test_ood": {
+        "fixed": 23,
+        "broken": 34,
+        "p": 0.18485048241641847
+      },
+      "test_ood_strict_v2": {
+        "fixed": 8,
+        "broken": 2,
+        "p": 0.109375
+      }
+    },
+    "orig+para -> orig+para+pool": {
+      "test_id": {
+        "fixed": 1,
+        "broken": 0,
+        "p": 1.0
+      },
+      "test_ood": {
+        "fixed": 25,
+        "broken": 7,
+        "p": 0.0021024015732109547
+      },
+      "test_ood_strict_v2": {
+        "fixed": 6,
+        "broken": 1,
+        "p": 0.125
+      }
+    },
+    "orig -> orig+para+pool": {
+      "test_id": {
+        "fixed": 0,
+        "broken": 1,
+        "p": 1.0
+      },
+      "test_ood": {
+        "fixed": 50,
+        "broken": 12,
+        "p": 1.2143807700186297e-06
+      },
+      "test_ood_strict_v2": {
+        "fixed": 8,
+        "broken": 2,
+        "p": 0.109375
+      }
+    }
+  },
+  "student0": {
+    "pool_acc": 70.67,
+    "n_errors": 422
+  },
+  "curve": {
+    "random": {
+      "50": {
+        "test_ood": [
+          67.53,
+          0.45
+        ],
+        "test_ood_strict_v2": [
+          70.72,
+          0.64
+        ],
+        "test_id": [
+          98.07,
+          0.15
+        ]
+      },
+      "100": {
+        "test_ood": [
+          68.27,
+          0.43
+        ],
+        "test_ood_strict_v2": [
+          71.3,
+          0.65
+        ],
+        "test_id": [
+          98.26,
+          0.15
+        ]
+      },
+      "200": {
+        "test_ood": [
+          68.33,
+          0.53
+        ],
+        "test_ood_strict_v2": [
+          72.17,
+          0.65
+        ],
+        "test_id": [
+          98.2,
+          0.18
+        ]
+      },
+      "400": {
+        "test_ood": [
+          69.33,
+          1.2
+        ],
+        "test_ood_strict_v2": [
+          73.62,
+          1.89
+        ],
+        "test_id": [
+          98.33,
+          0.24
+        ]
+      },
+      "800": {
+        "test_ood": [
+          70.4,
+          0.89
+        ],
+        "test_ood_strict_v2": [
+          73.91,
+          1.78
+        ],
+        "test_id": [
+          98.26,
+          0.15
+        ]
+      },
+      "1439": {
+        "test_ood": [
+          73.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          75.36,
+          0.0
+        ],
+        "test_id": [
+          98.33,
+          0.0
+        ]
+      }
+    },
+    "uncertain": {
+      "50": {
+        "test_ood": [
+          68.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          71.01,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "100": {
+        "test_ood": [
+          69.0,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          72.46,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "200": {
+        "test_ood": [
+          69.0,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          71.01,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "400": {
+        "test_ood": [
+          69.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          71.01,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "800": {
+        "test_ood": [
+          71.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          75.36,
+          0.0
+        ],
+        "test_id": [
+          98.33,
+          0.0
+        ]
+      },
+      "1439": {
+        "test_ood": [
+          73.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          75.36,
+          0.0
+        ],
+        "test_id": [
+          98.33,
+          0.0
+        ]
+      }
+    },
+    "errors": {
+      "50": {
+        "test_ood": [
+          67.67,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          72.46,
+          0.0
+        ],
+        "test_id": [
+          97.67,
+          0.0
+        ]
+      },
+      "100": {
+        "test_ood": [
+          68.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          73.91,
+          0.0
+        ],
+        "test_id": [
+          97.67,
+          0.0
+        ]
+      },
+      "200": {
+        "test_ood": [
+          68.33,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          73.91,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "400": {
+        "test_ood": [
+          69.0,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          73.91,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      },
+      "422": {
+        "test_ood": [
+          69.0,
+          0.0
+        ],
+        "test_ood_strict_v2": [
+          73.91,
+          0.0
+        ],
+        "test_id": [
+          98.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "errors_in_uncertain": {
+    "50": 41,
+    "1439": 422,
+    "200": 146,
+    "400": 256,
+    "100": 77,
+    "800": 387
+  }
+}

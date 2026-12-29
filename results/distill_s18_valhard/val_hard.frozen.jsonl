@@ -1,0 +1,300 @@
+{"input": "prompt me to buy batteries on tuesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"buy batteries\"}}", "kind": "set_reminder"}
+{"input": "kindly file brochure.rtf under Family cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"brochure.rtf\"}}", "kind": "move_file"}
+{"input": "quick summon Steam now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Steam\"}}", "kind": "open_app"}
+{"input": "would you compose a note titled team lunch", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team lunch\"}}", "kind": "create_note"}
+{"input": "would you spin up a note named team lunch", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team lunch\"}}", "kind": "create_note"}
+{"input": "time 161 minutes for me cheers", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":161}}", "kind": "set_timer"}
+{"input": "quick compose a note cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "whatsapp Viktor hello cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick spin up a note named kids recital at Old now", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Old\",\"title\":\"kids recital\"}}", "kind": "create_note+opt"}
+{"input": "kindly time 124 minutes for me tagged cookies", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"cookies\",\"minutes\":124}}", "kind": "set_timer+opt"}
+{"input": "google the news cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "crank the speakers to 35 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "quick file rental_agreement.zip under Scans cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Scans\",\"path\":\"rental_agreement.zip\"}}", "kind": "move_file"}
+{"input": "whatever is needed cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "kindly trawl for holiday cards in the folder Scans cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Scans\",\"query\":\"holiday cards\"}}", "kind": "search_files+opt"}
+{"input": "inspect seating_chart.heic", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"seating_chart.heic\"}}", "kind": "open_file"}
+{"input": "would you drag rental_agreement.zip into Old", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"rental_agreement.zip\"}}", "kind": "move_file"}
+{"input": "quick trawl in Family now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "quick file brochure.key under Uni", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"brochure.key\"}}", "kind": "move_file"}
+{"input": "work out 230.5 yards as meters now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":230.5}}", "kind": "convert_units"}
+{"input": "would you slot dentist followup into my calendar on thursday around 7pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"7pm\",\"title\":\"dentist followup\"}}", "kind": "create_event+opt"}
+{"input": "would you ring a bell after 117 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":117}}", "kind": "set_timer"}
+{"input": "kindly work out 184.3 stones as kg cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":184.3}}", "kind": "convert_units"}
+{"input": "shop for sneakers online", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "lower the speakers to 5 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":5}}", "kind": "set_volume"}
+{"input": "quick compose a note titled guitar class at Personal now", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Personal\",\"title\":\"guitar class\"}}", "kind": "create_note+opt"}
+{"input": "pop open the file cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "work out that as meters", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "would you lower the speakers to 55", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":55}}", "kind": "set_volume"}
+{"input": "quick focus Podcasts now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "beep tagged noodles", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "quick file map_scan.zip under Scans cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Scans\",\"path\":\"map_scan.zip\"}}", "kind": "move_file"}
+{"input": "kindly send study_guide.zip over to the Old folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"study_guide.zip\"}}", "kind": "move_file"}
+{"input": "quick mark visa interview on the calendar on wednesday now", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"visa interview\"}}", "kind": "create_event"}
+{"input": "send seating_chart.rtf over to the Uni folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"seating_chart.rtf\"}}", "kind": "move_file"}
+{"input": "would you inspect plan_b.zip", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"plan_b.zip\"}}", "kind": "open_file"}
+{"input": "quick plan open house on friday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"open house\"}}", "kind": "create_event"}
+{"input": "scribble a note called team lunch in the folder Uni", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Uni\",\"title\":\"team lunch\"}}", "kind": "create_note+opt"}
+{"input": "quick route me to Dubai by car cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "trawl for electric bills at Old cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Old\",\"query\":\"electric bills\"}}", "kind": "search_files+opt"}
+{"input": "summon Audacity now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "compute 253.0 stones in kg now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":253.0}}", "kind": "convert_units"}
+{"input": "quick preview plan_b.heic", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"plan_b.heic\"}}", "kind": "open_file"}
+{"input": "focus Audacity cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "would you drag map_scan.rtf into Old", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"map_scan.rtf\"}}", "kind": "move_file"}
+{"input": "would you tomorrow around 3:15pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "arrange dentist followup tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"dentist followup\"}}", "kind": "create_event"}
+{"input": "whatsapp Bao hello", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "send seating_chart.key over to the Uni folder cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"seating_chart.key\"}}", "kind": "move_file"}
+{"input": "would you compute 634.4 knots", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "kindly pop open study_guide.heic cheers", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"study_guide.heic\"}}", "kind": "open_file"}
+{"input": "kindly trawl for electric bills cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"electric bills\"}}", "kind": "search_files"}
+{"input": "focus Maps cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Maps\"}}", "kind": "open_app"}
+{"input": "pop open study_guide.key now", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"study_guide.key\"}}", "kind": "open_file"}
+{"input": "fetch brochure.heic on screen", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"brochure.heic\"}}", "kind": "open_file"}
+{"input": "route me to Dubai by car", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "stash warranty.heic in Scans now", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Scans\",\"path\":\"warranty.heic\"}}", "kind": "move_file"}
+{"input": "quick time 126 minutes for me now", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":126}}", "kind": "set_timer"}
+{"input": "kindly trawl for holiday cards", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"holiday cards\"}}", "kind": "search_files"}
+{"input": "kindly spin up a note named dentist followup", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"dentist followup\"}}", "kind": "create_note"}
+{"input": "would you pop open notes_final.zip", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_final.zip\"}}", "kind": "open_file"}
+{"input": "kindly beep tagged cookies now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "quick slot kids recital into my calendar on monday around 7pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"7pm\",\"title\":\"kids recital\"}}", "kind": "create_event+opt"}
+{"input": "quick focus Arc now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Arc\"}}", "kind": "open_app"}
+{"input": "kindly compute 448.3 pints in liters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":448.3}}", "kind": "convert_units"}
+{"input": "inspect rental_agreement.rtf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"rental_agreement.rtf\"}}", "kind": "open_file"}
+{"input": "kindly whatsapp Viktor hello", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kindly route me to Dubai by car", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick lower the speakers to 55 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":55}}", "kind": "set_volume"}
+{"input": "phone Bao cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick scribble a note called guitar class cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"guitar class\"}}", "kind": "create_note"}
+{"input": "would you query my drive for holiday cards in the folder Old", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Old\",\"query\":\"holiday cards\"}}", "kind": "search_files+opt"}
+{"input": "kindly preview that document", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "kindly kitchen timer 177 minutes tagged cookies now", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"cookies\",\"minutes\":177}}", "kind": "set_timer+opt"}
+{"input": "crank the speakers to 55 cheers", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":55}}", "kind": "set_volume"}
+{"input": "would you time 151 minutes for me tagged noodles", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"noodles\",\"minutes\":151}}", "kind": "set_timer+opt"}
+{"input": "would you run Arc", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Arc\"}}", "kind": "open_app"}
+{"input": "kindly work out 988.0 pints as liters cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":988.0}}", "kind": "convert_units"}
+{"input": "quick compose a note titled dentist followup at Uni now", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Uni\",\"title\":\"dentist followup\"}}", "kind": "create_note+opt"}
+{"input": "would you spin up a note in the folder Family", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "would you preview notes_final.rtf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_final.rtf\"}}", "kind": "open_file"}
+{"input": "quick compose a note titled team lunch in the folder Family", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Family\",\"title\":\"team lunch\"}}", "kind": "create_note+opt"}
+{"input": "kindly google the news", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "plan guitar class on monday now", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"guitar class\"}}", "kind": "create_event"}
+{"input": "whatever works", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "kindly run Audacity", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "quick stash it in Old cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "time 167 minutes for me", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":167}}", "kind": "set_timer"}
+{"input": "raise sound output to 85", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":85}}", "kind": "set_volume"}
+{"input": "would you slot open house into my calendar now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "beep in 164 minutes titled steam now", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"steam\",\"minutes\":164}}", "kind": "set_timer+opt"}
+{"input": "quick jog my memory on wednesday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "quick prompt me to sign the lease on saturday cheers", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"sign the lease\"}}", "kind": "set_reminder"}
+{"input": "kindly kick off Audacity", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "quick send seating_chart.rtf over to the Family folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"seating_chart.rtf\"}}", "kind": "move_file"}
+{"input": "stash rental_agreement.rtf in Family", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"rental_agreement.rtf\"}}", "kind": "move_file"}
+{"input": "calculate how many kg are in 450.9 stones", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":450.9}}", "kind": "convert_units"}
+{"input": "jog my memory to call grandma on wednesday by 6am cheers", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"call grandma\",\"time\":\"6am\"}}", "kind": "set_reminder+opt"}
+{"input": "quick scribble a note called guitar class now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"guitar class\"}}", "kind": "create_note"}
+{"input": "shop for sneakers online now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick compute 393.4 knots in mph", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":393.4}}", "kind": "convert_units"}
+{"input": "quick seek lab results now", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lab results\"}}", "kind": "search_files"}
+{"input": "kindly plan team lunch on wednesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"team lunch\"}}", "kind": "create_event"}
+{"input": "calculate how many liters are in 829.9 pints now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":829.9}}", "kind": "convert_units"}
+{"input": "would you lower the speakers to 5", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":5}}", "kind": "set_volume"}
+{"input": "phone Bao", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "comb through my files for moving boxes list now", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"moving boxes list\"}}", "kind": "search_files"}
+{"input": "drag loan_form.rtf into Family", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"loan_form.rtf\"}}", "kind": "move_file"}
+{"input": "would you kick off Audacity", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "time 107 minutes for me cheers", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":107}}", "kind": "set_timer"}
+{"input": "kindly raise sound output to 45 cheers", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":45}}", "kind": "set_volume"}
+{"input": "run Steam now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Steam\"}}", "kind": "open_app"}
+{"input": "carry on", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you work out that as kg now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "would you calculate how many mph are in 570.7 knots", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":570.7}}", "kind": "convert_units"}
+{"input": "jog my memory to buy batteries on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"buy batteries\"}}", "kind": "set_reminder"}
+{"input": "raise sound output to 15", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":15}}", "kind": "set_volume"}
+{"input": "work out 180.1 stones as kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":180.1}}", "kind": "convert_units"}
+{"input": "kindly plan kids recital on sunday by 3:15pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"3:15pm\",\"title\":\"kids recital\"}}", "kind": "create_event+opt"}
+{"input": "kindly comb through my files for lab results", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lab results\"}}", "kind": "search_files"}
+{"input": "kindly whatever is needed cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "ping me to water the lawn now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "calculate how many meters are in 491.4 yards now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":491.4}}", "kind": "convert_units"}
+{"input": "quick prompt me to pay the gas bill on friday around 7pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"pay the gas bill\",\"time\":\"7pm\"}}", "kind": "set_reminder+opt"}
+{"input": "quick jog my memory to water the lawn today by 9:40pm cheers", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"water the lawn\",\"time\":\"9:40pm\"}}", "kind": "set_reminder+opt"}
+{"input": "kindly ping me to water the lawn on saturday around 9:40pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"water the lawn\",\"time\":\"9:40pm\"}}", "kind": "set_reminder+opt"}
+{"input": "comb through my files for electric bills", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"electric bills\"}}", "kind": "search_files"}
+{"input": "kindly route me to Sydney by car", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "work out 888.9 knots as mph now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":888.9}}", "kind": "convert_units"}
+{"input": "would you query my drive for lab results in the folder Family cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Family\",\"query\":\"lab results\"}}", "kind": "search_files+opt"}
+{"input": "raise sound output to 35", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "would you spin up a note named guitar class cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"guitar class\"}}", "kind": "create_note"}
+{"input": "quick calculate how many kg are in 596.8 stones", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":596.8}}", "kind": "convert_units"}
+{"input": "kindly raise sound output to 25 cheers", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "trawl for holiday cards cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"holiday cards\"}}", "kind": "search_files"}
+{"input": "kindly compute 953.3 knots in mph now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":953.3}}", "kind": "convert_units"}
+{"input": "drag rental_agreement.key into Uni now", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"rental_agreement.key\"}}", "kind": "move_file"}
+{"input": "would you send study_guide.heic over to the Family folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"study_guide.heic\"}}", "kind": "move_file"}
+{"input": "kindly spin up a note named dentist followup at Old cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Old\",\"title\":\"dentist followup\"}}", "kind": "create_note+opt"}
+{"input": "quick scribble a note called kids recital now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"kids recital\"}}", "kind": "create_note"}
+{"input": "would you seek lab results", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lab results\"}}", "kind": "search_files"}
+{"input": "quick arrange team lunch on saturday around 9:40pm cheers", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"time\":\"9:40pm\",\"title\":\"team lunch\"}}", "kind": "create_event+opt"}
+{"input": "carry on now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you summon Audacity", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Audacity\"}}", "kind": "open_app"}
+{"input": "whatever is needed", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "quick seek holiday cards at Personal", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Personal\",\"query\":\"holiday cards\"}}", "kind": "search_files+opt"}
+{"input": "kick off Arc cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Arc\"}}", "kind": "open_app"}
+{"input": "kindly run Podcasts cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "quick that thing we discussed", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "kindly query my drive for moving boxes list in the folder Scans now", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Scans\",\"query\":\"moving boxes list\"}}", "kind": "search_files+opt"}
+{"input": "quick time 125 minutes for me now", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":125}}", "kind": "set_timer"}
+{"input": "quick spin up a note named visa interview at Old now", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Old\",\"title\":\"visa interview\"}}", "kind": "create_note+opt"}
+{"input": "kindly spin up a note named visa interview", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"visa interview\"}}", "kind": "create_note"}
+{"input": "quick mark team lunch on the calendar on wednesday cheers", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"team lunch\"}}", "kind": "create_event"}
+{"input": "quick jog my memory to water the lawn on tuesday around 6am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"water the lawn\",\"time\":\"6am\"}}", "kind": "set_reminder+opt"}
+{"input": "work out that as mph cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "would you arrange something on thursday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "spin up a note named dentist followup now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"dentist followup\"}}", "kind": "create_note"}
+{"input": "kindly file seating_chart.zip under Family", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"seating_chart.zip\"}}", "kind": "move_file"}
+{"input": "comb through my files for lab results in the folder Uni", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Uni\",\"query\":\"lab results\"}}", "kind": "search_files+opt"}
+{"input": "kindly phone Bao cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick ping me to sign the lease today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"sign the lease\"}}", "kind": "set_reminder"}
+{"input": "kindly compose a note titled guitar class now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"guitar class\"}}", "kind": "create_note"}
+{"input": "kindly whatsapp Hana hello", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kindly compute 755.8 knots in mph cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":755.8}}", "kind": "convert_units"}
+{"input": "trawl for car photos now", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"car photos\"}}", "kind": "search_files"}
+{"input": "quick slot dentist followup into my calendar on thursday around 6am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"6am\",\"title\":\"dentist followup\"}}", "kind": "create_event+opt"}
+{"input": "would you file invoice_april.heic under Old now", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"invoice_april.heic\"}}", "kind": "move_file"}
+{"input": "would you whatever works", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you run Maps", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Maps\"}}", "kind": "open_app"}
+{"input": "quick crank the speakers to 55 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":55}}", "kind": "set_volume"}
+{"input": "kindly lower the speakers to 65", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":65}}", "kind": "set_volume"}
+{"input": "would you slot dentist followup into my calendar on saturday now", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"dentist followup\"}}", "kind": "create_event"}
+{"input": "kindly that thing we discussed", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "stash warranty.heic in Uni now", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"warranty.heic\"}}", "kind": "move_file"}
+{"input": "ping me to sign the lease on thursday by 3:15pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"sign the lease\",\"time\":\"3:15pm\"}}", "kind": "set_reminder+opt"}
+{"input": "quick jog my memory to renew the parking permit today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"renew the parking permit\"}}", "kind": "set_reminder"}
+{"input": "stash rental_agreement.heic in Scans", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Scans\",\"path\":\"rental_agreement.heic\"}}", "kind": "move_file"}
+{"input": "quick fly me to Madrid", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "summon Podcasts", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "quick work out 464.6 knots as mph", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":464.6}}", "kind": "convert_units"}
+{"input": "fly me to Sydney", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "whatever is needed now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "quick google the news", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick jog my memory on sunday cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "mark guitar class on the calendar on tuesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"guitar class\"}}", "kind": "create_event"}
+{"input": "trawl for electric bills in the folder Uni now", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Uni\",\"query\":\"electric bills\"}}", "kind": "search_files+opt"}
+{"input": "would you route me to Sydney by car", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kindly run Arc cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Arc\"}}", "kind": "open_app"}
+{"input": "kindly lower the speakers to 75", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":75}}", "kind": "set_volume"}
+{"input": "kindly jog my memory on sunday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "would you mark dentist followup on the calendar on monday around 6am cheers", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"6am\",\"title\":\"dentist followup\"}}", "kind": "create_event+opt"}
+{"input": "quick crank the speakers to 95 cheers", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":95}}", "kind": "set_volume"}
+{"input": "kindly google the news now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "quick drag invoice_april.key into Old", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Old\",\"path\":\"invoice_april.key\"}}", "kind": "move_file"}
+{"input": "would you kitchen timer please cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "work out 572.0 yards as meters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":572.0}}", "kind": "convert_units"}
+{"input": "quick compose a note titled kids recital cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"kids recital\"}}", "kind": "create_note"}
+{"input": "quick beep in 161 minutes now", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":161}}", "kind": "set_timer"}
+{"input": "quick carry on now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you phone Viktor cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "would you ping me to water the lawn on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"water the lawn\"}}", "kind": "set_reminder"}
+{"input": "drag deck_v3.heic into Family cheers", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"deck_v3.heic\"}}", "kind": "move_file"}
+{"input": "quick mark dentist followup on the calendar on saturday cheers", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"dentist followup\"}}", "kind": "create_event"}
+{"input": "quick trawl for car photos", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"car photos\"}}", "kind": "search_files"}
+{"input": "quick raise sound output to 35 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "quick seek holiday cards", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"holiday cards\"}}", "kind": "search_files"}
+{"input": "quick fetch plan_b.heic on screen", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"plan_b.heic\"}}", "kind": "open_file"}
+{"input": "preview brochure.heic now", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"brochure.heic\"}}", "kind": "open_file"}
+{"input": "lower the speakers to 15 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":15}}", "kind": "set_volume"}
+{"input": "on saturday around 9:40pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you kitchen timer 169 minutes titled cookies", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"cookies\",\"minutes\":169}}", "kind": "set_timer+opt"}
+{"input": "arrange something today", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "would you kitchen timer 179 minutes now", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":179}}", "kind": "set_timer"}
+{"input": "quick compose a note titled kids recital in the folder Scans", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Scans\",\"title\":\"kids recital\"}}", "kind": "create_note+opt"}
+{"input": "would you crank the speakers to 25 cheers", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "pop open deck_v3.rtf now", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"deck_v3.rtf\"}}", "kind": "open_file"}
+{"input": "quick query my drive for car photos now", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"car photos\"}}", "kind": "search_files"}
+{"input": "kick off Podcasts", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "focus Steam now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Steam\"}}", "kind": "open_app"}
+{"input": "ping me to renew the parking permit on sunday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"renew the parking permit\"}}", "kind": "set_reminder"}
+{"input": "kindly redo it like before now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "preview plan_b.zip", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"plan_b.zip\"}}", "kind": "open_file"}
+{"input": "calculate how many meters are in 826.7 yards cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":826.7}}", "kind": "convert_units"}
+{"input": "kitchen timer 122 minutes now", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":122}}", "kind": "set_timer"}
+{"input": "would you compute 349.0 yards in meters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":349.0}}", "kind": "convert_units"}
+{"input": "that thing we discussed cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "quick seek lab results cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lab results\"}}", "kind": "search_files"}
+{"input": "shop for sneakers online cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "would you time 119 minutes for me titled steam", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"steam\",\"minutes\":119}}", "kind": "set_timer+opt"}
+{"input": "scribble a note called open house at Uni", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Uni\",\"title\":\"open house\"}}", "kind": "create_note+opt"}
+{"input": "quick drag deck_v3.zip into Uni", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Uni\",\"path\":\"deck_v3.zip\"}}", "kind": "move_file"}
+{"input": "calculate how many mph are in 630.4 knots", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":630.4}}", "kind": "convert_units"}
+{"input": "kitchen timer please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "quick time 125 minutes for me tagged yoga", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"yoga\",\"minutes\":125}}", "kind": "set_timer+opt"}
+{"input": "would you plan visa interview on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"visa interview\"}}", "kind": "create_event"}
+{"input": "google the news", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kitchen timer please now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "kindly calculate how many liters are in 998.1 pints", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":998.1}}", "kind": "convert_units"}
+{"input": "would you time 178 minutes for me tagged cookies", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"cookies\",\"minutes\":178}}", "kind": "set_timer+opt"}
+{"input": "preview that document now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "would you drag brochure.zip into Family", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"brochure.zip\"}}", "kind": "move_file"}
+{"input": "would you work out 413.1 knots as mph", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":413.1}}", "kind": "convert_units"}
+{"input": "kindly beep tagged cookies cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "would you mark dentist followup on the calendar on tuesday cheers", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"dentist followup\"}}", "kind": "create_event"}
+{"input": "whatever works now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "kindly that thing we discussed cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "inspect brochure.rtf now", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"brochure.rtf\"}}", "kind": "open_file"}
+{"input": "quick route me to Sydney by car cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kindly compute 945.4 stones in kg cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":945.4}}", "kind": "convert_units"}
+{"input": "spin up a note named team lunch now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"team lunch\"}}", "kind": "create_note"}
+{"input": "quick run an application cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "would you file study_guide.key under Personal", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Personal\",\"path\":\"study_guide.key\"}}", "kind": "move_file"}
+{"input": "kindly summon Podcasts", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "compose a note titled guitar class", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"guitar class\"}}", "kind": "create_note"}
+{"input": "would you scribble a note called dentist followup now", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"dentist followup\"}}", "kind": "create_note"}
+{"input": "query my drive for holiday cards now", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"holiday cards\"}}", "kind": "search_files"}
+{"input": "quick comb through my files for lab results cheers", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"lab results\"}}", "kind": "search_files"}
+{"input": "would you slot kids recital into my calendar", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "would you beep in 143 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":143}}", "kind": "set_timer"}
+{"input": "would you jog my memory to sign the lease on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"sign the lease\"}}", "kind": "set_reminder"}
+{"input": "kindly compute 592.8 pints in liters", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":592.8}}", "kind": "convert_units"}
+{"input": "would you google the news", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "would you whatever works cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "google the news now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "run an application", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "kindly inspect rental_agreement.key", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"rental_agreement.key\"}}", "kind": "open_file"}
+{"input": "crank the speakers to 25 now", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "quick comb through my files", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "slot visa interview into my calendar now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "would you beep in 135 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":135}}", "kind": "set_timer"}
+{"input": "would you comb through my files for electric bills", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"electric bills\"}}", "kind": "search_files"}
+{"input": "kindly kick off Signal now", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Signal\"}}", "kind": "open_app"}
+{"input": "work out 696.7 yards as meters cheers", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"yards\",\"to_unit\":\"meters\",\"value\":696.7}}", "kind": "convert_units"}
+{"input": "kindly carry on", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "calculate how many liters are in 690.3 pints", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pints\",\"to_unit\":\"liters\",\"value\":690.3}}", "kind": "convert_units"}
+{"input": "whatsapp Viktor hello", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "kindly pop open study_guide.key", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"study_guide.key\"}}", "kind": "open_file"}
+{"input": "kindly time 103 minutes for me", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":103}}", "kind": "set_timer"}
+{"input": "on friday around 9:40pm cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "calculate how many mph are in 351.3 knots now", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"knots\",\"to_unit\":\"mph\",\"value\":351.3}}", "kind": "convert_units"}
+{"input": "redo it like before now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "would you slot open house into my calendar tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"open house\"}}", "kind": "create_event"}
+{"input": "preview seating_chart.zip", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"seating_chart.zip\"}}", "kind": "open_file"}
+{"input": "preview plan_b.heic cheers", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"plan_b.heic\"}}", "kind": "open_file"}
+{"input": "would you work out that as kg cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "on friday around 1:30pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "summon the program", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_app"}
+{"input": "scribble a note called open house in the folder Scans cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Scans\",\"title\":\"open house\"}}", "kind": "create_note+opt"}
+{"input": "quick prompt me to renew the parking permit on tuesday around 9:40pm cheers", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"renew the parking permit\",\"time\":\"9:40pm\"}}", "kind": "set_reminder+opt"}
+{"input": "quick comb through my files for car photos at Personal", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Personal\",\"query\":\"car photos\"}}", "kind": "search_files+opt"}
+{"input": "would you beep tagged steam", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "stash it in Family cheers", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "quick compute 527.7 stones in kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"stones\",\"to_unit\":\"kg\",\"value\":527.7}}", "kind": "convert_units"}
+{"input": "route me to Dubai by car now", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "summon Signal", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Signal\"}}", "kind": "open_app"}
+{"input": "focus Steam cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Steam\"}}", "kind": "open_app"}
+{"input": "would you send loan_form.zip over to the Family folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Family\",\"path\":\"loan_form.zip\"}}", "kind": "move_file"}
+{"input": "focus Podcasts cheers", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Podcasts\"}}", "kind": "open_app"}
+{"input": "kindly scribble a note called open house cheers", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"open house\"}}", "kind": "create_note"}

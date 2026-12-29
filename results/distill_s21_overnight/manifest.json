@@ -1,0 +1,124 @@
+{
+  "n_pool": 7104,
+  "n_s19_prefix": 2670,
+  "n_s21": 4434,
+  "shuffle_seed": 21,
+  "arms": [
+    2670,
+    5340,
+    7104
+  ],
+  "teacher_secs_s16_s19": 8031.6,
+  "teacher_secs_s21": 14186.4,
+  "teacher_secs_per_item_s21": 3.199,
+  "teacher_state": {
+    "wall_s": 14528.9,
+    "jobs": {
+      "r00_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r00_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r01_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r01_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r02_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r02_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r03_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r03_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r04_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r04_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r05_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r05_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r06_para": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      },
+      "r06_new": {
+        "ok": true,
+        "attempts": 1,
+        "rc": 0
+      }
+    }
+  },
+  "pool_sha256": "4ec45b58565cdc6260fa739eaf2963ba952e92fbbb5029d74e5e87c3d9c8b426",
+  "test_v2_sha256": "d164ce446cbbe3e9ca359dc7238658d6ddbf753a99dec3a22b2bc69b909e9784",
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "git": "a30a8a53",
+  "made_at": "2026-12-27T20:48:50",
+  "rounds": {
+    "r00": {
+      "wall_s": 2215.6,
+      "items": 642
+    },
+    "r01": {
+      "wall_s": 2043.2,
+      "items": 607
+    },
+    "r02": {
+      "wall_s": 2036.8,
+      "items": 633
+    },
+    "r03": {
+      "wall_s": 2023.4,
+      "items": 640
+    },
+    "r04": {
+      "wall_s": 2038.6,
+      "items": 621
+    },
+    "r05": {
+      "wall_s": 2082.1,
+      "items": 664
+    },
+    "r06": {
+      "wall_s": 2089.2,
+      "items": 627
+    }
+  }
+}

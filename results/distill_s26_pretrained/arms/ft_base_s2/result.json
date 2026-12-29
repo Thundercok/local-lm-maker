@@ -1,0 +1,38 @@
+{
+  "arm": "ft_base",
+  "seed": 2,
+  "rows": 2400,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.1444,
+      "val_hard_exact": 58.67,
+      "val_hard_tool": 69.33,
+      "valid_json": 100.0,
+      "s": 250.3
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0013,
+      "val_hard_exact": 62.67,
+      "val_hard_tool": 74.67,
+      "valid_json": 100.0,
+      "s": 481.8
+    }
+  ],
+  "best_epoch": 2,
+  "val_hard_exact": 62.67,
+  "fit_s": 481.8,
+  "config": {
+    "rank": 16,
+    "scale": 2.0,
+    "dropout": 0.0,
+    "num_layers": 24,
+    "lr": 0.0002,
+    "warmup": 20,
+    "clip": 1.0,
+    "batch": 8,
+    "epochs": 2,
+    "weight_decay": 0.01
+  }
+}

@@ -1,0 +1,321 @@
+{"input": "Can you please open the data.xlsx spreadsheet for me?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"data.xlsx\"}}"}
+{"input": "I need to view the notes.txt document that's on my desktop.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes.txt\"}}"}
+{"input": "Open the presentation.pptx file from the Projects directory.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"presentation.pptx\"}}"}
+{"input": "Could you open the invoice.docx that's in the client folder?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice.docx\"}}"}
+{"input": "I want to open the log.csv file from the Logs folder.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"log.csv\"}}"}
+{"input": "Open the design.fig file that's saved in the Artwork directory.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"design.fig\"}}"}
+{"input": "Please open the manual.pdf file from the Help section.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"manual.pdf\"}}"}
+{"input": "Can you open the project plan.docx document for me?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"project plan.docx\"}}"}
+{"input": "Open the image.png file from the Images directory.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"Images/image.png\"}}"}
+{"input": "I need to open the invoice.txt file that's on my desktop.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice.txt\"}}"}
+{"input": "Open the presentation.pptx file I created yesterday.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"presentation.pptx\"}}"}
+{"input": "Could you open the settings.json configuration file?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"settings.json\"}}"}
+{"input": "Open the log.file from the System Logs folder.", "asked": "open_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"System Logs\",\"path\":\"log.file\"}}"}
+{"input": "Open the report_final_data.xlsx file.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"report_final_data.xlsx\"}}"}
+{"input": "Can you open the project_plan_v2.docx for me?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"project_plan_v2.docx\"}}"}
+{"input": "Please open the invoice_20231015.pdf.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice_20231015.pdf\"}}"}
+{"input": "I need to open the design_mockup_v3.png.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"design_mockup_v3.png\"}}"}
+{"input": "Open the presentation_slides.pptx right now.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"presentation_slides.pptx\"}}"}
+{"input": "Could you open the log_file_2023-10-15.txt?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"log_file_2023-10-15.txt\"}}"}
+{"input": "Open the spreadsheet_budget.xlsx immediately.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"spreadsheet_budget.xlsx\"}}"}
+{"input": "Please open the user_manual_v1.2.pdf.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"user_manual_v1.2.pdf\"}}"}
+{"input": "Launch the design_document_v3.docx file.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"design_document_v3.docx\"}}"}
+{"input": "Please open the project_plan_2024.pdf document.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"project_plan_2024.pdf\"}}"}
+{"input": "Can you open the data_export_2023.csv file?", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"data_export_2023.csv\"}}"}
+{"input": "Open the presentation_slides_2024.pptx.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"presentation_slides_2024.pptx\"}}"}
+{"input": "Open the notes_from_meeting_2023.txt file.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_from_meeting_2023.txt\"}}"}
+{"input": "Please open the research_paper_2024.docx.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"research_paper_2024.docx\"}}"}
+{"input": "Open the invoice_12345.pdf for review.", "asked": "open_file", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"invoice_12345.pdf\"}}"}
+{"input": "Search for files containing the word \"budget\" in the Financials directory.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Financials\",\"query\":\"budget\"}}"}
+{"input": "Look through my files for any mentions of the client's new website requirements.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"query\":\"client's new website requirements\"}}"}
+{"input": "Check the Projects folder for files about the March 2023 event planning.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Projects\",\"query\":\"March 2023 event planning\"}}"}
+{"input": "Search my computer for any files with the keyword \"inventory\" in the Warehouse folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Warehouse\",\"query\":\"inventory\"}}"}
+{"input": "Find files related to the customer service feedback in the Support folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Support\",\"query\":\"customer service feedback\"}}"}
+{"input": "Search for presentations about the latest product launch in the Presentations folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Presentations\",\"query\":\"presentations about the latest product launch\"}}"}
+{"input": "Look through the Research folder for files containing information on climate change.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Research\",\"query\":\"climate change\"}}"}
+{"input": "Find all documents related to the client meeting in the project files folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"project files\",\"query\":\"client meeting\"}}"}
+{"input": "Search for files containing the word \"budget\" in the 2023 reports directory.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"2023 reports\",\"query\":\"budget\"}}"}
+{"input": "Look through my finance folder for any spreadsheets mentioning quarterly results.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"finance\",\"query\":\"spreadsheets quarterly results\"}}"}
+{"input": "Check the research folder for PDFs about renewable energy sources.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"research\",\"query\":\"renewable energy sources\"}}"}
+{"input": "Can you locate the presentation on market trends inside the strategy folder?", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"strategy\",\"query\":\"presentation\"}}"}
+{"input": "Search my desktop folder for notes about the upcoming product launch.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"desktop\",\"query\":\"upcoming product launch\"}}"}
+{"input": "Find any images of the team from the events folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"events\",\"query\":\"team\"}}"}
+{"input": "Look in the old projects directory for files related to the summer 2022 campaign.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"old projects\",\"query\":\"summer 2022 campaign\"}}"}
+{"input": "Find the document I saved in the \"Project Reports\" folder about the quarterly sales.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Project Reports\",\"query\":\"quarterly sales\"}}"}
+{"input": "Search my files for any notes related to the client meeting on Friday.", "asked": "search_files", "label": null}
+{"input": "Look through the \"Research Papers\" folder for information on climate change effects.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Research Papers\",\"query\":\"climate change effects\"}}"}
+{"input": "Can you help me locate the spreadsheet I kept in the \"Finance\" folder?", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Finance\",\"query\":\"spreadsheet\"}}"}
+{"input": "Check the \"Design Files\" directory for the latest version of the logo file.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Design Files\",\"query\":\"logo\"}}"}
+{"input": "Is there a presentation on the \"Team Updates\" folder that covers the new project timeline?", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Team Updates\",\"query\":\"Team Updates\"}}"}
+{"input": "Search for images of the product in the \"Media Library\" folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Media Library\",\"query\":\"images of the product\"}}"}
+{"input": "Find the email thread about the event planning inside the \"Communications\" folder.", "asked": "search_files", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Find the document titled \"project_update_q3\" in the \"2023_reports\" folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"2023_reports\",\"query\":\"project_update_q3\"}}"}
+{"input": "Search for all files containing the word \"budget\" in the \"financial_data\" directory.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"financial_data\",\"query\":\"budget\"}}"}
+{"input": "Look through the \"client_emails\" folder for any messages mentioning \"contract renewal\".", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"client_emails\",\"query\":\"contract renewal\"}}"}
+{"input": "Can you help me locate the \"annual_review_2023\" file inside the \"performance_evaluations\" folder?", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"performance_evaluations\",\"query\":\"annual_review_2023\"}}"}
+{"input": "Search my files for \"travel itineraries\" specifically in the \"2024_plans\" folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"2024_plans\",\"query\":\"travel itineraries\"}}"}
+{"input": "Is there a file named \"meeting_notes_oct20\" in the \"team_meetings\" directory?", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"team_meetings\",\"query\":\"meeting_notes_oct20\"}}"}
+{"input": "Check the \"design_assets\" folder for any files related to \"logo_rebrand\".", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"design_assets\",\"query\":\"logo_rebrand\"}}"}
+{"input": "Find the \"inventory_report\" in the \"warehouse\" folder.", "asked": "search_files", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"warehouse\",\"query\":\"inventory_report\"}}"}
+{"input": "Set a countdown timer for 15 minutes to finish my presentation.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"finish my presentation\",\"minutes\":15}}"}
+{"input": "Start a 10-minute countdown for my yoga session.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"yoga session\",\"minutes\":10}}"}
+{"input": "Begin a 7-minute timer labeled \"Morning Coffee Break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Morning Coffee Break\",\"minutes\":7}}"}
+{"input": "Set a 3-minute countdown for the next meeting.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"next meeting\",\"minutes\":3}}"}
+{"input": "Create a 5-minute timer to remind me to take a break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"take a break\",\"minutes\":5}}"}
+{"input": "Start a 20-minute countdown for my workout routine.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout routine\",\"minutes\":20}}"}
+{"input": "Set a 12-minute timer labeled \"Laundry Time.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Laundry Time\",\"minutes\":12}}"}
+{"input": "Begin a 1-minute countdown to signal the end of the task.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"signal the end of the task\",\"minutes\":1}}"}
+{"input": "Start a 5-minute timer labeled \"Quick Nap Time\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Quick Nap Time\",\"minutes\":5}}"}
+{"input": "Begin a countdown of 15 minutes for my yoga session.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"yoga session\",\"minutes\":15}}"}
+{"input": "Set a 7-minute timer with the label \"Coffee Break\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Coffee Break\",\"minutes\":7}}"}
+{"input": "Create a countdown for 3 minutes to finish this task.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":3}}"}
+{"input": "Launch a 2-minute timer marked \"Brush Teeth\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Brush Teeth\",\"minutes\":2}}"}
+{"input": "Initiate a 12-minute countdown for the meeting call.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"meeting call\",\"minutes\":12}}"}
+{"input": "Set a 4-minute timer named \"Quick Walk Break\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Quick Walk Break\",\"minutes\":4}}"}
+{"input": "Start a 10-minute countdown labeled \"Study Session End\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Study Session End\",\"minutes\":10}}"}
+{"input": "Begin a 7-minute timer for my morning meditation.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"morning meditation\",\"minutes\":7}}"}
+{"input": "Activate a 5-minute countdown to signal the end of my task.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"signal the end of my task\",\"minutes\":5}}"}
+{"input": "Launch a 12-minute timer with the label \"Project Deadline\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Project Deadline\",\"minutes\":12}}"}
+{"input": "Initiate a 3-minute countdown for my short break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":3}}"}
+{"input": "Set a 9-minute timer labeled \"Lunch Break Time\".", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Lunch Break Time\",\"minutes\":9}}"}
+{"input": "Start a 20-minute countdown to prepare for the meeting.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"prepare for the meeting\",\"minutes\":20}}"}
+{"input": "Start a 10-minute timer labeled \"Study Break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Study Break\",\"minutes\":10}}"}
+{"input": "Count down from 20 minutes for my lunch break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"lunch break\",\"minutes\":20}}"}
+{"input": "Set a timer for 7 minutes with the label \"Exercise Break.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Exercise Break.\",\"minutes\":7}}"}
+{"input": "Start a 12-minute countdown for the next task.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":12}}"}
+{"input": "Count down 3 minutes for the printer to finish.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"printer to finish\",\"minutes\":3}}"}
+{"input": "Create a 1-minute timer labeled \"Quick Check.", "asked": "set_timer", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"Quick Check\",\"minutes\":1}}"}
+{"input": "Schedule a doctor's appointment named \"Annual Checkup\" on Wednesday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"Annual Checkup\"}}"}
+{"input": "Add a calendar event named \"Family Dinner\" for Friday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"Family Dinner\"}}"}
+{"input": "Set a reminder for \"Team Lunch\" on Saturday.", "asked": "create_event", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"Team Lunch\"}}"}
+{"input": "Book a meeting called \"Strategy Session\" for today at 2 PM.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"time\":\"2 PM\",\"title\":\"Strategy Session\"}}"}
+{"input": "Add a calendar event titled \"Birthday Party\" for tomorrow evening.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"Birthday Party\"}}"}
+{"input": "Remind me to book a meeting with Sarah today at 3 PM.", "asked": "create_event", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"book a meeting with Sarah\",\"time\":\"3 PM\"}}"}
+{"input": "Add a calendar event for the team briefing on Wednesday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"team briefing\"}}"}
+{"input": "Create an event called \"Project Update\" for today from 2 to 4 PM.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"time\":\"2 to 4 PM\",\"title\":\"Project Update\"}}"}
+{"input": "Set a reminder for the client call on Friday at 1 PM.", "asked": "create_event", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"client call\",\"time\":\"1 PM\"}}"}
+{"input": "Add a calendar event titled \"Team Lunch\" for tomorrow.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"Team Lunch\"}}"}
+{"input": "Book a dentist appointment for today at 11 AM.", "asked": "create_event", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Schedule a webinar titled \"Marketing Strategies\" for Wednesday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"Marketing Strategies\"}}"}
+{"input": "Remind me to schedule a team meeting titled \"Project Update\" for today at 3 PM.", "asked": "create_event", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"schedule a team meeting titled \\\"Project Update\\\" at 3 PM\"}}"}
+{"input": "Add a calendar event called \"Client Review\" on Wednesday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"Client Review\"}}"}
+{"input": "Set up a calendar event named \"Weekly Sync\" for tomorrow at 10 AM.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"10 AM\",\"title\":\"Weekly Sync\"}}"}
+{"input": "Please add an event titled \"Doctor's Appointment\" for today.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"Doctor's Appointment\"}}"}
+{"input": "Schedule an event named \"Team Building\" on Friday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"Team Building\"}}"}
+{"input": "Add a calendar entry for \"Birthday Party\" on Thursday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"Birthday Party\"}}"}
+{"input": "Create a calendar event called \"Workshop Registration\" for tomorrow.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"Workshop Registration\"}}"}
+{"input": "Put an event titled \"Parent-Teacher Conference\" on today's schedule.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"Parent-Teacher Conference\"}}"}
+{"input": "Add a calendar event titled 'Client Update' for tomorrow.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"Client Update\"}}"}
+{"input": "Set a reminder for 'Project Kickoff' on Wednesday.", "asked": "create_event", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"Project Kickoff\"}}"}
+{"input": "Schedule 'Weekly Staff Meeting' for today at 10 AM.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"time\":\"10 AM\",\"title\":\"Weekly Staff Meeting\"}}"}
+{"input": "Create an event called 'Birthday Party' for next Friday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"Birthday Party\"}}"}
+{"input": "Add 'Doctor's Appointment' to the calendar for today.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"Doctor's Appointment\"}}"}
+{"input": "Book a meeting titled 'Strategy Session' for tomorrow at 2 PM.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"2 PM\",\"title\":\"Strategy Session\"}}"}
+{"input": "Put 'Team Building Event' on the calendar for Wednesday.", "asked": "create_event", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"Team Building Event\"}}"}
+{"input": "Remind me to take my medication every day at 8 AM.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"every day\",\"text\":\"take my medication\",\"time\":\"8 AM\"}}"}
+{"input": "I should be reminded to water the plants today before work.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"water the plants before work\"}}"}
+{"input": "Please remind me to send the email by Friday at 5 PM.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"send the email\",\"time\":\"5 PM\"}}"}
+{"input": "Set a reminder to pick up my sister from the airport on Thursday.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"pick up my sister from the airport\"}}"}
+{"input": "Remember to call my mom after lunch today.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"call my mom after lunch\"}}"}
+{"input": "Set a reminder to submit the report by 3 PM tomorrow.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"submit the report by 3 PM\"}}"}
+{"input": "Don't forget to pick up the groceries on Wednesday.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"pick up the groceries\"}}"}
+{"input": "Remind me to water the plants at 10 AM today.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"water the plants at 10 AM\"}}"}
+{"input": "Set a reminder to send the email today before 5 PM.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"send the email before 5 PM\"}}"}
+{"input": "Can you remind me to study for the test on Friday?", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"study for the test\"}}"}
+{"input": "I should remember to buy the ingredients for dinner today.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"buy the ingredients for dinner\"}}"}
+{"input": "Remind me to take my dog for a walk on Wednesday at 4 PM.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"take my dog for a walk\",\"time\":\"4 PM\"}}"}
+{"input": "I should be reminded to water the plants on Friday morning.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"water the plants\",\"time\":\"morning\"}}"}
+{"input": "Can you remind me to pick up my sister from the airport tomorrow at 2 PM?", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"pick up my sister from the airport\",\"time\":\"2 PM\"}}"}
+{"input": "Set a reminder to finish the report by tomorrow evening.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"finish the report by evening\"}}"}
+{"input": "I need to remember to submit the report by tomorrow noon.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"submit the report\",\"time\":\"noon\"}}"}
+{"input": "Set a reminder for me to water the plants on Wednesday.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"water the plants\"}}"}
+{"input": "Don't forget to pick up the kids from school today at 4 PM.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"pick up the kids from school at 4 PM\"}}"}
+{"input": "Remind me to take the dog for a walk tomorrow afternoon.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"take the dog for a walk\",\"time\":\"afternoon\"}}"}
+{"input": "I should be reminded to finish the project by Friday.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"finish the project\"}}"}
+{"input": "Set a reminder to attend the team meeting at 10 AM today.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"attend the team meeting at 10 AM\"}}"}
+{"input": "I need to remember to buy groceries before 6 PM today.", "asked": "set_reminder", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"buy groceries before 6 PM\"}}"}
+{"input": "Make a note called \"Weekly Summary\" and save it to the \"Reports\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Reports\",\"title\":\"Weekly Summary\"}}"}
+{"input": "Create a note titled \"Shopping List\" inside the \"Personal\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Personal\",\"title\":\"Shopping List\"}}"}
+{"input": "Add a note named \"Client Feedback\" to the \"Client Files\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Client Files\",\"title\":\"Client Feedback\"}}"}
+{"input": "Write a new note titled \"Travel Itinerary\" and place it in the \"Trip Planning\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Trip Planning\",\"title\":\"Travel Itinerary\"}}"}
+{"input": "Generate a note with the title \"Budget Update\" in the \"Finance\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Finance\",\"title\":\"Budget Update\"}}"}
+{"input": "Create a note titled \"Team Agenda\" and store it in the \"Meetings\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Meetings\",\"title\":\"Team Agenda\"}}"}
+{"input": "Make a note called \"Weekly Goals\" and put it in the \"Personal\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Personal\",\"title\":\"Weekly Goals\"}}"}
+{"input": "Add a new note titled \"Client Feedback\" to the \"Business\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Business\",\"title\":\"Client Feedback\"}}"}
+{"input": "Write a note titled \"Shopping List\" and store it in the \"Utilities\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Utilities\",\"title\":\"Shopping List\"}}"}
+{"input": "Generate a note with the title \"Recipe Ideas\" under the \"Cooking\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Cooking\",\"title\":\"Recipe Ideas\"}}"}
+{"input": "Create a note named \"Home Repair Tasks\" in the \"Home\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Home\",\"title\":\"Home Repair Tasks\"}}"}
+{"input": "New note with the title \"Client Meeting Notes\" should go into the \"Business\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Business\",\"title\":\"Client Meeting Notes\"}}"}
+{"input": "Can I create a note named \"Shopping List\" in the \"Kitchen\" folder?", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Kitchen\",\"title\":\"Shopping List\"}}"}
+{"input": "Add a note titled \"Travel Itinerary\" to the \"Vacations\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Vacations\",\"title\":\"Travel Itinerary\"}}"}
+{"input": "Create a note with the title \"Meeting Minutes\" inside the \"Office\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Office\",\"title\":\"Meeting Minutes\"}}"}
+{"input": "Please make a new note titled \"Home Renovation\" in the \"Home Projects\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Home Projects\",\"title\":\"Home Renovation\"}}"}
+{"input": "New note titled \"Recipe Ideas\" should be saved in the \"Cooking\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Cooking\",\"title\":\"Recipe Ideas\"}}"}
+{"input": "Create a note titled \"Travel Itinerary\" and store it in the \"Vacation Plans\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Vacation Plans\",\"title\":\"Travel Itinerary\"}}"}
+{"input": "Add a note named \"Recipe Book\" to the \"Cooking Notes\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Cooking Notes\",\"title\":\"Recipe Book\"}}"}
+{"input": "Generate a new note titled \"Meeting Minutes\" and put it in the \"Meeting Records\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Meeting Records\",\"title\":\"Meeting Minutes\"}}"}
+{"input": "Write a note with the title \"Home Improvement List\" inside the \"Home Projects\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Home Projects\",\"title\":\"Home Improvement List\"}}"}
+{"input": "Create a note titled \"Book Review\" and save it to the \"Reading Notes\" folder.", "asked": "create_note", "label": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Reading Notes\",\"title\":\"Book Review\"}}"}
+{"input": "Launch the Chrome browser.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Chrome\"}}"}
+{"input": "Start the Slack program.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}"}
+{"input": "Run the Notepad application.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Notepad\"}}"}
+{"input": "Open the Word document editor.", "asked": "open_app", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Activate the Excel spreadsheet program.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Excel\"}}"}
+{"input": "Launch the Visual Studio Code editor.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Visual Studio Code\"}}"}
+{"input": "Open the Visual Studio Code app", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Visual Studio Code\"}}"}
+{"input": "Launch the Adobe Illustrator program", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Adobe Illustrator\"}}"}
+{"input": "Start the Firefox web browser", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Firefox\"}}"}
+{"input": "Launch the Photoshop application.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Photoshop\"}}"}
+{"input": "Open the Slack program please.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}"}
+{"input": "Start the Visual Studio Code app.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Visual Studio Code\"}}"}
+{"input": "Can you open the Chrome browser for me?", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Chrome\"}}"}
+{"input": "Launch the Spotify music player.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Spotify\"}}"}
+{"input": "Open the Microsoft Word application.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Microsoft Word\"}}"}
+{"input": "Start the Firefox web browser.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Firefox\"}}"}
+{"input": "Please open the Teamviewer program.", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Teamviewer\"}}"}
+{"input": "Launch the Adobe Premiere Pro app", "asked": "open_app", "label": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Adobe Premiere Pro\"}}"}
+{"input": "Set the volume level to 100.", "asked": "set_volume", "label": "{\"tool\":\"set_volume\",\"args\":{\"level\":100}}"}
+{"input": "Update the audio level to 90.", "asked": "set_volume", "label": "{\"tool\":\"set_volume\",\"args\":{\"level\":90}}"}
+{"input": "Change the audio output to 60.", "asked": "set_volume", "label": "{\"tool\":\"set_volume\",\"args\":{\"level\":60}}"}
+{"input": "Set the volume level to 20.", "asked": "set_volume", "label": "{\"tool\":\"set_volume\",\"args\":{\"level\":20}}"}
+{"input": "Raise the sound to 90.", "asked": "set_volume", "label": "{\"tool\":\"set_volume\",\"args\":{\"level\":90}}"}
+{"input": "Transfer the image.jpg file into the media folder on the C drive.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"media\",\"path\":\"image.jpg\"}}"}
+{"input": "Put the presentation.pptx into the project files folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"project files\",\"path\":\"presentation.pptx\"}}"}
+{"input": "Move the document.txt from the downloads directory to the notes folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"notes\",\"path\":\"downloads/document.txt\"}}"}
+{"input": "Shift the photo.png from the images folder to the backup directory.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"backup\",\"path\":\"images/photo.png\"}}"}
+{"input": "Place the spreadsheet.xlsx into the finance folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"finance\",\"path\":\"spreadsheet.xlsx\"}}"}
+{"input": "Move the script.py file from the code folder to the utilities directory.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"utilities\",\"path\":\"code/script.py\"}}"}
+{"input": "Transfer the log.txt from the temp folder to the logs folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"logs\",\"path\":\"log.txt\"}}"}
+{"input": "Transfer the image.jpg file into the photos folder on the C drive.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"photos\",\"path\":\"image.jpg\"}}"}
+{"input": "Can you relocate the presentation.pptx from the temporary files to the projects folder?", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"projects\",\"path\":\"presentation.pptx\"}}"}
+{"input": "Move the spreadsheet.xlsx file from the home directory to the finance folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"finance\",\"path\":\"home/spreadsheet.xlsx\"}}"}
+{"input": "Move the video.mp4 from the media folder to the entertainment directory.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"entertainment\",\"path\":\"media/video.mp4\"}}"}
+{"input": "Please move the notes.docx from the old files to the archive folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"archive folder\",\"path\":\"notes.docx\"}}"}
+{"input": "Move the audio.wav file into the music folder on the local drive.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"music\",\"path\":\"audio.wav\"}}"}
+{"input": "Please move the document.txt file into the projects folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"projects\",\"path\":\"document.txt\"}}"}
+{"input": "Can you relocate the backup.zip file to the archives folder?", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"archives\",\"path\":\"backup.zip\"}}"}
+{"input": "Move the spreadsheet.xlsx file from the downloads folder to the work folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"work\",\"path\":\"downloads/spreadsheet.xlsx\"}}"}
+{"input": "Move the presentation.pptx file into the presentations folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"presentations\",\"path\":\"presentation.pptx\"}}"}
+{"input": "Transfer the notes.docx file to the study_materials folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"study_materials\",\"path\":\"notes.docx\"}}"}
+{"input": "Please move the log.txt file into the system_logs folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"system_logs\",\"path\":\"log.txt\"}}"}
+{"input": "Transfer the image.jpg file to the pictures folder on the main drive.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"pictures\",\"path\":\"image.jpg\"}}"}
+{"input": "Please move the document.txt from the downloads directory into the work folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"work\",\"path\":\"downloads/document.txt\"}}"}
+{"input": "Move the video.mp4 file from the temp folder to the media folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"media\",\"path\":\"video.mp4\"}}"}
+{"input": "Can you relocate the backup.sql file into the database folder?", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"database\",\"path\":\"backup.sql\"}}"}
+{"input": "Move the presentation.pptx from the projects folder to the shared folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"shared\",\"path\":\"projects/presentation.pptx\"}}"}
+{"input": "I need to move the notes.txt file into the research folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"research\",\"path\":\"notes.txt\"}}"}
+{"input": "Move the audio.wav file from the audio folder to the audio library folder.", "asked": "move_file", "label": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"audio library\",\"path\":\"audio/audio.wav\"}}"}
+{"input": "Convert 25 inches to centimeters.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"inches\",\"to_unit\":\"centimeters\",\"value\":25}}"}
+{"input": "How many kilometers is 150 miles?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"kilometers\",\"value\":150}}"}
+{"input": "Convert 500 grams to pounds.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"grams\",\"to_unit\":\"pounds\",\"value\":500}}"}
+{"input": "Change 100 fluid ounces to liters.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"fluid ounces\",\"to_unit\":\"liters\",\"value\":100}}"}
+{"input": "Convert 30 degrees Celsius to Fahrenheit.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"Celsius\",\"to_unit\":\"Fahrenheit\",\"value\":30}}"}
+{"input": "How do I convert 500 millimeters to inches?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"millimeters\",\"to_unit\":\"inches\",\"value\":500}}"}
+{"input": "Convert 2000 meters to feet.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"meters\",\"to_unit\":\"feet\",\"value\":2000}}"}
+{"input": "Change 1000 kilograms to tons.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"kilograms\",\"to_unit\":\"tons\",\"value\":1000}}"}
+{"input": "How many grams are in 3 kilograms?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"kilograms\",\"to_unit\":\"grams\",\"value\":3}}"}
+{"input": "Change 150 pounds to kilograms.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kilograms\",\"value\":150}}"}
+{"input": "Convert 85 degrees Fahrenheit to Celsius.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"Fahrenheit\",\"to_unit\":\"Celsius\",\"value\":85}}"}
+{"input": "What is 1000 milliliters in liters?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"milliliters\",\"to_unit\":\"liters\",\"value\":1000}}"}
+{"input": "Convert 5 hours to minutes.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"hours\",\"to_unit\":\"minutes\",\"value\":5}}"}
+{"input": "How many meters are in 10 kilometers?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"kilometers\",\"to_unit\":\"meters\",\"value\":10}}"}
+{"input": "Change 2500 milligrams to grams.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"milligrams\",\"to_unit\":\"grams\",\"value\":2500}}"}
+{"input": "Convert 2.5 kilograms to grams.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"kilograms\",\"to_unit\":\"grams\",\"value\":2.5}}"}
+{"input": "How many inches are in 15 centimeters?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"centimeters\",\"to_unit\":\"inches\",\"value\":15}}"}
+{"input": "Change 100 miles to kilometers.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"kilometers\",\"value\":100}}"}
+{"input": "Convert 500 milliliters to liters.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"milliliters\",\"to_unit\":\"liters\",\"value\":500}}"}
+{"input": "What is 100 degrees Fahrenheit in Celsius?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"Fahrenheit\",\"to_unit\":\"Celsius\",\"value\":100}}"}
+{"input": "Change 500 meters to feet.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"meters\",\"to_unit\":\"feet\",\"value\":500}}"}
+{"input": "Convert 2.5 kilometers to miles.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"kilometers\",\"to_unit\":\"miles\",\"value\":2.5}}"}
+{"input": "Change 3.75 gallons to liters.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"gallons\",\"to_unit\":\"liters\",\"value\":3.75}}"}
+{"input": "Convert 100 pounds to kilograms.", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kilograms\",\"value\":100}}"}
+{"input": "What is 500 millimeters in inches?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"millimeters\",\"to_unit\":\"inches\",\"value\":500}}"}
+{"input": "How many fluid ounces are in 1 liter?", "asked": "convert_units", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"liters\",\"to_unit\":\"fluid ounces\",\"value\":1}}"}
+{"input": "Set a timer for 25 minutes but don't let it go off.", "asked": "missing_argument", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"don't let it go off\",\"minutes\":25}}"}
+{"input": "Schedule a calendar event for next Tuesday but I need the date.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Remind me to call my mom at 3 PM but don't include the day.", "asked": "missing_argument", "label": null}
+{"input": "Create a note about the project meeting but don't mention the time.", "asked": "missing_argument", "label": "{\"tool\":\"create_note\",\"args\":{\"title\":\"project meeting\"}}"}
+{"input": "Launch the spreadsheet application but I can't remember the name.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Move the report from my desktop to the work folder but I don't know the path.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Convert 100 kilometers to miles but I forgot the unit.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Open the spreadsheet but I don't know which one.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Set a timer for 10 minutes but I forgot how long.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Add a calendar event for next Tuesday but I don't know the time.", "asked": "missing_argument", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"calendar event\"}}"}
+{"input": "Remind me to call my mom but I forgot the date.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Search for the document in the project folder but I don't remember the name.", "asked": "missing_argument", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"project\",\"query\":\"document\"}}"}
+{"input": "Convert 500 grams to kilograms but I don't know the unit.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Lower the volume but I don't know the level.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Move the image file but I can't remember the destination folder.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Set a timer for 15 minutes but I'm not sure how long.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Schedule a calendar event for next Tuesday but I don't know the time.", "asked": "missing_argument", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"calendar event\"}}"}
+{"input": "Find the report in the Documents folder but I can't remember the name.", "asked": "missing_argument", "label": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Documents\",\"query\":\"report\"}}"}
+{"input": "Create a reminder for 3 PM but I forgot the message.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Make a note about the meeting but I didn't write down the details.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Launch the design software but I'm not sure which one.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Convert 200 miles to kilometers but I need to check the unit.", "asked": "missing_argument", "label": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"kilometers\",\"value\":200}}"}
+{"input": "Open the document named project report but I don't remember which folder it's in.", "asked": "missing_argument", "label": "{\"tool\":\"search_files\",\"args\":{\"query\":\"project report\"}}"}
+{"input": "Set a timer for 15 minutes but I'm not sure what to time it for.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Schedule a calendar event for next Wednesday but I forgot the time.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Create a reminder for my meeting but I don't know the date.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Search for the file with my vacation photos but I can't recall the name.", "asked": "missing_argument", "label": "{\"tool\":\"search_files\",\"args\":{\"query\":\"vacation photos\"}}"}
+{"input": "Convert 100 kilometers to miles but I don't know the exact unit needed.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Adjust the volume but I don't know if it's for the speakers or headphones.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Move the file containing my notes but I don't remember the file name.", "asked": "missing_argument", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}"}
+{"input": "Open the usual spreadsheet for today's data.", "asked": "ambiguous_request", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"usual spreadsheet for today's data\"}}"}
+{"input": "Generate a report for the client named Sarah.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Schedule the next team meeting for next Tuesday.", "asked": "ambiguous_request", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"next team meeting\"}}"}
+{"input": "Review the latest project updates from John.", "asked": "ambiguous_request", "label": "{\"tool\":\"search_files\",\"args\":{\"query\":\"project updates from John\"}}"}
+{"input": "Send the email that was pending last Friday.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Prepare the presentation for the board meeting.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Run the daily backup for the server.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check the status of the order placed by Mike.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check the status of the report due tomorrow.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Run the default analysis on the new dataset.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Send the monthly summary to the team.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Review the document named \"Proposal 2023\".", "asked": "ambiguous_request", "label": "{\"tool\":\"open_file\",\"args\":{\"path\":\"Proposal 2023\"}}"}
+{"input": "Schedule the meeting for next Friday.", "asked": "ambiguous_request", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"title\":\"meeting\"}}"}
+{"input": "Update the inventory list from yesterday.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Prepare the presentation for the client meeting.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Run the daily report for Monday.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Process the October 5th files.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Start the standard backup procedure.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Handle the urgent request from Alex.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Trigger the weekly maintenance script.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Review the data from yesterday.", "asked": "ambiguous_request", "label": null}
+{"input": "Initiate the monthly inventory check.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Process the invoice for Sarah.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Show me the report for October 5th.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Run the standard analysis for the new data set.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Generate the monthly summary for the client named Greenfield.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Review the document from yesterday's meeting.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Send the attached file to the team.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Update the spreadsheet with the new figures.", "asked": "ambiguous_request", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}"}
+{"input": "Send the attached project file to my client via email.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Look up the current exchange rate for euros to US dollars.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Reserve a table for six at The Galloway Restaurant on Friday.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check if there are any flight delays for my trip to Montreal.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Schedule a reminder for my doctor's appointment next Tuesday.", "asked": "out_of_scope", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"doctor's appointment\"}}"}
+{"input": "Find a reliable online retailer that sells vintage vinyl records.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Call my mom and let her know the package arrived today.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Calculate the total cost for shipping three books to my hometown.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Send the attached resume to John Smith's email address.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Look up the current exchange rate for British pounds to Canadian dollars.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check the weather forecast for Tokyo for the next three days.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Find the best price for a wireless noise-canceling headphones online.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Schedule a video call with my team at 10 AM tomorrow.", "asked": "out_of_scope", "label": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"10 AM\",\"title\":\"video call with my team\"}}"}
+{"input": "Calculate the total cost of shipping 5 kg of products to Germany.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Search for the nearest 24-hour pharmacy in my area.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Look up the latest news on climate change from a reputable source.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Book a flight to Barcelona for next weekend with my sister.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Find a good Italian restaurant near my apartment for dinner tonight.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check the weather forecast for the next week in Paris.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Order groceries online that include fresh vegetables and eggs.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Can you help me draft an email to my boss about the project delay?", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Set a timer for 25 minutes to help me focus on this task.", "asked": "out_of_scope", "label": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"focus\",\"minutes\":25}}"}
+{"input": "Look up the current exchange rate for Japanese Yen to US Dollars.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Book a round-trip flight from Chicago O'Hare to Tokyo Narita for next Wednesday.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Find the best time to call my mother in London without overlapping with her work hours.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Check if there are any upcoming webinars related to AI ethics this month.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Calculate the total cost of shipping 5 custom wooden boxes to a warehouse in Germany.", "asked": "out_of_scope", "label": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}"}
+{"input": "Set a reminder for my team meeting at 10 AM tomorrow, but only if it's not a weekend.", "asked": "out_of_scope", "label": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"team meeting at 10 AM\"}}"}
+{"input": "Search for the latest research papers on quantum computing published in the last six months.", "asked": "out_of_scope", "label": "{\"tool\":\"search_files\",\"args\":{\"query\":\"quantum computing research papers\"}}"}

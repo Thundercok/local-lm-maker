@@ -1,0 +1,65 @@
+{
+  "val_hard_sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c",
+  "arms": {
+    "0": {
+      "single": [
+        30.33,
+        32.67,
+        25.0
+      ],
+      "avg_prob": 31.0,
+      "vote": 32.67
+    },
+    "170": {
+      "single": [
+        36.33,
+        43.67,
+        43.0
+      ],
+      "avg_prob": 43.0,
+      "vote": 46.67
+    },
+    "335": {
+      "single": [
+        41.67,
+        42.0,
+        39.33
+      ],
+      "avg_prob": 40.67,
+      "vote": 43.33
+    },
+    "670": {
+      "single": [
+        40.0,
+        43.67,
+        48.0
+      ],
+      "avg_prob": 46.33,
+      "vote": 48.33
+    },
+    "1340": {
+      "single": [
+        45.67,
+        39.67,
+        44.33
+      ],
+      "avg_prob": 47.33,
+      "vote": 51.67
+    },
+    "2670": {
+      "single": [
+        39.0,
+        47.0,
+        41.33
+      ],
+      "avg_prob": 44.33,
+      "vote": 48.0
+    }
+  },
+  "mean": {
+    "avg_prob": 42.11,
+    "vote": 45.11
+  },
+  "chosen": "vote",
+  "rule": "highest mean val_hard exact over the 6 arms; tie -> avg_prob"
+}

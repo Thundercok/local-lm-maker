@@ -1,0 +1,30 @@
+{
+  "n": 300,
+  "seed": 18,
+  "sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c",
+  "git": "20973342",
+  "frozen_at": "2026-12-26T14:28:50",
+  "first_words_shared_with_test": [
+    "on",
+    "tomorrow"
+  ],
+  "first_words_shared_with_train": [
+    "on",
+    "tomorrow"
+  ],
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "rules": {
+    "config": {
+      "hid": 256,
+      "word_drop": 0.25,
+      "epochs": 40,
+      "patience": 6
+    },
+    "seeds": [
+      42,
+      1,
+      2
+    ],
+    "checkpoint": "best val_hard exact, earliest on ties"
+  }
+}

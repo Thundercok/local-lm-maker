@@ -1,0 +1,153 @@
+{
+  "checkpoint": "runs/distill_s1_qwen3_8b/A_base/best.pt",
+  "device": "mps",
+  "mode": "raw_greedy_unconstrained",
+  "splits": {
+    "test_id": {
+      "n": 300,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 97.67,
+      "action_accuracy_pct": 93.0,
+      "tier_accuracy_pct": 95.33,
+      "lane_accuracy_pct": 93.67,
+      "command_accuracy_pct": 47.62,
+      "exact_match_pct": 85.67,
+      "escalation_precision": 0.8776,
+      "escalation_recall": 0.8958,
+      "escalation_f1": 0.8866,
+      "false_action_rate_pct": 10.42,
+      "false_abstain_rate_pct": 2.38,
+      "latency_median_ms": 920.49,
+      "latency_p95_ms": 1148.81,
+      "mean_logprob_correct": -0.0011,
+      "mean_logprob_incorrect": -0.0102,
+      "error_counts": {
+        "wrong_action": 3,
+        "false_action": 5,
+        "false_abstain": 6,
+        "wrong_command": 19,
+        "wrong_schema": 7,
+        "wrong_tier": 3
+      }
+    },
+    "test_ood": {
+      "n": 300,
+      "json_validity_pct": 99.67,
+      "schema_validity_pct": 98.0,
+      "action_accuracy_pct": 66.33,
+      "tier_accuracy_pct": 72.0,
+      "lane_accuracy_pct": 68.33,
+      "command_accuracy_pct": 16.67,
+      "exact_match_pct": 41.33,
+      "escalation_precision": 0.4416,
+      "escalation_recall": 0.5667,
+      "escalation_f1": 0.4964,
+      "false_action_rate_pct": 40.0,
+      "false_abstain_rate_pct": 17.92,
+      "latency_median_ms": 761.18,
+      "latency_p95_ms": 1118.0,
+      "mean_logprob_correct": -0.0019,
+      "mean_logprob_incorrect": -0.0062,
+      "error_counts": {
+        "wrong_tier": 29,
+        "wrong_command": 26,
+        "wrong_action": 28,
+        "false_abstain": 43,
+        "false_action": 24,
+        "wrong_lane": 20,
+        "wrong_schema": 5,
+        "invalid_json": 1
+      }
+    },
+    "test_ood_strict": {
+      "n": 157,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 98.09,
+      "action_accuracy_pct": 78.98,
+      "tier_accuracy_pct": 75.8,
+      "lane_accuracy_pct": 75.8,
+      "command_accuracy_pct": 18.92,
+      "exact_match_pct": 53.5,
+      "escalation_precision": 0.4242,
+      "escalation_recall": 0.7,
+      "escalation_f1": 0.5283,
+      "false_action_rate_pct": 30.0,
+      "false_abstain_rate_pct": 13.87,
+      "latency_median_ms": 759.03,
+      "latency_p95_ms": 1139.88,
+      "mean_logprob_correct": -0.0017,
+      "mean_logprob_incorrect": -0.0064,
+      "error_counts": {
+        "wrong_tier": 13,
+        "wrong_command": 18,
+        "false_abstain": 19,
+        "wrong_lane": 9,
+        "false_action": 6,
+        "wrong_schema": 3,
+        "wrong_action": 5
+      }
+    }
+  },
+  "gates": {
+    "test_id": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 97.67,
+          "target": 99.0,
+          "pass": false
+        },
+        "exact_match_pct": {
+          "actual": 85.67,
+          "target": 95.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 95.33,
+          "target": 96.0,
+          "pass": false
+        },
+        "escalation_precision": {
+          "actual": 0.8776,
+          "target": 0.9,
+          "pass": false
+        },
+        "escalation_recall": {
+          "actual": 0.8958,
+          "target": 0.88,
+          "pass": true
+        }
+      }
+    },
+    "test_ood": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 98.0,
+          "target": 95.0,
+          "pass": true
+        },
+        "exact_match_pct": {
+          "actual": 41.33,
+          "target": 85.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 72.0,
+          "target": 90.0,
+          "pass": false
+        },
+        "escalation_precision": {
+          "actual": 0.4416,
+          "target": 0.9,
+          "pass": false
+        },
+        "escalation_recall": {
+          "actual": 0.5667,
+          "target": 0.88,
+          "pass": false
+        }
+      }
+    }
+  }
+}

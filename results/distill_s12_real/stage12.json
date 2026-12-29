@@ -1,0 +1,480 @@
+{
+ "test_sha256": "aa6d1c85b07aa354f6c44ac4a8d489587252fceb23553a6c723f0de172a52c16",
+ "students": {
+  "a0": {
+   "n_extra": 0,
+   "wd": 1e-05,
+   "val_acc": 99.0,
+   "tau": 0.6441,
+   "n_params": 2236566
+  },
+  "final": {
+   "n_extra": 2350,
+   "wd": 1e-05,
+   "val_acc": 98.67,
+   "tau": 0.6074,
+   "n_params": 2484250
+  }
+ },
+ "pred_groups_150": {
+  "a0": {
+   "local": 47,
+   "unsupported_task": 27,
+   "command": 28,
+   "ambiguous_request": 27,
+   "routine": 4,
+   "complex": 7,
+   "cheap": 2,
+   "needs_cloud_tools": 4,
+   "missing_argument": 4
+  },
+  "final": {
+   "local": 39,
+   "unsupported_task": 19,
+   "command": 24,
+   "routine": 10,
+   "ambiguous_request": 38,
+   "complex": 10,
+   "cheap": 2,
+   "missing_argument": 5,
+   "needs_cloud_tools": 3
+  }
+ },
+ "outcome_150": {
+  "n": 150,
+  "status": {
+   "no_diff": 106,
+   "repo": 35,
+   "unmatched": 9
+  },
+  "failed": 16,
+  "n_labelled": 35,
+  "gold_tier": {
+   "route_complex": 20,
+   "route_routine": 10,
+   "route_cheap": 5
+  },
+  "arms": {
+   "a0": {
+    "repo_pct": 17.14,
+    "tier_pct": 11.43,
+    "pred_groups": {
+     "unsupported_task": 6,
+     "local": 10,
+     "command": 6,
+     "ambiguous_request": 7,
+     "complex": 4,
+     "routine": 1,
+     "cheap": 1
+    },
+    "by_stratum": {
+     "long": {
+      "n": 10,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     },
+     "offered": {
+      "n": 9,
+      "repo_pct": 44.44,
+      "tier_pct": 33.33
+     },
+     "short": {
+      "n": 11,
+      "repo_pct": 9.09,
+      "tier_pct": 0.0
+     },
+     "slash": {
+      "n": 1,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     },
+     "vi": {
+      "n": 4,
+      "repo_pct": 25.0,
+      "tier_pct": 25.0
+     }
+    }
+   },
+   "final": {
+    "repo_pct": 20.0,
+    "tier_pct": 14.29,
+    "pred_groups": {
+     "unsupported_task": 4,
+     "routine": 2,
+     "ambiguous_request": 11,
+     "command": 6,
+     "complex": 4,
+     "local": 7,
+     "cheap": 1
+    },
+    "by_stratum": {
+     "long": {
+      "n": 10,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     },
+     "offered": {
+      "n": 9,
+      "repo_pct": 55.56,
+      "tier_pct": 44.44
+     },
+     "short": {
+      "n": 11,
+      "repo_pct": 9.09,
+      "tier_pct": 0.0
+     },
+     "slash": {
+      "n": 1,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     },
+     "vi": {
+      "n": 4,
+      "repo_pct": 25.0,
+      "tier_pct": 25.0
+     }
+    }
+   }
+  },
+  "mcnemar_final_vs_a0": {
+   "repo": {
+    "fixed": 1,
+    "broken": 0,
+    "p": 1.0
+   },
+   "tier": {
+    "fixed": 1,
+    "broken": 0,
+    "p": 1.0
+   }
+  }
+ },
+ "outcome_all": {
+  "n": 1161,
+  "status": {
+   "repo": 275,
+   "no_diff": 864,
+   "unmatched": 22
+  },
+  "failed": 77,
+  "n_labelled": 275,
+  "gold_tier": {
+   "route_cheap": 35,
+   "route_routine": 96,
+   "route_complex": 144
+  },
+  "arms": {
+   "a0": {
+    "repo_pct": 22.55,
+    "tier_pct": 10.55,
+    "pred_groups": {
+     "unsupported_task": 40,
+     "needs_cloud_tools": 19,
+     "local": 65,
+     "cheap": 9,
+     "ambiguous_request": 37,
+     "missing_argument": 10,
+     "command": 42,
+     "routine": 20,
+     "complex": 33
+    },
+    "by_stratum": {
+     "short": {
+      "n": 18,
+      "repo_pct": 5.56,
+      "tier_pct": 0.0
+     },
+     "long": {
+      "n": 63,
+      "repo_pct": 12.7,
+      "tier_pct": 4.76
+     },
+     "offered": {
+      "n": 182,
+      "repo_pct": 28.02,
+      "tier_pct": 13.19
+     },
+     "vi": {
+      "n": 11,
+      "repo_pct": 18.18,
+      "tier_pct": 18.18
+     },
+     "slash": {
+      "n": 1,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     }
+    }
+   },
+   "final": {
+    "repo_pct": 32.0,
+    "tier_pct": 16.36,
+    "pred_groups": {
+     "unsupported_task": 26,
+     "needs_cloud_tools": 13,
+     "local": 44,
+     "ambiguous_request": 62,
+     "missing_argument": 11,
+     "routine": 48,
+     "complex": 34,
+     "command": 31,
+     "cheap": 6
+    },
+    "by_stratum": {
+     "short": {
+      "n": 18,
+      "repo_pct": 11.11,
+      "tier_pct": 0.0
+     },
+     "long": {
+      "n": 63,
+      "repo_pct": 14.29,
+      "tier_pct": 6.35
+     },
+     "offered": {
+      "n": 182,
+      "repo_pct": 40.66,
+      "tier_pct": 21.43
+     },
+     "vi": {
+      "n": 11,
+      "repo_pct": 27.27,
+      "tier_pct": 18.18
+     },
+     "slash": {
+      "n": 1,
+      "repo_pct": 0.0,
+      "tier_pct": 0.0
+     }
+    }
+   }
+  },
+  "mcnemar_final_vs_a0": {
+   "repo": {
+    "fixed": 29,
+    "broken": 3,
+    "p": 2.5560148060321808e-06
+   },
+   "tier": {
+    "fixed": 18,
+    "broken": 2,
+    "p": 0.0004024505615234375
+   }
+  }
+ },
+ "slash": {
+  "n_distinct": 22,
+  "n_not_in_train": 5,
+  "gold_commands": {
+   "/help": 1,
+   "/log": 2,
+   "/quit": 1,
+   "/handoff": 1,
+   "/status": 1,
+   "/allow": 1,
+   "/retry": 1,
+   "/quota": 3,
+   "/why": 2,
+   "/doctor": 1,
+   "/clear": 2,
+   "/trim": 1,
+   "/diet": 1,
+   "/rewind": 1,
+   "/cost": 1,
+   "/ps": 1,
+   "/open": 1
+  },
+  "arms": {
+   "a0": {
+    "acc_pct": 90.91,
+    "acc_not_in_train_pct": 60.0,
+    "wrong_as": {
+     "/log->abstain:unsupported_task": 1,
+     "/why->route_local": 1
+    }
+   },
+   "final": {
+    "acc_pct": 86.36,
+    "acc_not_in_train_pct": 40.0,
+    "wrong_as": {
+     "/log->abstain:unsupported_task": 1,
+     "/quota->abstain:ambiguous_request": 1,
+     "/why->abstain:ambiguous_request": 1
+    }
+   }
+  },
+  "mcnemar_final_vs_a0": {
+   "fixed": 0,
+   "broken": 1,
+   "p": 1.0
+  }
+ },
+ "teacher_agreement": {
+  "n_kept": 127,
+  "kept_pct": 84.67,
+  "consistency_hist": {
+   "4": 15,
+   "5": 112,
+   "3": 22,
+   "2": 1
+  },
+  "unparsed_samples": 2,
+  "teacher_majority_groups_kept": {
+   "ambiguous_request": 32,
+   "local": 30,
+   "unsupported_task": 23,
+   "complex": 12,
+   "missing_argument": 10,
+   "needs_cloud_tools": 7,
+   "command": 9,
+   "routine": 4
+  },
+  "kept_by_stratum": {
+   "vi": 25,
+   "long": 55,
+   "short": 26,
+   "offered": 18,
+   "slash": 3
+  },
+  "arms": {
+   "a0": {
+    "agree_pct": 33.86,
+    "agree_group_pct": 36.22,
+    "agree_by_teacher_group": {
+     "ambiguous_request": "11/32",
+     "local": "13/30",
+     "unsupported_task": "9/23",
+     "complex": "2/12",
+     "missing_argument": "2/10",
+     "needs_cloud_tools": "1/7",
+     "command": "3/9",
+     "routine": "2/4"
+    },
+    "agree_by_stratum": {
+     "vi": "7/25",
+     "long": "22/55",
+     "short": "12/26",
+     "offered": "2/18",
+     "slash": "0/3"
+    },
+    "disagreements": {
+     "teacher ambiguous_request / student local": 13,
+     "teacher local / student command": 8,
+     "teacher unsupported_task / student local": 7,
+     "teacher local / student unsupported_task": 4,
+     "teacher local / student ambiguous_request": 4,
+     "teacher unsupported_task / student ambiguous_request": 4,
+     "teacher complex / student unsupported_task": 4,
+     "teacher ambiguous_request / student command": 3,
+     "teacher missing_argument / student command": 3,
+     "teacher complex / student ambiguous_request": 3,
+     "teacher missing_argument / student unsupported_task": 3,
+     "teacher command / student command": 3
+    }
+   },
+   "final": {
+    "agree_pct": 34.65,
+    "agree_group_pct": 36.22,
+    "agree_by_teacher_group": {
+     "ambiguous_request": "14/32",
+     "local": "12/30",
+     "unsupported_task": "8/23",
+     "complex": "2/12",
+     "missing_argument": "2/10",
+     "needs_cloud_tools": "1/7",
+     "command": "3/9",
+     "routine": "2/4"
+    },
+    "agree_by_stratum": {
+     "vi": "9/25",
+     "long": "21/55",
+     "short": "12/26",
+     "offered": "2/18",
+     "slash": "0/3"
+    },
+    "disagreements": {
+     "teacher ambiguous_request / student local": 10,
+     "teacher local / student ambiguous_request": 8,
+     "teacher local / student command": 7,
+     "teacher unsupported_task / student local": 5,
+     "teacher unsupported_task / student ambiguous_request": 4,
+     "teacher complex / student routine": 3,
+     "teacher complex / student unsupported_task": 3,
+     "teacher missing_argument / student command": 3,
+     "teacher missing_argument / student ambiguous_request": 3,
+     "teacher needs_cloud_tools / student ambiguous_request": 3,
+     "teacher unsupported_task / student complex": 3,
+     "teacher local / student unsupported_task": 2
+    }
+   }
+  },
+  "mcnemar_final_vs_a0": {
+   "label": {
+    "fixed": 5,
+    "broken": 4,
+    "p": 1.0
+   },
+   "group": {
+    "fixed": 5,
+    "broken": 5,
+    "p": 1.0
+   }
+  },
+  "teacher_on_outcome": {
+   "n": 35,
+   "repo_pct": 20.0,
+   "tier_pct": 11.43
+  }
+ },
+ "escalate": {
+  "a0": {
+   "tau": 0.6441,
+   "coverage_pct": 6.0,
+   "covered_n": 9,
+   "covered_by_stratum": {
+    "short": 3,
+    "offered": 2,
+    "long": 2,
+    "vi": 2
+   },
+   "teacher_kept_covered": 9,
+   "agree_on_covered_pct": 33.33,
+   "agree_on_escalated_pct": 33.9,
+   "outcome_covered": 3,
+   "outcome_repo_on_covered_pct": 66.67,
+   "pred_groups_covered": {
+    "command": 3,
+    "needs_cloud_tools": 1,
+    "ambiguous_request": 1,
+    "complex": 1,
+    "local": 2,
+    "cheap": 1
+   }
+  },
+  "final": {
+   "tau": 0.6074,
+   "coverage_pct": 8.0,
+   "covered_n": 12,
+   "covered_by_stratum": {
+    "short": 5,
+    "offered": 2,
+    "vi": 3,
+    "long": 2
+   },
+   "teacher_kept_covered": 11,
+   "agree_on_covered_pct": 36.36,
+   "agree_on_escalated_pct": 34.48,
+   "outcome_covered": 4,
+   "outcome_repo_on_covered_pct": 50.0,
+   "pred_groups_covered": {
+    "command": 3,
+    "routine": 2,
+    "ambiguous_request": 3,
+    "complex": 1,
+    "missing_argument": 1,
+    "local": 1,
+    "cheap": 1
+   }
+  }
+ }
+}

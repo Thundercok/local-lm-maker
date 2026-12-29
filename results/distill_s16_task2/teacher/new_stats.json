@@ -1,0 +1,24 @@
+{
+  "candidates": 646,
+  "kept": 357,
+  "dropped": {
+    "disagree": 74,
+    "unaligned": 208,
+    "unparsed": 7
+  },
+  "kept_by_label": {
+    "open_file": 50,
+    "search_files": 37,
+    "set_timer": 8,
+    "create_event": 3,
+    "set_reminder": 4,
+    "abstain:out_of_scope": 60,
+    "create_note": 54,
+    "open_app": 39,
+    "set_volume": 2,
+    "move_file": 33,
+    "convert_units": 17,
+    "abstain:ambiguous_request": 40,
+    "abstain:missing_argument": 10
+  }
+}

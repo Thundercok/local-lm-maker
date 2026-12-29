@@ -1,0 +1,33 @@
+{
+  "args": {
+    "out": "runs/distill_s11_replicate/para_verb_s13/hand_para.jsonl",
+    "teacher": "mlx-community/Qwen3-8B-4bit",
+    "k": 6,
+    "batch": 8,
+    "temp": 0.8,
+    "max_tokens": 200,
+    "seed": 13,
+    "prompt": "verb",
+    "src": null,
+    "extra_modules": "",
+    "extra_files": "",
+    "also_held": ""
+  },
+  "n_sources": 90,
+  "n_kept": 532,
+  "reject_reasons": {
+    "copy": 3,
+    "lost_path": 1,
+    "duplicate": 4
+  },
+  "kept_by_kind": {
+    "routine_module": 179,
+    "routine_file": 35,
+    "complex": 72,
+    "cheap": 70,
+    "missing": 87,
+    "ambiguous": 89
+  },
+  "teacher_generated_tokens": 5798,
+  "teacher_gpu_seconds": 419.1
+}

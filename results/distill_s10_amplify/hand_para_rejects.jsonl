@@ -1,0 +1,7 @@
+{"source": "add a unit test for the edge case in the inventory syncer", "cand": "Add a unit test for the edge case in the inventory syncer", "why": "copy"}
+{"source": "handle the missing key error in the weather fetcher", "cand": "Resolve the missing key error when fetching weather data.", "why": "lost_module"}
+{"source": "fix the typo in the header comment of app/avatar_view.kt", "cand": "Fix the typo in the header comment of app/avatar_view.kt", "why": "copy"}
+{"source": "fix the typo in the header comment of app/avatar_view.kt", "cand": "Correct the typo in the header comment of app/avatar_view.kt", "why": "duplicate"}
+{"source": "delete the helper file", "cand": "delete the helper file", "why": "copy"}
+{"source": "delete the helper file", "cand": "remove the helper file", "why": "duplicate"}
+{"source": "touch up that section", "cand": "modify that section", "why": "duplicate"}

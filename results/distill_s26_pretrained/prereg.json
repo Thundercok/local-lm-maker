@@ -1,0 +1,38 @@
+{
+  "question": "On human-written requests, does fine-tuning a small pretrained LM beat training a small student from scratch on the same data?",
+  "test": "CLINC150 requests labelled by stage26.label; quotas {'set_timer': 45, 'create_event': 45, 'set_reminder': 45, 'set_volume': 45, 'convert_units': 45, 'missing_timer': 25, 'missing_event': 25, 'missing_reminder': 25, 'missing_volume': 25, 'missing_convert': 25, 'out_of_scope': 100} (fewer where CLINC has fewer); exact repeats of any training, teacher or validation input removed",
+  "primary_metric": "label accuracy: tool name, or abstain reason, equal to the rule label; raw greedy output, no constrained decoding",
+  "arms": {
+    "ft_teacher": "mlx-community/Qwen2.5-0.5B-Instruct-4bit + LoRA, rule train (2400) + teacher pool[:2670], seed 42 alone (primary)",
+    "ft_base": "same, rule train only, seed 42",
+    "ft_*_s1, ft_*_s2": "extra seeds, for mean and sd only",
+    "scratch_teacher": "stage 22 masked n=2670, 3-seed avg_prob ensemble (same training rows as ft_teacher)",
+    "scratch_base": "stage 19 n=0, 3-seed avg_prob ensemble (same training rows as ft_base)",
+    "small_prompt": "mlx-community/Qwen2.5-0.5B-Instruct-4bit with the stage 16 few-shot prompt, no training",
+    "teacher": "Qwen3-8B-4bit with the same prompt"
+  },
+  "config": {
+    "rank": 16,
+    "scale": 2.0,
+    "dropout": 0.0,
+    "num_layers": 24,
+    "lr": 0.0002,
+    "warmup": 20,
+    "clip": 1.0,
+    "batch": 8,
+    "epochs": 2,
+    "weight_decay": 0.01
+  },
+  "config_note": "scale, clip and epochs set after a failed smoke run, on val_hard only, before the test file existed",
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "epoch_selection": "best val_hard exact, earliest on ties (same rule as the scratch students)",
+  "primary_test": "ft_teacher (one model) vs scratch_teacher AND vs scratch_base (3-model ensembles), exact two-sided McNemar. GO (fine-tuning becomes the train step) if ft_teacher is higher than both with p < 0.05 in both; KILL if it is not higher than either one; otherwise not conclusive",
+  "secondary": "ft_teacher vs ft_base (does teacher data help a pretrained student?); vs small_prompt; vs teacher; refusal rate on tool items; per-kind and macro accuracy; valid JSON; seconds to train; ms per request; size on disk",
+  "scoring_once": "each predictor scored on the frozen file once; predictions saved; a rerun refuses to overwrite",
+  "git": "da509d2b",
+  "written_at": "2026-12-29T13:50:26"
+}

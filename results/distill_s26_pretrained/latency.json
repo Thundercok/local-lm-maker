@@ -1,0 +1,42 @@
+{
+  "scratch_base": {
+    "ms_single_median": 10.96,
+    "ms_per_item_batched": 2.69
+  },
+  "scratch_teacher": {
+    "ms_single_median": 11.73,
+    "ms_per_item_batched": 2.74
+  },
+  "ft_base_s42": {
+    "ms_single_median": 419.43,
+    "ms_per_item_batched": 97.75
+  },
+  "ft_teacher_s42": {
+    "ms_single_median": 657.35,
+    "ms_per_item_batched": 240.08
+  },
+  "ft_base_s1": {
+    "ms_single_median": 594.16,
+    "ms_per_item_batched": 154.72
+  },
+  "ft_teacher_s1": {
+    "ms_single_median": 292.17,
+    "ms_per_item_batched": 84.76
+  },
+  "ft_base_s2": {
+    "ms_single_median": 302.18,
+    "ms_per_item_batched": 108.93
+  },
+  "ft_teacher_s2": {
+    "ms_single_median": 266.57,
+    "ms_per_item_batched": 86.41
+  },
+  "small_prompt": {
+    "ms_single_median": 193.17,
+    "ms_per_item_batched": 146.65
+  },
+  "teacher": {
+    "ms_single_median": 1834.78,
+    "ms_per_item_batched": 1390.77
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "n_test2": 213,
+  "test2_sha256": "9f1615472bb73a37c0aefee1829c38c514098fda8673e1af7634369a09dada2b",
+  "prereg_sha256": "dd1339f4a1e93cc00958c750f349bbff6689df93e509834c4cde13d74ded1bf6",
+  "git": "887bbed0",
+  "manifest": {
+    "prereg_sha256": "dd1339f4a1e93cc00958c750f349bbff6689df93e509834c4cde13d74ded1bf6",
+    "test2_sha256": "9f1615472bb73a37c0aefee1829c38c514098fda8673e1af7634369a09dada2b",
+    "dev_sha256": "18b3a0c6cdd2a36926366440d29ec1ad966e79dc33403f83eafa76eea247b56c",
+    "pool_sha256": "5d5e1b447e1f901ce09439a361dfe1e92f985466b420fd2dc706838c6d4aa26b",
+    "s24_test_sha256": "3a05967d039b6707719774c610aad51b5c2efa37f040836daa3e072d9e60024c",
+    "archive_sha256": "4cba5faa11c71437928e17cb1b9b3d8b8e727e7ea363a3a9a8045e19c0491577",
+    "available_unused": {
+      "out_of_scope": 7135,
+      "missing_volume": 89,
+      "missing_calendar": 146,
+      "create_event": 56,
+      "set_reminder": 28
+    },
+    "dev_by_class": {
+      "missing_volume": 44,
+      "missing_calendar": 73,
+      "out_of_scope": 53,
+      "set_reminder": 14,
+      "create_event": 28
+    },
+    "test2_by_class": {
+      "missing_volume": 45,
+      "missing_calendar": 73,
+      "out_of_scope": 53,
+      "create_event": 28,
+      "set_reminder": 14
+    },
+    "pool_by_scenario": {
+      "qa": 119,
+      "audio": 87,
+      "transport": 43,
+      "calendar": 696,
+      "takeaway": 21,
+      "email": 111,
+      "news": 56,
+      "alarm": 217,
+      "recommendation": 34,
+      "weather": 66,
+      "cooking": 18,
+      "social": 32
+    },
+    "n_dev": 212,
+    "n_test2": 213,
+    "n_pool": 1500,
+    "seed": 25,
+    "git": "887bbed0",
+    "frozen_at": "2026-12-29T06:23:59"
+  },
+  "prereg": {
+    "question": "Can an automatic, label-free fix make teacher data help on human-written requests (MASSIVE en-US)?",
+    "data_note": "MASSIVE en-US has only 57 unused create_event/set_reminder items after stage 24 (84 with the day-word extension). So dev and test2 cannot hold 400 items at stage 24's quotas: each takes half of every unused item of the 4 in-scope classes, and out_of_scope is 25% of each set, as in stage 24. Sizes are about 210 each, not 400.",
+    "label_rules": "stage24.map_row, plus: calendar_set with event_name and a date slot that contains exactly one task-2 day word (e.g. 'next sunday', \"tomorrow's\") -> create_event / set_reminder ('remind' in the utterance) with that day word",
+    "splits": {
+      "massive_dev": "every choice below; scored as often as needed",
+      "massive_test2": "frozen with sha256 right after it is built; each arm scored once",
+      "pool": "inputs only, 1000 from scenarios ('calendar', 'audio', 'alarm') + 500 from stage 24's out-of-scope scenarios; rule labels never computed for training; all three disjoint by massive_id and utterance from each other and from stage 24's test"
+    },
+    "student": "SpanBiLSTM, stage 18 CFG, BIO loss masked on abstain items, seeds (42, 1, 2), avg_prob ensemble",
+    "ab_scale": "multiply the ensemble's averaged probability of every abstain:* label by s before argmax; s in (1.0, 0.75, 0.5, 0.25, 0.1)",
+    "arms": {
+      "baseline_s24": "n=0 ensemble (stage 19 ckpts), s=1.0, unchanged (reference)",
+      "primary_s24": "masked n=2670 ensemble (stage 22 ckpts), s=1.0, unchanged (reference)",
+      "baseline_dev": "n=0 ensemble with s chosen on massive_dev (the fair baseline)",
+      "A": "masked n=2670 ensemble with s chosen on massive_dev (zero training)",
+      "B": "retrained: rule train + stage 21 pool[:2670] + teacher-labelled MASSIVE pool (valid, alignable labels only), 3 seeds, s=1.0",
+      "C": "B with s chosen on massive_dev",
+      "teacher": "Qwen3-8B-4bit, stage 16 few-shot labeler (fewshot seed 42)"
+    },
+    "selection": "checkpoint (epoch) selection for B on val_hard exact, as in stages 22/23; every ab_scale and the arm choice on massive_dev only",
+    "dev_choice_rule": "for each of baseline, A, C: s = argmax massive_dev label accuracy (tie -> larger s); chosen arm = argmax massive_dev label accuracy over {A, B, C} (tie -> A, then B, then C)",
+    "primary_test": "chosen arm vs baseline_dev on massive_test2, label accuracy, exact two-sided McNemar, alpha 0.05; 95% paired bootstrap CI (10000 resamples, seed 25) on the accuracy difference. GO if chosen > baseline_dev and p < 0.05; KILL if chosen <= baseline_dev; else not significant",
+    "secondary": "chosen arm vs baseline_s24 and vs primary_s24 (McNemar); per-class accuracy; class-balanced (macro) label accuracy; day accuracy on tool items; exact match; abstain rate; teacher; cost (teacher GPU min, student CPU min)",
+    "diagnostic": "chosen arm on synthetic test_v3 (already used in stage 23): no claim, only a check that nothing broke",
+    "git": "887bbed0",
+    "written_at": "2026-12-29T06:23:59"
+  },
+  "dev": {
+    "dev_sha256": "18b3a0c6cdd2a36926366440d29ec1ad966e79dc33403f83eafa76eea247b56c",
+    "families": {
+      "baseline": {
+        "1.0": {
+          "label_acc": 60.38,
+          "macro_label_acc": 58.95,
+          "exact": 50.94,
+          "per_class_label_acc": {
+            "create_event": 50.0,
+            "set_reminder": 64.29,
+            "missing_calendar": 79.45,
+            "missing_volume": 72.73,
+            "out_of_scope": 28.3
+          },
+          "day_acc_tool_items": 54.76,
+          "abstain_rate": 71.7,
+          "abstain_on_tool_items": 14,
+          "n_tool_items": 42
+        },
+        "0.75": {
+          "label_acc": 60.85,
+          "macro_label_acc": 62.21,
+          "exact": 49.53,
+          "per_class_label_acc": {
+            "create_event": 57.14,
+            "set_reminder": 78.57,
+            "missing_calendar": 78.08,
+            "missing_volume": 72.73,
+            "out_of_scope": 24.53
+          },
+          "day_acc_tool_items": 54.76,
+          "abstain_rate": 66.04,
+          "abstain_on_tool_items": 10,
+          "n_tool_items": 42
+        },
+        "0.5": {
+          "label_acc": 59.43,
+          "macro_label_acc": 61.98,
+          "exact": 47.17,
+          "per_class_label_acc": {
+            "create_event": 64.29,
+            "set_reminder": 78.57,
+            "missing_calendar": 73.97,
+            "missing_volume": 70.45,
+            "out_of_scope": 22.64
+          },
+          "day_acc_tool_items": 57.14,
+          "abstain_rate": 59.91,
+          "abstain_on_tool_items": 5,
+          "n_tool_items": 42
+        },
+        "0.25": {
+          "label_acc": 54.72,
+          "macro_label_acc": 59.55,
+          "exact": 41.98,
+          "per_class_label_acc": {
+            "create_event": 64.29,
+            "set_reminder": 85.71,
+            "missing_calendar": 67.12,
+            "missing_volume": 63.64,
+            "out_of_scope": 16.98
+          },
+          "day_acc_tool_items": 57.14,
+          "abstain_rate": 51.89,
+          "abstain_on_tool_items": 2,
+          "n_tool_items": 42
+        },
+        "0.1": {
+          "label_acc": 49.53,
+          "macro_label_acc": 55.79,
+          "exact": 36.79,
+          "per_class_label_acc": {
+            "create_event": 64.29,
+            "set_reminder": 85.71,
+            "missing_calendar": 58.9,
+            "missing_volume": 56.82,
+            "out_of_scope": 13.21
+          },
+          "day_acc_tool_items": 57.14,
+          "abstain_rate": 45.28,
+          "abstain_on_tool_items": 2,
+          "n_tool_items": 42
+        }
+      },
+      "primary": {
+        "1.0": {
+          "label_acc": 59.43,
+          "macro_label_acc": 53.8,
+          "exact": 55.19,
+          "per_class_label_acc": {
+            "create_event": 25.0,
+            "set_reminder": 42.86,
+            "missing_calendar": 69.86,
+            "missing_volume": 84.09,
+            "out_of_scope": 47.17
+          },
+          "day_acc_tool_items": 30.95,
+          "abstain_rate": 83.96,
+          "abstain_on_tool_items": 28,
+          "n_tool_items": 42
+        },
+        "0.75": {
+          "label_acc": 59.43,
+          "macro_label_acc": 54.57,
+          "exact": 54.25,
+          "per_class_label_acc": {
+            "create_event": 32.14,
+            "set_reminder": 42.86,
+            "missing_calendar": 68.49,
+            "missing_volume": 84.09,
+            "out_of_scope": 45.28
+          },
+          "day_acc_tool_items": 35.71,
+          "abstain_rate": 81.13,
+          "abstain_on_tool_items": 26,
+          "n_tool_items": 42
+        },
+        "0.5": {
+          "label_acc": 58.02,
+          "macro_label_acc": 54.17,
+          "exact": 51.89,
+          "per_class_label_acc": {
+            "create_event": 39.29,
+            "set_reminder": 42.86,
+            "missing_calendar": 65.75,
+            "missing_volume": 79.55,
+            "out_of_scope": 43.4
+          },
+          "day_acc_tool_items": 40.48,
+          "abstain_rate": 75.47,
+          "abstain_on_tool_items": 22,
+          "n_tool_items": 42
+        },
+        "0.25": {
+          "label_acc": 57.08,
+          "macro_label_acc": 56.71,
+          "exact": 48.58,
+          "per_class_label_acc": {
+            "create_event": 50.0,
+            "set_reminder": 57.14,
+            "missing_calendar": 60.27,
+            "missing_volume": 72.73,
+            "out_of_scope": 43.4
+          },
+          "day_acc_tool_items": 47.62,
+          "abstain_rate": 68.4,
+          "abstain_on_tool_items": 16,
+          "n_tool_items": 42
+        },
+        "0.1": {
+          "label_acc": 50.47,
+          "macro_label_acc": 54.49,
+          "exact": 40.09,
+          "per_class_label_acc": {
+            "create_event": 57.14,
+            "set_reminder": 71.43,
+            "missing_calendar": 49.32,
+            "missing_volume": 56.82,
+            "out_of_scope": 37.74
+          },
+          "day_acc_tool_items": 57.14,
+          "abstain_rate": 53.3,
+          "abstain_on_tool_items": 11,
+          "n_tool_items": 42
+        }
+      },
+      "B": {
+        "1.0": {
+          "label_acc": 52.83,
+          "macro_label_acc": 57.75,
+          "exact": 46.7,
+          "per_class_label_acc": {
+            "create_event": 28.57,
+            "set_reminder": 85.71,
+            "missing_calendar": 23.29,
+            "missing_volume": 56.82,
+            "out_of_scope": 94.34
+          },
+          "day_acc_tool_items": 45.24,
+          "abstain_rate": 86.32,
+          "abstain_on_tool_items": 22,
+          "n_tool_items": 42
+        },
+        "0.75": {
+          "label_acc": 52.83,
+          "macro_label_acc": 58.9,
+          "exact": 46.23,
+          "per_class_label_acc": {
+            "create_event": 28.57,
+            "set_reminder": 92.86,
+            "missing_calendar": 21.92,
+            "missing_volume": 56.82,
+            "out_of_scope": 94.34
+          },
+          "day_acc_tool_items": 47.62,
+          "abstain_rate": 84.43,
+          "abstain_on_tool_items": 21,
+          "n_tool_items": 42
+        },
+        "0.5": {
+          "label_acc": 52.83,
+          "macro_label_acc": 59.78,
+          "exact": 45.28,
+          "per_class_label_acc": {
+            "create_event": 35.71,
+            "set_reminder": 92.86,
+            "missing_calendar": 19.18,
+            "missing_volume": 56.82,
+            "out_of_scope": 94.34
+          },
+          "day_acc_tool_items": 52.38,
+          "abstain_rate": 81.6,
+          "abstain_on_tool_items": 19,
+          "n_tool_items": 42
+        },
+        "0.25": {
+          "label_acc": 51.89,
+          "macro_label_acc": 59.57,
+          "exact": 44.34,
+          "per_class_label_acc": {
+            "create_event": 39.29,
+            "set_reminder": 92.86,
+            "missing_calendar": 16.44,
+            "missing_volume": 56.82,
+            "out_of_scope": 92.45
+          },
+          "day_acc_tool_items": 54.76,
+          "abstain_rate": 78.3,
+          "abstain_on_tool_items": 18,
+          "n_tool_items": 42
+        },
+        "0.1": {
+          "label_acc": 52.83,
+          "macro_label_acc": 63.19,
+          "exact": 42.45,
+          "per_class_label_acc": {
+            "create_event": 57.14,
+            "set_reminder": 100,
+            "missing_calendar": 13.7,
+            "missing_volume": 54.55,
+            "out_of_scope": 90.57
+          },
+          "day_acc_tool_items": 66.67,
+          "abstain_rate": 71.23,
+          "abstain_on_tool_items": 12,
+          "n_tool_items": 42
+        }
+      }
+    },
+    "scales": {
+      "baseline_dev": 0.75,
+      "A": 1.0,
+      "B": 1.0,
+      "C": 1.0
+    },
+    "arm_dev_label_acc": {
+      "A": 59.43,
+      "B": 52.83,
+      "C": 52.83
+    },
+    "baseline_dev_label_acc": 60.85,
+    "chosen": "A",
+    "rule": "for each of baseline, A, C: s = argmax massive_dev label accuracy (tie -> larger s); chosen arm = argmax massive_dev label accuracy over {A, B, C} (tie -> A, then B, then C)"
+  },
+  "arms": {
+    "baseline_s24": {
+      "family": "baseline",
+      "ab_scale": 1.0
+    },
+    "primary_s24": {
+      "family": "primary",
+      "ab_scale": 1.0
+    },
+    "baseline_dev": {
+      "family": "baseline",
+      "ab_scale": 0.75
+    },
+    "A": {
+      "family": "primary",
+      "ab_scale": 1.0
+    },
+    "B": {
+      "family": "B",
+      "ab_scale": 1.0
+    },
+    "C": {
+      "family": "B",
+      "ab_scale": 1.0
+    }
+  },
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "predictors": {
+    "baseline_s24": {
+      "label_acc": 60.56,
+      "macro_label_acc": 60.84,
+      "exact": 48.83,
+      "per_class_label_acc": {
+        "create_event": 64.29,
+        "set_reminder": 71.43,
+        "missing_calendar": 78.08,
+        "missing_volume": 48.89,
+        "out_of_scope": 41.51
+      },
+      "day_acc_tool_items": 50.0,
+      "abstain_rate": 61.97,
+      "abstain_on_tool_items": 9,
+      "n_tool_items": 42
+    },
+    "primary_s24": {
+      "label_acc": 60.56,
+      "macro_label_acc": 53.91,
+      "exact": 55.4,
+      "per_class_label_acc": {
+        "create_event": 39.29,
+        "set_reminder": 28.57,
+        "missing_calendar": 65.75,
+        "missing_volume": 75.56,
+        "out_of_scope": 60.38
+      },
+      "day_acc_tool_items": 35.71,
+      "abstain_rate": 80.75,
+      "abstain_on_tool_items": 26,
+      "n_tool_items": 42
+    },
+    "baseline_dev": {
+      "label_acc": 59.15,
+      "macro_label_acc": 59.64,
+      "exact": 47.42,
+      "per_class_label_acc": {
+        "create_event": 64.29,
+        "set_reminder": 71.43,
+        "missing_calendar": 78.08,
+        "missing_volume": 46.67,
+        "out_of_scope": 37.74
+      },
+      "day_acc_tool_items": 50.0,
+      "abstain_rate": 60.56,
+      "abstain_on_tool_items": 9,
+      "n_tool_items": 42
+    },
+    "A": {
+      "label_acc": 60.56,
+      "macro_label_acc": 53.91,
+      "exact": 55.4,
+      "per_class_label_acc": {
+        "create_event": 39.29,
+        "set_reminder": 28.57,
+        "missing_calendar": 65.75,
+        "missing_volume": 75.56,
+        "out_of_scope": 60.38
+      },
+      "day_acc_tool_items": 35.71,
+      "abstain_rate": 80.75,
+      "abstain_on_tool_items": 26,
+      "n_tool_items": 42
+    },
+    "B": {
+      "label_acc": 58.22,
+      "macro_label_acc": 61.59,
+      "exact": 50.23,
+      "per_class_label_acc": {
+        "create_event": 42.86,
+        "set_reminder": 78.57,
+        "missing_calendar": 35.62,
+        "missing_volume": 62.22,
+        "out_of_scope": 88.68
+      },
+      "day_acc_tool_items": 52.38,
+      "abstain_rate": 82.16,
+      "abstain_on_tool_items": 18,
+      "n_tool_items": 42
+    },
+    "C": {
+      "label_acc": 58.22,
+      "macro_label_acc": 61.59,
+      "exact": 50.23,
+      "per_class_label_acc": {
+        "create_event": 42.86,
+        "set_reminder": 78.57,
+        "missing_calendar": 35.62,
+        "missing_volume": 62.22,
+        "out_of_scope": 88.68
+      },
+      "day_acc_tool_items": 52.38,
+      "abstain_rate": 82.16,
+      "abstain_on_tool_items": 18,
+      "n_tool_items": 42
+    },
+    "teacher": {
+      "label_acc": 49.3,
+      "macro_label_acc": 60.88,
+      "exact": 36.15,
+      "per_class_label_acc": {
+        "create_event": 75.0,
+        "set_reminder": 100,
+        "missing_calendar": 15.07,
+        "missing_volume": 20.0,
+        "out_of_scope": 94.34
+      },
+      "day_acc_tool_items": 83.33,
+      "abstain_rate": 54.93,
+      "abstain_on_tool_items": 6,
+      "n_tool_items": 42
+    }
+  },
+  "primary_test": {
+    "chosen": "A",
+    "chosen_label_acc": 60.56,
+    "baseline_dev_label_acc": 59.15,
+    "mcnemar": {
+      "fixed": 33,
+      "broken": 30,
+      "p": 0.8
+    },
+    "diff": 1.41,
+    "ci95_diff": [
+      -5.63,
+      8.92
+    ],
+    "verdict": "not significant"
+  },
+  "mcnemar": {
+    "A vs baseline_s24": {
+      "fixed": 30,
+      "broken": 30,
+      "p": 1.0
+    },
+    "A vs primary_s24": {
+      "fixed": 0,
+      "broken": 0,
+      "p": 1.0
+    },
+    "A vs baseline_dev": {
+      "fixed": 33,
+      "broken": 30,
+      "p": 0.8
+    },
+    "B vs baseline_dev": {
+      "fixed": 45,
+      "broken": 47,
+      "p": 0.92
+    },
+    "C vs baseline_dev": {
+      "fixed": 45,
+      "broken": 47,
+      "p": 0.92
+    },
+    "primary_s24 vs baseline_s24": {
+      "fixed": 30,
+      "broken": 30,
+      "p": 1.0
+    },
+    "teacher vs A": {
+      "fixed": 45,
+      "broken": 69,
+      "p": 0.031
+    }
+  },
+  "cost": {
+    "teacher_gpu_min_pool": 38.4,
+    "teacher_gpu_min_test2": 5.2,
+    "student_cpu_min_train_B": 6.9,
+    "student_cpu_min_A": 0.0,
+    "n_teacher_pool_kept": 1323,
+    "n_pool": 1500
+  },
+  "test_v3_diagnostic": {
+    "note": "diagnostic only; test_v3 was already used in stage 23",
+    "family": "primary",
+    "ab_scale": 1.0,
+    "exact": 58.5,
+    "label_acc": 68.0,
+    "s23_primary_exact": 58.5,
+    "s23_primary_label_acc": 68.0,
+    "mcnemar_exact_vs_s23_primary": {
+      "fixed": 0,
+      "broken": 0,
+      "p": 1.0
+    }
+  }
+}

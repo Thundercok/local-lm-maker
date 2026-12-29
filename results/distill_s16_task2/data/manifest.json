@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "git": "2097334",
+  "frozen_at": "2026-12-26T07:38:33",
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "n": {
+    "train": 2400,
+    "val": 300,
+    "test": 400
+  },
+  "boundary_n": 30,
+  "test_first_words_shared_with_train": [
+    "on",
+    "tomorrow"
+  ],
+  "git_dirty_note": "t2_spec.py and stage16.py were uncommitted at freeze time; their sha256 is recorded here",
+  "t2_spec_py_sha256": "92ac62d1d0cd19764af186f6fba716a4ed9fa83f7f65c096e8fc43ebb6f68b77"
+}

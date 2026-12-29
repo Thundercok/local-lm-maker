@@ -1,0 +1,26 @@
+{
+  "args": {
+    "out": "runs/distill_s11_replicate/topup_para/hand_para.jsonl",
+    "teacher": "mlx-community/Qwen3-8B-4bit",
+    "k": 6,
+    "batch": 8,
+    "temp": 0.8,
+    "max_tokens": 200,
+    "seed": 42,
+    "prompt": "verb",
+    "src": "runs/distill_s11_replicate/topup.jsonl",
+    "extra_modules": "seat reserver,invoice numberer,pet registry,ferry timetable,glossary builder,snow alert notifier,trivia scorer,commute planner",
+    "extra_files": "svc/kiosk.py,lib/tides/table.py,app/odometer.kt,cmd/badge/print.go,crates/hops/brew.rs,tests/test_kiosk.py,jobs/tide_sync.py,ui/badge_form.vue,src/thermo.c,tools/hops.rb,svc/ferries.py,lib/trivia/score.py,app/pets.swift,cmd/glossary/main.go,crates/snow/alert.rs,tests/test_ferries.py,jobs/commute_digest.py,ui/seat_map.vue",
+    "also_held": "runs/distill_s11_replicate/test_boundary_heldout3.frozen.jsonl"
+  },
+  "n_sources": 20,
+  "n_kept": 119,
+  "reject_reasons": {
+    "copy": 1
+  },
+  "kept_by_kind": {
+    "routine_file": 119
+  },
+  "teacher_generated_tokens": 1629,
+  "teacher_gpu_seconds": 117.8
+}

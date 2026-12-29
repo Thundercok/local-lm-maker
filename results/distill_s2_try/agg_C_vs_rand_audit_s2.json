@@ -1,0 +1,124 @@
+{
+  "arms": {
+    "C": [
+      "runs/distill_s1_qwen3_8b/C_teacher",
+      "runs/distill_s1_qwen3_8b/C_teacher_s43",
+      "runs/distill_s1_qwen3_8b/C_teacher_s44"
+    ],
+    "rand": [
+      "runs/distill_s2_try/D_rand_s42",
+      "runs/distill_s2_try/D_rand_s43",
+      "runs/distill_s2_try/D_rand_s44"
+    ]
+  },
+  "subsets": {
+    "test_id": {
+      "n": 300,
+      "C": {
+        "seed_acc": [
+          92.67,
+          90.33,
+          91.67
+        ],
+        "mean": 91.56,
+        "sd": 1.17
+      },
+      "rand": {
+        "seed_acc": [
+          92.0,
+          92.67,
+          92.67
+        ],
+        "mean": 92.44,
+        "sd": 0.38
+      },
+      "diff_rand_minus_C": 0.89,
+      "ci95": [
+        -0.89,
+        2.67
+      ],
+      "p_boot_two_sided": 0.3284
+    },
+    "test_ood": {
+      "n": 300,
+      "C": {
+        "seed_acc": [
+          45.33,
+          45.33,
+          31.33
+        ],
+        "mean": 40.67,
+        "sd": 8.08
+      },
+      "rand": {
+        "seed_acc": [
+          45.67,
+          41.33,
+          44.33
+        ],
+        "mean": 43.78,
+        "sd": 2.22
+      },
+      "diff_rand_minus_C": 3.11,
+      "ci95": [
+        -0.44,
+        6.67
+      ],
+      "p_boot_two_sided": 0.0782
+    },
+    "test_ood_strict": {
+      "n": 69,
+      "C": {
+        "seed_acc": [
+          59.42,
+          52.17,
+          49.28
+        ],
+        "mean": 53.62,
+        "sd": 5.23
+      },
+      "rand": {
+        "seed_acc": [
+          52.17,
+          56.52,
+          47.83
+        ],
+        "mean": 52.17,
+        "sd": 4.35
+      },
+      "diff_rand_minus_C": -1.45,
+      "ci95": [
+        -9.18,
+        6.28
+      ],
+      "p_boot_two_sided": 0.7056
+    },
+    "test_ood_covered": {
+      "n": 231,
+      "C": {
+        "seed_acc": [
+          41.13,
+          43.29,
+          25.97
+        ],
+        "mean": 36.8,
+        "sd": 9.43
+      },
+      "rand": {
+        "seed_acc": [
+          43.72,
+          36.8,
+          43.29
+        ],
+        "mean": 41.27,
+        "sd": 3.88
+      },
+      "diff_rand_minus_C": 4.47,
+      "ci95": [
+        0.43,
+        8.51
+      ],
+      "p_boot_two_sided": 0.0278
+    }
+  }
+}

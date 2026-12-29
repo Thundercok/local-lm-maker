@@ -1,0 +1,34 @@
+{
+  "args": {
+    "out": "runs/distill_s11_replicate/para_users_s42/hand_para.jsonl",
+    "teacher": "mlx-community/Qwen3-8B-4bit",
+    "k": 6,
+    "batch": 8,
+    "temp": 0.8,
+    "max_tokens": 200,
+    "seed": 42,
+    "prompt": "users",
+    "src": null,
+    "extra_modules": "",
+    "extra_files": "",
+    "also_held": ""
+  },
+  "n_sources": 90,
+  "n_kept": 521,
+  "reject_reasons": {
+    "lost_module": 4,
+    "non_ascii": 9,
+    "lost_path": 5,
+    "test_duplicate": 1
+  },
+  "kept_by_kind": {
+    "routine_module": 174,
+    "routine_file": 34,
+    "complex": 67,
+    "cheap": 68,
+    "missing": 90,
+    "ambiguous": 88
+  },
+  "teacher_generated_tokens": 6658,
+  "teacher_gpu_seconds": 470.0
+}

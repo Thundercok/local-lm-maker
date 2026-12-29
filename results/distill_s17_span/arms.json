@@ -1,0 +1,341 @@
+{
+  "student": {
+    "family": "span_bilstm",
+    "hid": 256,
+    "word_drop": 0.25
+  },
+  "seed": 42,
+  "git": "20973342",
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "arms": {
+    "a0_base": {
+      "train_rows": 2400,
+      "test": {
+        "n": 400,
+        "exact": 20.0,
+        "valid_json": 100.0,
+        "valid_schema": 77.0,
+        "tool_acc": 32.75,
+        "arg_exact": 17.22,
+        "per_slot": 25.94,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 98.33,
+        "valid_json": 100.0,
+        "valid_schema": 100.0,
+        "tool_acc": 100.0,
+        "arg_exact": 97.93,
+        "per_slot": 98.82,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "params": 2529994,
+      "info": {
+        "family": "span_bilstm",
+        "seed": 42,
+        "hid": 256,
+        "layers": 2,
+        "wdim": 64,
+        "cdim": 32,
+        "chid": 48,
+        "drop": 0.3,
+        "word_drop": 0.25,
+        "lr": 0.002,
+        "epochs": 40,
+        "batch": 32,
+        "patience": 6,
+        "params": 2529994,
+        "best_epoch": 9,
+        "val_curve": [
+          27.67,
+          81.67,
+          97.67,
+          95.67,
+          95.67,
+          96.0,
+          97.0,
+          98.0,
+          98.33,
+          97.67,
+          98.0,
+          96.67,
+          96.0,
+          94.33,
+          95.33
+        ],
+        "train_rows_aligned": 2400,
+        "fit_s": 104.7
+      },
+      "latency_ms_cpu_median": 2.454,
+      "vs_prev": null,
+      "vs_s16_linear_same_arm": {
+        "fixed": 39,
+        "broken": 89,
+        "p": 1.2e-05
+      },
+      "vs_teacher": {
+        "fixed": 20,
+        "broken": 289,
+        "p": 2.8e-62
+      }
+    },
+    "a1_teacher": {
+      "train_rows": 3740,
+      "test": {
+        "n": 400,
+        "exact": 59.75,
+        "valid_json": 100.0,
+        "valid_schema": 88.75,
+        "tool_acc": 73.5,
+        "arg_exact": 58.61,
+        "per_slot": 65.74,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 97.33,
+        "valid_json": 100.0,
+        "valid_schema": 100.0,
+        "tool_acc": 99.33,
+        "arg_exact": 97.1,
+        "per_slot": 98.35,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "params": 2575178,
+      "info": {
+        "family": "span_bilstm",
+        "seed": 42,
+        "hid": 256,
+        "layers": 2,
+        "wdim": 64,
+        "cdim": 32,
+        "chid": 48,
+        "drop": 0.3,
+        "word_drop": 0.25,
+        "lr": 0.002,
+        "epochs": 40,
+        "batch": 32,
+        "patience": 6,
+        "params": 2575178,
+        "best_epoch": 17,
+        "val_curve": [
+          51.33,
+          87.67,
+          86.33,
+          92.67,
+          91.33,
+          94.67,
+          93.0,
+          94.67,
+          93.33,
+          93.0,
+          94.67,
+          96.33,
+          94.67,
+          94.0,
+          96.0,
+          96.33,
+          97.33,
+          97.33,
+          94.0,
+          95.0,
+          92.67,
+          94.33,
+          93.0
+        ],
+        "train_rows_aligned": 3740,
+        "fit_s": 267.5
+      },
+      "latency_ms_cpu_median": 2.849,
+      "vs_prev": {
+        "fixed": 174,
+        "broken": 15,
+        "p": 1.7e-35
+      },
+      "vs_s16_linear_same_arm": {
+        "fixed": 153,
+        "broken": 14,
+        "p": 1e-30
+      },
+      "vs_teacher": {
+        "fixed": 33,
+        "broken": 143,
+        "p": 1.6e-17
+      }
+    },
+    "a2_boundary": {
+      "train_rows": 3770,
+      "test": {
+        "n": 400,
+        "exact": 59.25,
+        "valid_json": 100.0,
+        "valid_schema": 93.5,
+        "tool_acc": 65.5,
+        "arg_exact": 59.27,
+        "per_slot": 65.15,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 97.0,
+        "valid_json": 100.0,
+        "valid_schema": 100.0,
+        "tool_acc": 99.0,
+        "arg_exact": 96.27,
+        "per_slot": 97.87,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "params": 2577418,
+      "info": {
+        "family": "span_bilstm",
+        "seed": 42,
+        "hid": 256,
+        "layers": 2,
+        "wdim": 64,
+        "cdim": 32,
+        "chid": 48,
+        "drop": 0.3,
+        "word_drop": 0.25,
+        "lr": 0.002,
+        "epochs": 40,
+        "batch": 32,
+        "patience": 6,
+        "params": 2577418,
+        "best_epoch": 18,
+        "val_curve": [
+          50.33,
+          80.0,
+          88.0,
+          93.0,
+          90.67,
+          92.33,
+          92.67,
+          91.67,
+          94.33,
+          93.67,
+          94.67,
+          92.67,
+          95.33,
+          91.0,
+          90.67,
+          95.33,
+          95.33,
+          97.0,
+          93.33,
+          93.67,
+          94.33,
+          94.33,
+          94.33,
+          91.67
+        ],
+        "train_rows_aligned": 3770,
+        "fit_s": 211.1
+      },
+      "latency_ms_cpu_median": 2.541,
+      "vs_prev": {
+        "fixed": 38,
+        "broken": 40,
+        "p": 0.91
+      },
+      "vs_s16_linear_same_arm": {
+        "fixed": 158,
+        "broken": 23,
+        "p": 5.8e-26
+      },
+      "vs_teacher": {
+        "fixed": 29,
+        "broken": 141,
+        "p": 7.2e-19
+      }
+    },
+    "a3_rewrites": {
+      "train_rows": 3921,
+      "test": {
+        "n": 400,
+        "exact": 49.5,
+        "valid_json": 100.0,
+        "valid_schema": 87.75,
+        "tool_acc": 65.25,
+        "arg_exact": 49.01,
+        "per_slot": 64.16,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 98.0,
+        "valid_json": 100.0,
+        "valid_schema": 100.0,
+        "tool_acc": 99.33,
+        "arg_exact": 97.93,
+        "per_slot": 98.82,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "params": 2579850,
+      "info": {
+        "family": "span_bilstm",
+        "seed": 42,
+        "hid": 256,
+        "layers": 2,
+        "wdim": 64,
+        "cdim": 32,
+        "chid": 48,
+        "drop": 0.3,
+        "word_drop": 0.25,
+        "lr": 0.002,
+        "epochs": 40,
+        "batch": 32,
+        "patience": 6,
+        "params": 2579850,
+        "best_epoch": 3,
+        "val_curve": [
+          66.0,
+          83.0,
+          98.0,
+          92.33,
+          89.67,
+          94.67,
+          92.67,
+          85.33,
+          89.0
+        ],
+        "train_rows_aligned": 3921,
+        "fit_s": 69.4
+      },
+      "latency_ms_cpu_median": 2.443,
+      "vs_prev": {
+        "fixed": 32,
+        "broken": 71,
+        "p": 0.00015
+      },
+      "vs_s16_linear_same_arm": {
+        "fixed": 123,
+        "broken": 21,
+        "p": 9.6e-19
+      },
+      "vs_teacher": {
+        "fixed": 29,
+        "broken": 180,
+        "p": 8.2e-28
+      }
+    }
+  },
+  "a3_vs_a0": {
+    "fixed": 149,
+    "broken": 31,
+    "p": 1.1e-19
+  },
+  "a0_vs_s16_a0": {
+    "fixed": 39,
+    "broken": 89,
+    "p": 1.2e-05
+  }
+}

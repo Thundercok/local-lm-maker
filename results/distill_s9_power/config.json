@@ -1,0 +1,11 @@
+{
+ "stage": 9,
+ "question": "is the hand90 gain on held-out real? (power)",
+ "student": "LinearStudent, wd picked on val from (1e-5, 1e-4, 1e-3)",
+ "base_train": ["tool_lm/data/splits_v2/train.jsonl", "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl", "runs/distill_s5_spec/pools_v2.jsonl"],
+ "arms": {"a0": "base", "hand90": "base + tool_lm/distill/boundary_set.py (stage 7)"},
+ "heldout2": {"file": "test_boundary_heldout2.frozen.jsonl", "builder": "tool_lm/distill/heldout2.py", "sha256": "fdc1625775236c6356144163bb618874e71744a5d7fc55952790926bbeae190e", "frozen_at_utc": "2026-12-25T15:13:11Z (before scoring)"},
+ "primary": "exact two-sided McNemar hand90 vs a0 on all 200 held-out-v2 items, alpha 0.05",
+ "secondary": ["boundary part", "regression part", "per kind", "pooled held-out v1 + v2 (320)"],
+ "command": ".venv/bin/python -m tool_lm.distill.stage9"
+}

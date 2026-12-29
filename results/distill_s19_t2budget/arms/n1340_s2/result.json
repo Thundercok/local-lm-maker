@@ -1,0 +1,63 @@
+{
+  "n": 1340,
+  "seed": 2,
+  "train_rows": 3740,
+  "test": {
+    "n": 400,
+    "exact": 49.75,
+    "valid_json": 100.0,
+    "valid_schema": 92.75,
+    "tool_acc": 58.75,
+    "arg_exact": 47.02,
+    "per_slot": 51.29,
+    "n_calls": 302,
+    "n_slots": 505
+  },
+  "val_hard": {
+    "n": 300,
+    "exact": 44.33,
+    "valid_json": 100.0,
+    "valid_schema": 83.0,
+    "tool_acc": 63.33,
+    "arg_exact": 39.17,
+    "per_slot": 53.37,
+    "n_calls": 217,
+    "n_slots": 371
+  },
+  "info": {
+    "family": "span_bilstm",
+    "seed": 2,
+    "hid": 256,
+    "layers": 2,
+    "wdim": 64,
+    "cdim": 32,
+    "chid": 48,
+    "drop": 0.3,
+    "word_drop": 0.25,
+    "lr": 0.002,
+    "epochs": 40,
+    "batch": 32,
+    "patience": 6,
+    "params": 2575306,
+    "best_epoch": 7,
+    "val_curve": [
+      12.33,
+      29.33,
+      33.67,
+      38.0,
+      38.33,
+      42.0,
+      44.33,
+      44.0,
+      42.0,
+      40.67,
+      42.67,
+      43.33,
+      41.67
+    ],
+    "train_rows_aligned": 3740,
+    "fit_s": 94.9
+  },
+  "student_train_s": 94.9,
+  "device": "cpu"
+}

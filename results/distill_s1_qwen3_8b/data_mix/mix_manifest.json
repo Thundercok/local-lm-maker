@@ -1,0 +1,7 @@
+{
+  "base": "tool_lm/data/splits_v2",
+  "teacher_file": "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl",
+  "n_orig": 2400,
+  "n_teacher": 4722,
+  "seed": 42
+}

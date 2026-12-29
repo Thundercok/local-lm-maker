@@ -1,0 +1,81 @@
+{
+ "stage": 11,
+ "question": "is stage-10 amplification robust across teacher seeds and prompt wording; how many human labels does the recipe need?",
+ "written_before_scoring": true,
+ "teacher": {
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "script": "tool_lm/distill/stage10_para.py",
+  "k": 6,
+  "temp": 0.8,
+  "top_p": 0.95,
+  "batch": 8,
+  "max_tokens": 200,
+  "runs": {
+   "verb_s42": "stage 10 (runs/distill_s10_amplify/hand_para.jsonl)",
+   "verb_s7": "para_verb_s7",
+   "verb_s13": "para_verb_s13",
+   "users_s42": "para_users_s42, prompt suffix ' Imagine 6 different developers typing it: change the main verb and the sentence shape every time.'"
+  }
+ },
+ "student": "LinearStudent, wd picked on val from (1e-5, 1e-4, 1e-3)",
+ "base_train": [
+  "tool_lm/data/splits_v2/train.jsonl",
+  "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl",
+  "runs/distill_s5_spec/pools_v2.jsonl"
+ ],
+ "replicate": {
+  "arms": "hand90; hand90 + each of 4 rewrite sets; exploratory hand90 + all 4 pooled",
+  "paired_against": "hand90 (no rewrites)",
+  "test": "exact two-sided McNemar",
+  "sets": [
+   "held-out v2 (200)",
+   "stage-10 strict subset (131)",
+   "union-strict (no rewrite of any run starts with that verb)",
+   "boundary/regression parts",
+   "held-out v1 (120)"
+  ]
+ },
+ "budget": {
+  "ks": [
+   15,
+   30,
+   45,
+   60,
+   90
+  ],
+  "draws": [
+   0,
+   1,
+   2
+  ],
+  "sampling": "stratified by kind, nested prefixes of one proportional order per draw (seed = draw); k=90 is the whole set, one draw",
+  "plain": "base + k human items",
+  "amp": "base + k human items + stage-10 seed-42 rewrites of those items (no new teacher calls)",
+  "question": "smallest k whose amplified arm matches plain hand90 on held-out v2; each draw McNemar vs plain hand90"
+ },
+ "test_status": "held-out v2 (sha256 fdc16257...) was already scored in stages 9 and 10; here it is a fixed paired yardstick, not a fresh test",
+ "heldout2_sha256": "fdc1625775236c6356144163bb618874e71744a5d7fc55952790926bbeae190e",
+ "heldout1_sha256": "0d0c4f73a8cb83e891686964988fe0e3c45e9a6e6cf1b6d49d4f0c7806608a89",
+ "command": [
+  "python -m tool_lm.distill.stage10_para --out runs/distill_s11_replicate/para_verb_s7/hand_para.jsonl --prompt verb --seed 7",
+  "python -m tool_lm.distill.stage10_para --out runs/distill_s11_replicate/para_verb_s13/hand_para.jsonl --prompt verb --seed 13",
+  "python -m tool_lm.distill.stage10_para --out runs/distill_s11_replicate/para_users_s42/hand_para.jsonl --prompt users --seed 42",
+  "python -m tool_lm.distill.stage11 replicate",
+  "python -m tool_lm.distill.stage11 budget"
+ ],
+ "final": {
+  "written_before_v3_scoring": true,
+  "heldout3_sha256": "fa7ef30e2b726d5412ce1f310c393b5329ff9682b6f8288f5621fcda21ba86f2",
+  "heldout3_frozen_at": "2026-12-25T19:12:17Z (before top-up amplification and before any v3 scoring)",
+  "topup": "20 rule-labelled routine-on-named-file items (topup.jsonl) + 119 teacher rewrites (topup_para/, verb prompt, seed 42, 118 GPU s)",
+  "rewrites_choice": "pooled4 (all 4 rewrite runs), chosen on held-out v2 replicate results (85.5 vs 81.0-83.0 single), accepting -2 regression items",
+  "arms": {
+   "a0": "base",
+   "hand90": "base + 90",
+   "hand90_para": "base + 90 + seed-42 rewrites",
+   "final": "base + 90 + 20 top-up + pooled4 rewrites + top-up rewrites"
+  },
+  "primary": "exact McNemar final vs hand90 on all 80 v3 items; each arm scored once on v3",
+  "command": "python -m tool_lm.distill.stage11 final --rewrites pooled4"
+ }
+}

@@ -1,0 +1,559 @@
+{
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "val_hard_sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c",
+  "config": {
+    "hid": 256,
+    "word_drop": 0.25,
+    "epochs": 40,
+    "patience": 6
+  },
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "arms": {
+    "a0_base": {
+      "train_rows": 2400,
+      "exact": {
+        "mean": 25.0,
+        "sd": 1.41,
+        "min": 24.0,
+        "max": 27.0,
+        "per_seed": [
+          24.0,
+          27.0,
+          24.0
+        ]
+      },
+      "tool_acc": {
+        "mean": 41.5,
+        "sd": 3.43,
+        "min": 36.75,
+        "max": 44.75,
+        "per_seed": [
+          36.75,
+          43.0,
+          44.75
+        ]
+      },
+      "arg_exact": {
+        "mean": 20.53,
+        "sd": 1.64,
+        "min": 19.21,
+        "max": 22.85,
+        "per_seed": [
+          19.21,
+          22.85,
+          19.54
+        ]
+      },
+      "per_slot": {
+        "mean": 32.15,
+        "sd": 3.48,
+        "min": 27.33,
+        "max": 35.45,
+        "per_seed": [
+          27.33,
+          35.45,
+          33.66
+        ]
+      },
+      "valid_json": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "valid_schema": {
+        "mean": 74.25,
+        "sd": 9.55,
+        "min": 64.0,
+        "max": 87.0,
+        "per_seed": [
+          64.0,
+          87.0,
+          71.75
+        ]
+      },
+      "val_hard_exact": [
+        30.33,
+        32.67,
+        25.0
+      ],
+      "val_exact": [
+        95.67,
+        96.67,
+        96.0
+      ],
+      "best_epoch": [
+        4,
+        6,
+        3
+      ],
+      "vs_s16_linear": [
+        {
+          "fixed": 45,
+          "broken": 79,
+          "p": 0.0029
+        },
+        {
+          "fixed": 50,
+          "broken": 72,
+          "p": 0.057
+        },
+        {
+          "fixed": 41,
+          "broken": 75,
+          "p": 0.002
+        }
+      ],
+      "vs_s17_seed42": {
+        "fixed": 30,
+        "broken": 14,
+        "p": 0.023
+      }
+    },
+    "a1_teacher": {
+      "train_rows": 3740,
+      "exact": {
+        "mean": 58.42,
+        "sd": 7.57,
+        "min": 47.75,
+        "max": 64.5,
+        "per_seed": [
+          47.75,
+          63.0,
+          64.5
+        ]
+      },
+      "tool_acc": {
+        "mean": 66.25,
+        "sd": 5.83,
+        "min": 58.25,
+        "max": 72.0,
+        "per_seed": [
+          58.25,
+          68.5,
+          72.0
+        ]
+      },
+      "arg_exact": {
+        "mean": 57.39,
+        "sd": 8.17,
+        "min": 46.36,
+        "max": 65.89,
+        "per_seed": [
+          46.36,
+          65.89,
+          59.93
+        ]
+      },
+      "per_slot": {
+        "mean": 59.6,
+        "sd": 7.25,
+        "min": 49.9,
+        "max": 67.33,
+        "per_seed": [
+          49.9,
+          67.33,
+          61.58
+        ]
+      },
+      "valid_json": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "valid_schema": {
+        "mean": 93.42,
+        "sd": 1.5,
+        "min": 92.0,
+        "max": 95.5,
+        "per_seed": [
+          92.0,
+          95.5,
+          92.75
+        ]
+      },
+      "val_hard_exact": [
+        39.33,
+        43.67,
+        48.0
+      ],
+      "val_exact": [
+        94.67,
+        95.67,
+        92.33
+      ],
+      "best_epoch": [
+        8,
+        14,
+        21
+      ],
+      "vs_prev": {
+        "per_seed": [
+          {
+            "fixed": 122,
+            "broken": 27,
+            "p": 1.3e-15
+          },
+          {
+            "fixed": 165,
+            "broken": 21,
+            "p": 6.5e-29
+          },
+          {
+            "fixed": 176,
+            "broken": 14,
+            "p": 7.8e-37
+          }
+        ],
+        "pooled": {
+          "fixed": 463,
+          "broken": 62,
+          "p": 7e-77
+        }
+      },
+      "vs_s16_linear": [
+        {
+          "fixed": 113,
+          "broken": 22,
+          "p": 6.1e-16
+        },
+        {
+          "fixed": 165,
+          "broken": 13,
+          "p": 1e-34
+        },
+        {
+          "fixed": 171,
+          "broken": 13,
+          "p": 2.5e-36
+        }
+      ],
+      "vs_s17_seed42": {
+        "fixed": 23,
+        "broken": 71,
+        "p": 7.3e-07
+      }
+    },
+    "a2_boundary": {
+      "train_rows": 3770,
+      "exact": {
+        "mean": 53.0,
+        "sd": 3.61,
+        "min": 49.0,
+        "max": 57.75,
+        "per_seed": [
+          52.25,
+          49.0,
+          57.75
+        ]
+      },
+      "tool_acc": {
+        "mean": 62.58,
+        "sd": 4.71,
+        "min": 59.25,
+        "max": 69.25,
+        "per_seed": [
+          59.25,
+          59.25,
+          69.25
+        ]
+      },
+      "arg_exact": {
+        "mean": 54.41,
+        "sd": 3.69,
+        "min": 51.32,
+        "max": 59.6,
+        "per_seed": [
+          52.32,
+          51.32,
+          59.6
+        ]
+      },
+      "per_slot": {
+        "mean": 61.32,
+        "sd": 5.31,
+        "min": 55.84,
+        "max": 68.51,
+        "per_seed": [
+          59.6,
+          55.84,
+          68.51
+        ]
+      },
+      "valid_json": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "valid_schema": {
+        "mean": 91.08,
+        "sd": 2.35,
+        "min": 88.25,
+        "max": 94.0,
+        "per_seed": [
+          94.0,
+          91.0,
+          88.25
+        ]
+      },
+      "val_hard_exact": [
+        44.33,
+        39.67,
+        41.67
+      ],
+      "val_exact": [
+        94.67,
+        95.67,
+        95.67
+      ],
+      "best_epoch": [
+        11,
+        4,
+        6
+      ],
+      "vs_prev": {
+        "per_seed": [
+          {
+            "fixed": 56,
+            "broken": 38,
+            "p": 0.079
+          },
+          {
+            "fixed": 24,
+            "broken": 80,
+            "p": 3.2e-08
+          },
+          {
+            "fixed": 51,
+            "broken": 78,
+            "p": 0.022
+          }
+        ],
+        "pooled": {
+          "fixed": 131,
+          "broken": 196,
+          "p": 0.00039
+        }
+      },
+      "vs_s16_linear": [
+        {
+          "fixed": 129,
+          "broken": 22,
+          "p": 1.3e-19
+        },
+        {
+          "fixed": 115,
+          "broken": 21,
+          "p": 6.8e-17
+        },
+        {
+          "fixed": 143,
+          "broken": 14,
+          "p": 4.2e-28
+        }
+      ],
+      "vs_s17_seed42": {
+        "fixed": 16,
+        "broken": 44,
+        "p": 0.00039
+      }
+    },
+    "a3_rewrites": {
+      "train_rows": 3921,
+      "exact": {
+        "mean": 56.67,
+        "sd": 3.68,
+        "min": 52.25,
+        "max": 61.25,
+        "per_seed": [
+          61.25,
+          52.25,
+          56.5
+        ]
+      },
+      "tool_acc": {
+        "mean": 67.0,
+        "sd": 3.37,
+        "min": 62.25,
+        "max": 69.75,
+        "per_seed": [
+          69.0,
+          62.25,
+          69.75
+        ]
+      },
+      "arg_exact": {
+        "mean": 55.41,
+        "sd": 3.31,
+        "min": 50.99,
+        "max": 58.94,
+        "per_seed": [
+          58.94,
+          50.99,
+          56.29
+        ]
+      },
+      "per_slot": {
+        "mean": 61.06,
+        "sd": 4.86,
+        "min": 54.26,
+        "max": 65.35,
+        "per_seed": [
+          65.35,
+          54.26,
+          63.56
+        ]
+      },
+      "valid_json": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "min": 100.0,
+        "max": 100.0,
+        "per_seed": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "valid_schema": {
+        "mean": 90.5,
+        "sd": 0.41,
+        "min": 90.0,
+        "max": 91.0,
+        "per_seed": [
+          91.0,
+          90.0,
+          90.5
+        ]
+      },
+      "val_hard_exact": [
+        43.67,
+        42.0,
+        39.67
+      ],
+      "val_exact": [
+        95.0,
+        93.33,
+        97.0
+      ],
+      "best_epoch": [
+        10,
+        8,
+        15
+      ],
+      "vs_prev": {
+        "per_seed": [
+          {
+            "fixed": 61,
+            "broken": 25,
+            "p": 0.00013
+          },
+          {
+            "fixed": 52,
+            "broken": 39,
+            "p": 0.21
+          },
+          {
+            "fixed": 47,
+            "broken": 52,
+            "p": 0.69
+          }
+        ],
+        "pooled": {
+          "fixed": 160,
+          "broken": 116,
+          "p": 0.0095
+        }
+      },
+      "vs_s16_linear": [
+        {
+          "fixed": 162,
+          "broken": 13,
+          "p": 6.7e-34
+        },
+        {
+          "fixed": 120,
+          "broken": 7,
+          "p": 1.1e-27
+        },
+        {
+          "fixed": 138,
+          "broken": 8,
+          "p": 1e-31
+        }
+      ],
+      "vs_s17_seed42": {
+        "fixed": 72,
+        "broken": 25,
+        "p": 1.9e-06
+      }
+    }
+  },
+  "a3_vs_a0": {
+    "per_seed": [
+      {
+        "fixed": 159,
+        "broken": 10,
+        "p": 1.1e-35
+      },
+      {
+        "fixed": 129,
+        "broken": 28,
+        "p": 1.1e-16
+      },
+      {
+        "fixed": 148,
+        "broken": 18,
+        "p": 1.3e-26
+      }
+    ],
+    "pooled": {
+      "fixed": 436,
+      "broken": 56,
+      "p": 5.5e-74
+    }
+  },
+  "correlation": {
+    "n_points": 12,
+    "val_hard_vs_test_pearson": 0.94,
+    "val_hard_vs_test_spearman": 0.873,
+    "val_vs_test_pearson": -0.431,
+    "val_vs_test_spearman": -0.376,
+    "arm_means_val_hard_vs_test_pearson": 0.995,
+    "arm_means_val_vs_test_pearson": -0.855,
+    "arm_rank_test": [
+      "a1_teacher",
+      "a3_rewrites",
+      "a2_boundary",
+      "a0_base"
+    ],
+    "arm_rank_val_hard": [
+      "a1_teacher",
+      "a2_boundary",
+      "a3_rewrites",
+      "a0_base"
+    ]
+  },
+  "note_latency": "same architecture as stage 17: 2.4-2.9 ms/request on CPU"
+}

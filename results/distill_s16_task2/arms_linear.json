@@ -1,0 +1,169 @@
+{
+  "student": "linear",
+  "seed": 42,
+  "git": "20973342",
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "arms": {
+    "a0_base": {
+      "train_rows": 2400,
+      "test": {
+        "n": 400,
+        "exact": 32.5,
+        "valid_json": 100.0,
+        "valid_schema": 61.75,
+        "tool_acc": 51.5,
+        "arg_exact": 34.11,
+        "per_slot": 50.1,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 77.67,
+        "valid_json": 100.0,
+        "valid_schema": 80.67,
+        "tool_acc": 97.67,
+        "arg_exact": 72.2,
+        "per_slot": 82.74,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "student_fit_cpu_s": 8.8,
+      "teacher_gpu_min_added": 0.0,
+      "teacher_gpu_min_cumulative": 0.0,
+      "info": {
+        "family": "linear",
+        "clf_wd": 1e-05,
+        "tag_wd": 1e-05,
+        "tag_rows": 2400,
+        "params": 387381
+      },
+      "vs_prev": null
+    },
+    "a1_teacher": {
+      "train_rows": 3740,
+      "test": {
+        "n": 400,
+        "exact": 25.0,
+        "valid_json": 100.0,
+        "valid_schema": 72.75,
+        "tool_acc": 50.5,
+        "arg_exact": 19.21,
+        "per_slot": 34.46,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 68.0,
+        "valid_json": 100.0,
+        "valid_schema": 71.33,
+        "tool_acc": 97.33,
+        "arg_exact": 61.0,
+        "per_slot": 75.89,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "student_fit_cpu_s": 27.6,
+      "teacher_gpu_min_added": 57.8,
+      "teacher_gpu_min_cumulative": 57.8,
+      "info": {
+        "family": "linear",
+        "clf_wd": 0.0001,
+        "tag_wd": 1e-05,
+        "tag_rows": 3740,
+        "params": 1019768
+      },
+      "vs_prev": {
+        "fixed": 23,
+        "broken": 53,
+        "p": 0.00076
+      }
+    },
+    "a2_boundary": {
+      "train_rows": 3770,
+      "test": {
+        "n": 400,
+        "exact": 25.5,
+        "valid_json": 100.0,
+        "valid_schema": 73.5,
+        "tool_acc": 51.5,
+        "arg_exact": 18.21,
+        "per_slot": 33.86,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 68.33,
+        "valid_json": 100.0,
+        "valid_schema": 72.33,
+        "tool_acc": 97.33,
+        "arg_exact": 60.58,
+        "per_slot": 75.41,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "student_fit_cpu_s": 22.8,
+      "teacher_gpu_min_added": 0.0,
+      "teacher_gpu_min_cumulative": 57.8,
+      "info": {
+        "family": "linear",
+        "clf_wd": 1e-05,
+        "tag_wd": 1e-05,
+        "tag_rows": 3770,
+        "params": 1037590
+      },
+      "vs_prev": {
+        "fixed": 7,
+        "broken": 5,
+        "p": 0.77
+      }
+    },
+    "a3_rewrites": {
+      "train_rows": 3921,
+      "test": {
+        "n": 400,
+        "exact": 24.0,
+        "valid_json": 100.0,
+        "valid_schema": 74.75,
+        "tool_acc": 48.75,
+        "arg_exact": 18.87,
+        "per_slot": 32.28,
+        "n_calls": 302,
+        "n_slots": 505
+      },
+      "val": {
+        "n": 300,
+        "exact": 66.67,
+        "valid_json": 100.0,
+        "valid_schema": 70.33,
+        "tool_acc": 98.33,
+        "arg_exact": 58.92,
+        "per_slot": 73.76,
+        "n_calls": 241,
+        "n_slots": 423
+      },
+      "student_fit_cpu_s": 16.6,
+      "teacher_gpu_min_added": 2.2,
+      "teacher_gpu_min_cumulative": 60.1,
+      "info": {
+        "family": "linear",
+        "clf_wd": 0.0001,
+        "tag_wd": 1e-05,
+        "tag_rows": 3921,
+        "params": 1076543
+      },
+      "vs_prev": {
+        "fixed": 6,
+        "broken": 12,
+        "p": 0.24
+      }
+    }
+  },
+  "a3_vs_a0": {
+    "fixed": 24,
+    "broken": 58,
+    "p": 0.00022
+  }
+}

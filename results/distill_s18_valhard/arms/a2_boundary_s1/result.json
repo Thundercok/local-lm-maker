@@ -1,0 +1,70 @@
+{
+  "arm": "a2_boundary",
+  "seed": 1,
+  "train_rows": 3770,
+  "test": {
+    "n": 400,
+    "exact": 49.0,
+    "valid_json": 100.0,
+    "valid_schema": 91.0,
+    "tool_acc": 59.25,
+    "arg_exact": 51.32,
+    "per_slot": 55.84,
+    "n_calls": 302,
+    "n_slots": 505
+  },
+  "val_hard": {
+    "n": 300,
+    "exact": 39.67,
+    "valid_json": 100.0,
+    "valid_schema": 84.67,
+    "tool_acc": 58.33,
+    "arg_exact": 41.47,
+    "per_slot": 50.94,
+    "n_calls": 217,
+    "n_slots": 371
+  },
+  "val": {
+    "n": 300,
+    "exact": 95.67,
+    "valid_json": 100.0,
+    "valid_schema": 100.0,
+    "tool_acc": 99.67,
+    "arg_exact": 94.61,
+    "per_slot": 96.93,
+    "n_calls": 241,
+    "n_slots": 423
+  },
+  "info": {
+    "family": "span_bilstm",
+    "seed": 1,
+    "hid": 256,
+    "layers": 2,
+    "wdim": 64,
+    "cdim": 32,
+    "chid": 48,
+    "drop": 0.3,
+    "word_drop": 0.25,
+    "lr": 0.002,
+    "epochs": 40,
+    "batch": 32,
+    "patience": 6,
+    "params": 2577418,
+    "best_epoch": 4,
+    "val_curve": [
+      14.0,
+      24.33,
+      32.33,
+      39.67,
+      35.0,
+      38.33,
+      36.33,
+      33.67,
+      31.0,
+      38.67
+    ],
+    "train_rows_aligned": 3770,
+    "fit_s": 70.0
+  },
+  "wall_s": 70.5
+}

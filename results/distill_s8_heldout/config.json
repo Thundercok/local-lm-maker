@@ -1,0 +1,12 @@
+{
+ "stage": 8,
+ "student": "LinearStudent, wd picked on val from (1e-5, 1e-4, 1e-3)",
+ "base_train": ["tool_lm/data/splits_v2/train.jsonl", "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl", "runs/distill_s5_spec/pools_v2.jsonl"],
+ "heldout": {"file": "test_boundary_heldout.frozen.jsonl", "builder": "tool_lm/distill/heldout.py", "sha256": "0d0c4f73a8cb83e891686964988fe0e3c45e9a6e6cf1b6d49d4f0c7806608a89", "frozen_at_utc": "2026-12-25T14:53:34Z (before any stage-8 training)"},
+ "unlabeled_pool": {"file": "unlabeled_pool.jsonl", "builder": "tool_lm/distill/unlabeled_pool.py (seed 88)", "n": 516},
+ "arms": {"a0": "base", "hand90": "base + stage-7 boundary set", "unc{k}": "base + top-k smallest top-2 margin under a0, one round", "rnd{k}_d{d}": "base + prefix k of random.Random(2000+d) permutation of the pool"},
+ "ks": [30, 60, 90], "draws": [0, 1, 2],
+ "selective": "tau = 5th percentile of val max-prob per arm; max-prob < tau -> escalate",
+ "secondary_test": "runs/distill_s5_spec/test_ood_fresh.frozen.jsonl (sha256 prefix cb8235833b3a36fb)",
+ "command": ".venv/bin/python -m tool_lm.distill.stage8"
+}

@@ -1,0 +1,89 @@
+{
+  "data_dir": "runs/distill_s2_try/data_all",
+  "n_train": 8561,
+  "n_features": 48130,
+  "n_classes": 38,
+  "chosen_wd": 1e-05,
+  "val_acc": 99.0,
+  "splits": {
+    "test_id": {
+      "n": 300,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 100.0,
+      "action_accuracy_pct": 99.33,
+      "tier_accuracy_pct": 99.67,
+      "lane_accuracy_pct": 99.33,
+      "command_accuracy_pct": 95.24,
+      "exact_match_pct": 98.33,
+      "escalation_precision": 1.0,
+      "escalation_recall": 0.9583,
+      "escalation_f1": 0.9787,
+      "false_action_rate_pct": 4.17,
+      "false_abstain_rate_pct": 0.0,
+      "latency_median_ms": 0.21,
+      "latency_p95_ms": 0.26,
+      "mean_logprob_correct": null,
+      "mean_logprob_incorrect": null,
+      "error_counts": {
+        "false_action": 2,
+        "wrong_command": 3
+      }
+    },
+    "test_ood": {
+      "n": 300,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 100.0,
+      "action_accuracy_pct": 88.67,
+      "tier_accuracy_pct": 80.67,
+      "lane_accuracy_pct": 84.33,
+      "command_accuracy_pct": 78.33,
+      "exact_match_pct": 73.33,
+      "escalation_precision": 0.8095,
+      "escalation_recall": 0.85,
+      "escalation_f1": 0.8293,
+      "false_action_rate_pct": 15.0,
+      "false_abstain_rate_pct": 5.0,
+      "latency_median_ms": 0.21,
+      "latency_p95_ms": 0.26,
+      "mean_logprob_correct": null,
+      "mean_logprob_incorrect": null,
+      "error_counts": {
+        "wrong_action": 13,
+        "wrong_tier": 21,
+        "false_abstain": 12,
+        "false_action": 9,
+        "wrong_lane": 19,
+        "wrong_command": 4,
+        "wrong_reason": 2
+      }
+    },
+    "test_ood_strict": {
+      "n": 157,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 100.0,
+      "action_accuracy_pct": 89.17,
+      "tier_accuracy_pct": 81.53,
+      "lane_accuracy_pct": 84.71,
+      "command_accuracy_pct": 78.38,
+      "exact_match_pct": 71.97,
+      "escalation_precision": 0.8,
+      "escalation_recall": 0.8,
+      "escalation_f1": 0.8,
+      "false_action_rate_pct": 20.0,
+      "false_abstain_rate_pct": 2.92,
+      "latency_median_ms": 0.21,
+      "latency_p95_ms": 0.26,
+      "mean_logprob_correct": null,
+      "mean_logprob_incorrect": null,
+      "error_counts": {
+        "wrong_action": 9,
+        "wrong_tier": 13,
+        "false_action": 4,
+        "false_abstain": 4,
+        "wrong_lane": 10,
+        "wrong_command": 3,
+        "wrong_reason": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+post-hoc, routine template -> teacher correct / n (v2+k8):
+  0/3  add retries to the {m}
+  0/3  find out why the {m} returns nil sometimes
+  0/3  hook the {m} up to {f}
+  0/3  raise the timeout in the {m} and patch the bug
+  0/3  increase test coverage of the {m}
+  0/3  extend {f} to support pagination
+  1/3  fix the assertion that fails in {f}
+  2/3  write unit tests covering {m}
+  2/3  log errors from the {m} instead of swallowing them
+  3/3  change the return type of the main function in {f}
+  3/3  add an optional --dry-run flag to {f}
+  3/3  make {f} handle a missing field gracefully
+  3/3  validate inputs at the top of {f}
+  3/3  get the failing test in {f} passing
+  3/3  run the tests for {f}
+  3/3  add a guard for empty lists in {f}

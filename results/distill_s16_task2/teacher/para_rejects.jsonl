@@ -1,0 +1,336 @@
+{"source": "please set a timer for 3 minutes", "cand": "please set a 3-minute timer", "why": "lost_value"}
+{"source": "please set a timer for 3 minutes", "cand": "set a timer for three minutes", "why": "lost_value"}
+{"source": "please set a timer for 3 minutes", "cand": "would you mind setting a 3-minute timer?", "why": "lost_value"}
+{"source": "can you reminder: order printer ink on wednesday at 10:30am", "cand": "set a reminder for ordering printer ink on wednesday at 10:30am", "why": "lost_value"}
+{"source": "start a note named movie night in Finance please", "cand": "Begin a new note called \"movie night\" under Finance.", "why": "lost_value"}
+{"source": "start a note named movie night in Finance please", "cand": "Start a note with the title \"movie night\" inside Finance.", "why": "lost_value"}
+{"source": "how many feet is 12 meters", "cand": "Convert 12 meters to feet.", "why": "lost_value"}
+{"source": "how many feet is 12 meters", "cand": "Please convert 12 meters to feet.", "why": "lost_value"}
+{"source": "please set a timer", "cand": "can you set a timer", "why": "duplicate"}
+{"source": "put client_brief.md in Recipes", "cand": "Put the file client_brief.md into Recipes.", "why": "lost_value"}
+{"source": "remind me to defrost the chicken", "cand": "remind me to defrost the chicken", "why": "copy"}
+{"source": "can you how many pounds is 8.0 kg", "cand": "Please convert 8.0 kilograms to pounds.", "why": "lost_value"}
+{"source": "please look for thesis sources", "cand": "I need you to look for thesis sources.", "why": "lost_value"}
+{"source": "please open car_insurance.md", "cand": "I'd like you to open car_insurance.md.", "why": "lost_value"}
+{"source": "hey convert 24 cm to inches please", "cand": "Convert 24 centimeters to inches.", "why": "lost_value"}
+{"source": "hey convert 24 cm to inches please", "cand": "Please convert 24 cm into inches.", "why": "lost_value"}
+{"source": "hey convert 24 cm to inches please", "cand": "I need 24 cm converted to inches.", "why": "lost_value"}
+{"source": "hey how many ounces is 25 grams", "cand": "Please convert 25 grams to ounces.", "why": "lost_value"}
+{"source": "can you set a timer", "cand": "set a timer for me", "why": "duplicate"}
+{"source": "can you set a timer", "cand": "i need a timer set", "why": "duplicate"}
+{"source": "add haircut to my calendar on sunday", "cand": "Please add my haircut appointment to the calendar for Sunday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on sunday", "cand": "Add the haircut to my calendar on Sunday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on sunday", "cand": "Add the haircut to my calendar on Sunday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on sunday", "cand": "I need to add my haircut to the calendar for Sunday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on sunday", "cand": "Add my haircut to the calendar on Sunday.", "why": "lost_value"}
+{"source": "please move agenda.xlsx to Recipes", "cand": "I'd like agenda.xlsx moved to Recipes.", "why": "lost_value"}
+{"source": "please move agenda.xlsx to Recipes", "cand": "Move the file agenda.xlsx to Recipes.", "why": "lost_value"}
+{"source": "can you move transcript.md to Music thanks", "cand": "I'd like transcript.md moved to Music.", "why": "lost_value"}
+{"source": "create an event reading list on thursday", "cand": "Please create an event reading list for Thursday.", "why": "lost_value"}
+{"source": "create an event reading list on thursday", "cand": "I need an event reading list created for Thursday.", "why": "lost_value"}
+{"source": "create an event reading list on thursday", "cand": "Make a reading list for the event that's on Thursday.", "why": "lost_value"}
+{"source": "create an event reading list on thursday", "cand": "Create a reading list for the event happening on Thursday.", "why": "lost_value"}
+{"source": "look for conference badge inside the Clients folder", "cand": "Please search the Clients folder for the conference badge.", "why": "lost_value"}
+{"source": "look for conference badge inside the Clients folder", "cand": "Look through the Clients folder to find the conference badge.", "why": "lost_value"}
+{"source": "look for conference badge inside the Clients folder", "cand": "Check the Clients folder for the conference badge.", "why": "lost_value"}
+{"source": "can you open manual.pdf please", "cand": "I need you to open manual.pdf.", "why": "lost_value"}
+{"source": "please schedule study group on tuesday at 5pm", "cand": "Kindly arrange the study group on Tuesday at 5pm.", "why": "lost_value"}
+{"source": "please schedule study group on tuesday at 5pm", "cand": "I\u2019d like to schedule a study group for Tuesday at 5pm.", "why": "non_ascii"}
+{"source": "please schedule study group on tuesday at 5pm", "cand": "Please set up the study group on Tuesday at 5pm.", "why": "lost_value"}
+{"source": "please schedule study group on tuesday at 5pm", "cand": "Arrange the study group to be on Tuesday at 5pm.", "why": "lost_value"}
+{"source": "8.4 celsius in fahrenheit thanks", "cand": "Please convert 8.4 degrees Celsius to Fahrenheit.", "why": "lost_value"}
+{"source": "8.4 celsius in fahrenheit thanks", "cand": "I need to know what 8.4 Celsius is in Fahrenheit.", "why": "lost_value"}
+{"source": "can you convert 10 kg to pounds thanks", "cand": "I need 10 kg converted to pounds.", "why": "lost_value"}
+{"source": "schedule vet checkup on monday please", "cand": "I need to schedule a vet checkup on Monday.", "why": "lost_value"}
+{"source": "schedule vet checkup on monday please", "cand": "Please arrange a vet checkup for Monday.", "why": "lost_value"}
+{"source": "please look for visa forms", "cand": "I need you to look for the visa forms.", "why": "lost_value"}
+{"source": "open up client_brief.md", "cand": "I need you to open client_brief.md.", "why": "lost_value"}
+{"source": "open up client_brief.md", "cand": "Open the file client_brief.md.", "why": "lost_value"}
+{"source": "turn the volume to 30", "cand": "Please adjust the volume to 30.", "why": "lost_value"}
+{"source": "turn the volume to 30", "cand": "Set the volume to 30.", "why": "lost_value"}
+{"source": "turn the volume to 30", "cand": "Turn the volume up to 30.", "why": "lost_value"}
+{"source": "turn the volume to 30", "cand": "Adjust the volume level to 30.", "why": "lost_value"}
+{"source": "turn the volume to 30", "cand": "Make the volume 30.", "why": "lost_value"}
+{"source": "add haircut to my calendar on wednesday", "cand": "Please add my haircut to the calendar for Wednesday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on wednesday", "cand": "Add the haircut appointment to my calendar on Wednesday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on wednesday", "cand": "Add my haircut to the calendar on Wednesday.", "why": "lost_value"}
+{"source": "add haircut to my calendar on wednesday", "cand": "Add haircut to my calendar for Wednesday.", "why": "lost_value"}
+{"source": "please remind me to pick up the kids tomorrow", "cand": "Remind me tomorrow to pick up the kids.", "why": "lost_value"}
+{"source": "please remind me to pick up the kids tomorrow", "cand": "I need a reminder to pick up the kids tomorrow.", "why": "lost_value"}
+{"source": "please remind me to pick up the kids tomorrow", "cand": "Please remind me to collect the kids tomorrow.", "why": "lost_value"}
+{"source": "can you convert 6.0 liters to gallons", "cand": "Convert 6.0 liters into gallons.", "why": "lost_value"}
+{"source": "can you convert 6.0 liters to gallons", "cand": "Please convert 6.0 liters to gallons.", "why": "lost_value"}
+{"source": "look for band photos inside the Notes folder", "cand": "Please check the Notes folder for any band photos.", "why": "lost_value"}
+{"source": "look for band photos inside the Notes folder", "cand": "Could you look through the Notes folder for band images?", "why": "lost_value"}
+{"source": "look for band photos inside the Notes folder", "cand": "I need you to search the Notes folder for band photos.", "why": "lost_value"}
+{"source": "look for band photos inside the Notes folder", "cand": "Look inside the Notes folder for any photos of the band.", "why": "lost_value"}
+{"source": "look for band photos inside the Notes folder", "cand": "Check the Notes folder to locate band photographs.", "why": "lost_value"}
+{"source": "can you set a reminder to pick up the kids today at 10:30am", "cand": "Set a reminder to pick up the kids today at 10:30am.", "why": "lost_value"}
+{"source": "can you set a reminder to pick up the kids today at 10:30am", "cand": "Can I ask you to set a reminder for picking up the kids today at 10:30am?", "why": "lost_value"}
+{"source": "can you set a reminder to pick up the kids today at 10:30am", "cand": "Please set a reminder to pick up the kids today at 10:30am.", "why": "lost_value"}
+{"source": "set a reminder to update my resume on thursday at 8:20am", "cand": "set a reminder to update my resume on thursday at 8:20 am", "why": "lost_value"}
+{"source": "can you turn the volume to 60", "cand": "Turn the volume up to 60.", "why": "lost_value"}
+{"source": "can you turn the volume to 60", "cand": "Please change the volume to 60.", "why": "lost_value"}
+{"source": "can you turn the volume to 60", "cand": "Set volume to 60.", "why": "lost_value"}
+{"source": "remind me to call the bank today at 10:30am please", "cand": "Please remind me to call the bank today at 10:30am.", "why": "lost_value"}
+{"source": "remind me to call the bank today at 10:30am please", "cand": "Remind me to call the bank today at 10:30am.", "why": "lost_value"}
+{"source": "remind me to call the bank today at 10:30am please", "cand": "I need a reminder to call the bank today at 10:30am.", "why": "lost_value"}
+{"source": "hey create an event vet checkup tomorrow please", "cand": "I need an event set up for the vet checkup tomorrow.", "why": "lost_value"}
+{"source": "hey create an event vet checkup tomorrow please", "cand": "Please make an event for the vet checkup tomorrow.", "why": "lost_value"}
+{"source": "hey call Mia thanks", "cand": "Could you please call Mia for me?", "why": "duplicate"}
+{"source": "hey call Mia thanks", "cand": "Would you mind calling Mia for a moment?", "why": "duplicate"}
+{"source": "hey call Mia thanks", "cand": "Can you give Mia a call?", "why": "duplicate"}
+{"source": "hey call Mia thanks", "cand": "Do you think you could call Mia?", "why": "duplicate"}
+{"source": "please put packing_list.pdf in Travel", "cand": "I need packing_list.pdf placed in Travel.", "why": "lost_value"}
+{"source": "please put packing_list.pdf in Travel", "cand": "Put the file packing_list.pdf into Travel.", "why": "lost_value"}
+{"source": "can you 5.5 km in miles", "cand": "convert 5.5 kilometers to miles", "why": "lost_value"}
+{"source": "can you 5.5 km in miles", "cand": "5 km in miles please", "why": "lost_value"}
+{"source": "can you 5.5 km in miles", "cand": "can you convert 5.5 kilometers to miles?", "why": "lost_value"}
+{"source": "can you create an event reading list on sunday at 10:30am", "cand": "Create an event reading list for Sunday at 10:30am.", "why": "lost_value"}
+{"source": "can you create an event reading list on sunday at 10:30am", "cand": "Please create an event reading list on Sunday at 10:30am.", "why": "lost_value"}
+{"source": "can you create an event reading list on sunday at 10:30am", "cand": "Make an event reading list for Sunday at 10:30am.", "why": "lost_value"}
+{"source": "can you create an event reading list on sunday at 10:30am", "cand": "I need an event reading list created for Sunday at 10:30am.", "why": "lost_value"}
+{"source": "can you book a flight to Cairo thanks", "cand": "i\u2019d like to book a flight to Cairo, is that possible?", "why": "non_ascii"}
+{"source": "remind me to clean the fridge today", "cand": "Please remind me to clean the fridge today.", "why": "lost_value"}
+{"source": "remind me to clean the fridge today", "cand": "I need a reminder to clean the fridge today.", "why": "lost_value"}
+{"source": "please display portfolio.pdf", "cand": "Show me portfolio.pdf", "why": "duplicate"}
+{"source": "search my files for design mockups please", "cand": "Please search through my files to find the design mockups.", "why": "lost_value"}
+{"source": "search my files for design mockups please", "cand": "Search my files for the design mockups.", "why": "lost_value"}
+{"source": "search for visa forms in Shared thanks", "cand": "Search the Shared thanks folder for visa forms.", "why": "lost_value"}
+{"source": "start a note named thesis defense inside the Notes folder", "cand": "Start a note named thesis defense inside the Notes folder", "why": "copy"}
+{"source": "find something for me please", "cand": "can you find something for me", "why": "duplicate"}
+{"source": "hey set a reminder to send the invoice today please", "cand": "Please set a reminder to send the invoice today.", "why": "lost_value"}
+{"source": "hey set a reminder to send the invoice today please", "cand": "Set a reminder for today to send the invoice.", "why": "lost_value"}
+{"source": "can you set a reminder to call the bank on tuesday at 6:30pm thanks", "cand": "Set a reminder to call the bank on Tuesday at 6:30pm.", "why": "lost_value"}
+{"source": "can you set a reminder to call the bank on tuesday at 6:30pm thanks", "cand": "Set a reminder for Tuesday at 6:30pm to call the bank.", "why": "lost_value"}
+{"source": "can you set a reminder to call the bank on tuesday at 6:30pm thanks", "cand": "Please set a reminder to call the bank on Tuesday at 6:30pm.", "why": "lost_value"}
+{"source": "convert 3.7 celsius to fahrenheit please", "cand": "Convert 3.7 degrees Celsius to Fahrenheit.", "why": "lost_value"}
+{"source": "convert 3.7 celsius to fahrenheit please", "cand": "I need 3.7 Celsius converted to Fahrenheit.", "why": "lost_value"}
+{"source": "convert 3.7 celsius to fahrenheit please", "cand": "Please convert 3.7\u00b0C to Fahrenheit.", "why": "non_ascii"}
+{"source": "convert 3.7 celsius to fahrenheit please", "cand": "Convert 3.7 Celsius to Fahrenheit.", "why": "lost_value"}
+{"source": "start Chrome", "cand": "Launch Chrome", "why": "duplicate"}
+{"source": "start Chrome", "cand": "Open Chrome", "why": "duplicate"}
+{"source": "on tuesday at 1pm", "cand": "I\u2019m wondering if you can do something on Tuesday at 1pm.", "why": "non_ascii"}
+{"source": "can you move todo.xlsx to Archive thanks", "cand": "I'd appreciate it if you could move todo.xlsx into Archive.", "why": "lost_value"}
+{"source": "please 24 kg in pounds", "cand": "Could you please convert 24 kilograms to pounds?", "why": "lost_value"}
+{"source": "please 24 kg in pounds", "cand": "Convert 24 kilograms to pounds please", "why": "lost_value"}
+{"source": "hey find something for me", "cand": "could you find something for me", "why": "duplicate"}
+{"source": "hey find something for me", "cand": "i need you to find something", "why": "duplicate"}
+{"source": "hey find something for me", "cand": "please look for something for me", "why": "duplicate"}
+{"source": "hey find something for me", "cand": "can you find something for me", "why": "duplicate"}
+{"source": "pull up receipt_jan.pdf", "cand": "Please open receipt_jan.pdf.", "why": "lost_value"}
+{"source": "pull up receipt_jan.pdf", "cand": "Show me receipt_jan.pdf.", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "Can you set a timer for 10 minutes to meditate?", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "Set a 10-minute timer for me to meditate.", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "Could you start a 10-minute timer for meditation?", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "Please set a 10-minute timer for meditation.", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "I need a 10-minute timer for meditation.", "why": "lost_value"}
+{"source": "can you timer for 10 min for meditation", "cand": "Would you set a 10-minute timer for me to meditate?", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Could you please schedule a wine tasting for today at 12:45 pm?", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Schedule a wine tasting today at 12:45 pm.", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Would you be able to schedule a wine tasting for today at 12:45 pm?", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Can you arrange a wine tasting today at 12:45 pm?", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Please schedule a wine tasting for today at 12:45 pm.", "why": "lost_value"}
+{"source": "can you schedule wine tasting today at 12:45pm", "cand": "Let me know if you can schedule a wine tasting today at 12:45 pm.", "why": "lost_value"}
+{"source": "set the volume", "cand": "please set the volume", "why": "duplicate"}
+{"source": "can you new note farewell party", "cand": "Please make a new note about the farewell party.", "why": "lost_value"}
+{"source": "can you new note farewell party", "cand": "I need a new note about the farewell party.", "why": "lost_value"}
+{"source": "search my files for invoices from may", "cand": "Please search my files for invoices from May", "why": "duplicate"}
+{"source": "search my files for invoices from may", "cand": "Search my files for any invoices dated in May", "why": "lost_value"}
+{"source": "can you open portfolio.pdf", "cand": "I need you to open portfolio.pdf.", "why": "lost_value"}
+{"source": "can you open portfolio.pdf", "cand": "Please open portfolio.pdf.", "why": "lost_value"}
+{"source": "volume 100 please", "cand": "Please set the volume to 100.", "why": "lost_value"}
+{"source": "volume 100 please", "cand": "Set the volume to 100.", "why": "lost_value"}
+{"source": "volume 100 please", "cand": "Make the volume 100.", "why": "lost_value"}
+{"source": "volume 100 please", "cand": "Volume level to 100.", "why": "lost_value"}
+{"source": "volume 100 please", "cand": "Set volume to 100.", "why": "lost_value"}
+{"source": "search for conference badge in Drafts thanks", "cand": "I need you to search for the conference badge in Drafts.", "why": "lost_value"}
+{"source": "please create a note please", "cand": "create a note please", "why": "duplicate"}
+{"source": "please create a note please", "cand": "can you create a note", "why": "duplicate"}
+{"source": "please create a note please", "cand": "please make a note for me", "why": "duplicate"}
+{"source": "can you add vet checkup to my calendar on thursday thanks", "cand": "Thanks for adding the vet checkup to my calendar on Thursday.", "why": "lost_value"}
+{"source": "can you add vet checkup to my calendar on thursday thanks", "cand": "Please add the vet checkup to my calendar for Thursday.", "why": "lost_value"}
+{"source": "volume 0", "cand": "Adjust the volume to zero", "why": "lost_value"}
+{"source": "volume 0", "cand": "Mute the volume", "why": "lost_value"}
+{"source": "volume 0", "cand": "Set volume to 0", "why": "duplicate"}
+{"source": "open up receipt_jan.xlsx", "cand": "I need you to open receipt_jan.xlsx.", "why": "lost_value"}
+{"source": "please put board meeting on the calendar tomorrow at 6:30pm", "cand": "Add the board meeting to the calendar tomorrow at 6:30 PM.", "why": "lost_value"}
+{"source": "please put board meeting on the calendar tomorrow at 6:30pm", "cand": "Please schedule the board meeting on the calendar for tomorrow at 6:30 PM.", "why": "lost_value"}
+{"source": "please put board meeting on the calendar tomorrow at 6:30pm", "cand": "Put the board meeting on the calendar for tomorrow at 6:30 PM.", "why": "lost_value"}
+{"source": "please put board meeting on the calendar tomorrow at 6:30pm", "cand": "Can you put the board meeting on the calendar tomorrow at 6:30 PM?", "why": "lost_value"}
+{"source": "please put board meeting on the calendar tomorrow at 6:30pm", "cand": "I'd like the board meeting added to the calendar for tomorrow at 6:30 PM.", "why": "lost_value"}
+{"source": "put haircut on the calendar on friday at 6:30pm", "cand": "Please add a haircut appointment to the calendar for Friday at 6:30pm.", "why": "lost_value"}
+{"source": "put haircut on the calendar on friday at 6:30pm", "cand": "Add the haircut to the calendar for Friday at 6:30pm.", "why": "lost_value"}
+{"source": "put haircut on the calendar on friday at 6:30pm", "cand": "Schedule the haircut on Friday at 6:30pm.", "why": "lost_value"}
+{"source": "put haircut on the calendar on friday at 6:30pm", "cand": "Put the haircut on the calendar for Friday at 6:30pm.", "why": "lost_value"}
+{"source": "put haircut on the calendar on friday at 6:30pm", "cand": "I need to put the haircut on the calendar for Friday at 6:30pm.", "why": "lost_value"}
+{"source": "hey remind me to defrost the chicken on saturday at 1pm thanks", "cand": "please remind me to defrost the chicken on Saturday at 1pm.", "why": "lost_value"}
+{"source": "hey remind me to defrost the chicken on saturday at 1pm thanks", "cand": "i need to be reminded to defrost the chicken on Saturday at 1pm.", "why": "lost_value"}
+{"source": "hey remind me to defrost the chicken on saturday at 1pm thanks", "cand": "i'd appreciate a reminder to defrost the chicken on Saturday at 1pm.", "why": "lost_value"}
+{"source": "can you put manual.docx in Finance", "cand": "Move manual.docx to Finance.", "why": "lost_value"}
+{"source": "change the volume", "cand": "can you change the volume", "why": "duplicate"}
+{"source": "reminder: walk the dog on friday", "cand": "Remind me to walk the dog on Friday.", "why": "lost_value"}
+{"source": "reminder: walk the dog on friday", "cand": "I need a reminder to walk the dog on Friday.", "why": "lost_value"}
+{"source": "reminder: walk the dog on friday", "cand": "Please remind me to walk the dog on Friday.", "why": "lost_value"}
+{"source": "reminder: walk the dog on friday", "cand": "Set a reminder to walk the dog on Friday.", "why": "lost_value"}
+{"source": "please show me inventory.pdf", "cand": "I'd like to see inventory.pdf.", "why": "lost_value"}
+{"source": "can you move manual.txt to Shared please", "cand": "I need manual.txt moved to Shared.", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "Could you please schedule the board meeting for Tuesday at 10:30 AM?", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "Schedule the board meeting on Tuesday at 10:30 am if possible.", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "I'd like the board meeting scheduled for Tuesday at 10:30 AM.", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "Can you arrange the board meeting to be on Tuesday at 10:30 am?", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "Please schedule the board meeting for Tuesday at 10:30 AM.", "why": "lost_value"}
+{"source": "can you schedule board meeting on tuesday at 10:30am please", "cand": "Would it be possible to schedule the board meeting on Tuesday at 10:30 am?", "why": "lost_value"}
+{"source": "hey find files about invoices from may", "cand": "Please locate the files about invoices from May.", "why": "lost_value"}
+{"source": "hey find files about invoices from may", "cand": "Find the files concerning invoices from May.", "why": "lost_value"}
+{"source": "hey find files about invoices from may", "cand": "I need the files related to invoices from May.", "why": "lost_value"}
+{"source": "hey find files about invoices from may", "cand": "Show me the files about invoices from May.", "why": "lost_value"}
+{"source": "set a reminder to order printer ink on thursday", "cand": "set a reminder for ordering printer ink on thursday", "why": "lost_value"}
+{"source": "set a reminder to order printer ink on thursday", "cand": "set a reminder for printer ink order on thursday", "why": "lost_value"}
+{"source": "can you set volume to 80", "cand": "Please set the volume to 80.", "why": "lost_value"}
+{"source": "please reminder: check the mail on friday please", "cand": "Please set a reminder to check the mail on Friday.", "why": "lost_value"}
+{"source": "please reminder: check the mail on friday please", "cand": "I need a reminder to check the mail on Friday.", "why": "lost_value"}
+{"source": "please reminder: check the mail on friday please", "cand": "Remind me to check the mail on Friday.", "why": "lost_value"}
+{"source": "please reminder: check the mail on friday please", "cand": "Kindly remind me to check the mail on Friday.", "why": "lost_value"}
+{"source": "please find files about game saves", "cand": "I need you to find the files about game saves.", "why": "lost_value"}
+{"source": "please find files about game saves", "cand": "Please locate the files concerning game saves.", "why": "lost_value"}
+{"source": "hey set a reminder to return the library books today please", "cand": "please set a reminder for returning the library books today", "why": "lost_value"}
+{"source": "please timer for 23 min", "cand": "Set a 23-minute timer right away", "why": "lost_value"}
+{"source": "set a reminder to defrost the chicken on friday", "cand": "set a reminder to defrost the chicken on friday", "why": "copy"}
+{"source": "set a reminder to defrost the chicken on friday", "cand": "set a reminder for defrosting the chicken on friday", "why": "lost_value"}
+{"source": "remind me in 3 minutes", "cand": "Remind me in three minutes", "why": "lost_value"}
+{"source": "can you launch Figma", "cand": "Please launch Figma.", "why": "lost_value"}
+{"source": "21 kg in pounds thanks", "cand": "Convert 21 kilograms to pounds.", "why": "lost_value"}
+{"source": "21 kg in pounds thanks", "cand": "Please convert 21 kg to pounds.", "why": "lost_value"}
+{"source": "find files about design mockups", "cand": "Show me the files about design mockups.", "why": "lost_value"}
+{"source": "find files about design mockups", "cand": "I need to find files regarding design mockups.", "why": "lost_value"}
+{"source": "find files about design mockups", "cand": "Please locate the files on design mockups.", "why": "lost_value"}
+{"source": "find files about design mockups", "cand": "Find the design mockup related files for me.", "why": "lost_value"}
+{"source": "reminder: walk the dog today please", "cand": "Remind me to walk the dog today.", "why": "lost_value"}
+{"source": "reminder: walk the dog today please", "cand": "Please remember to walk the dog today.", "why": "lost_value"}
+{"source": "reminder: walk the dog today please", "cand": "I need a reminder to walk the dog today.", "why": "lost_value"}
+{"source": "look for piano sheets thanks", "cand": "I need you to find piano sheets.", "why": "lost_value"}
+{"source": "look for piano sheets thanks", "cand": "Please search for piano sheets.", "why": "lost_value"}
+{"source": "how many ounces is 18 grams", "cand": "Convert 18 grams to ounces", "why": "duplicate"}
+{"source": "convert 12 grams to ounces please", "cand": "Convert 12 grams to ounces.", "why": "lost_value"}
+{"source": "convert 12 grams to ounces please", "cand": "Please convert 12 grams into ounces.", "why": "lost_value"}
+{"source": "convert 12 grams to ounces please", "cand": "I need 12 grams converted to ounces.", "why": "lost_value"}
+{"source": "convert 12 grams to ounces please", "cand": "Kindly convert 12 grams to ounces.", "why": "lost_value"}
+{"source": "please move outline.md to Clients thanks", "cand": "I'd like outline.md moved to Clients.", "why": "lost_value"}
+{"source": "please move outline.md to Clients thanks", "cand": "Move the file outline.md into Clients.", "why": "lost_value"}
+{"source": "put farewell party on the calendar on thursday at 12:45pm", "cand": "Please add the farewell party to the calendar for Thursday at 12:45pm.", "why": "lost_value"}
+{"source": "put farewell party on the calendar on thursday at 12:45pm", "cand": "Add the farewell party event to the calendar for Thursday at 12:45 PM.", "why": "lost_value"}
+{"source": "put farewell party on the calendar on thursday at 12:45pm", "cand": "I need to schedule the farewell party on the calendar for Thursday at 12:45pm.", "why": "lost_value"}
+{"source": "put farewell party on the calendar on thursday at 12:45pm", "cand": "Put the farewell party on the calendar for Thursday at 12:45pm.", "why": "lost_value"}
+{"source": "hey move flashcards.docx to Backup please", "cand": "Please move the file flashcards.docx to Backup.", "why": "lost_value"}
+{"source": "hey move flashcards.docx to Backup please", "cand": "I need flashcards.docx moved to Backup.", "why": "lost_value"}
+{"source": "hey move flashcards.docx to Backup please", "cand": "Move the document flashcards.docx to Backup.", "why": "lost_value"}
+{"source": "put photo_001.docx in Finance thanks", "cand": "I need photo_001.docx moved to Finance.", "why": "lost_value"}
+{"source": "hey make a note titled packing checklist please", "cand": "make a note titled packing checklist please", "why": "duplicate"}
+{"source": "please create a note", "cand": "make a note please", "why": "duplicate"}
+{"source": "please create a note", "cand": "could you create a note", "why": "duplicate"}
+{"source": "please search my files for game saves please", "cand": "Kindly search through my files to find the game saves.", "why": "lost_value"}
+{"source": "please search my files for game saves please", "cand": "I need you to search my files for the game saves.", "why": "lost_value"}
+{"source": "please search my files for game saves please", "cand": "Please look through my files and find the game saves.", "why": "lost_value"}
+{"source": "please timer for 24 min please", "cand": "Set the timer to 24 minutes", "why": "duplicate"}
+{"source": "please timer for 24 min please", "cand": "Please set a 24-minute timer", "why": "lost_value"}
+{"source": "please timer for 24 min please", "cand": "Can you set a timer for 24 minutes?", "why": "duplicate"}
+{"source": "hey timer for 34 min for focus thanks", "cand": "Could you set a 34-minute timer for my focus session? Thanks.", "why": "lost_value"}
+{"source": "hey timer for 34 min for focus thanks", "cand": "I need a 34-minute timer for focused work, please.", "why": "lost_value"}
+{"source": "hey timer for 34 min for focus thanks", "cand": "Set a 34-minute timer for focus, thanks.", "why": "lost_value"}
+{"source": "hey timer for 34 min for focus thanks", "cand": "Can you start a 34-minute timer for my focus time? Thanks.", "why": "lost_value"}
+{"source": "hey timer for 34 min for focus thanks", "cand": "Please set a 34-minute timer to help me focus. Thanks.", "why": "lost_value"}
+{"source": "please schedule reading list on tuesday at 9:15pm", "cand": "Kindly set the reading list to be scheduled on Tuesday at 9:15pm.", "why": "lost_value"}
+{"source": "please schedule reading list on tuesday at 9:15pm", "cand": "I\u2019d like the reading list scheduled for Tuesday at 9:15pm.", "why": "non_ascii"}
+{"source": "please schedule reading list on tuesday at 9:15pm", "cand": "Please arrange for the reading list to be scheduled on Tuesday at 9:15pm.", "why": "lost_value"}
+{"source": "7 km in miles please", "cand": "Convert 7 kilometers to miles please", "why": "lost_value"}
+{"source": "7 km in miles please", "cand": "Please convert 7 kilometers to miles", "why": "lost_value"}
+{"source": "7 km in miles please", "cand": "Convert 7 kilometers to miles for me", "why": "lost_value"}
+{"source": "schedule client call on saturday", "cand": "Please schedule a client call for Saturday.", "why": "lost_value"}
+{"source": "schedule client call on saturday", "cand": "I need to schedule a client call on Saturday.", "why": "lost_value"}
+{"source": "schedule client call on saturday", "cand": "Schedule the client call for Saturday.", "why": "lost_value"}
+{"source": "schedule client call on saturday", "cand": "Let me know when you can schedule the client call for Saturday.", "why": "lost_value"}
+{"source": "put proposal.md in Drafts", "cand": "Move the file proposal.md into Drafts.", "why": "lost_value"}
+{"source": "put proposal.md in Drafts", "cand": "I need to move proposal.md to Drafts.", "why": "lost_value"}
+{"source": "put proposal.md in Drafts", "cand": "Put the document proposal.md in Drafts.", "why": "lost_value"}
+{"source": "hey convert 30 grams to ounces", "cand": "Please convert 30 grams into ounces.", "why": "lost_value"}
+{"source": "hey convert 30 grams to ounces", "cand": "Convert 30 grams to ounces.", "why": "lost_value"}
+{"source": "hey convert 30 grams to ounces", "cand": "Convert 30 grams into ounces.", "why": "lost_value"}
+{"source": "look for band photos please", "cand": "I need you to look for band photos.", "why": "lost_value"}
+{"source": "look for band photos please", "cand": "Please search for band photos.", "why": "lost_value"}
+{"source": "can you set a reminder tomorrow", "cand": "set a reminder for tomorrow", "why": "duplicate"}
+{"source": "please move chapter1.txt to Work", "cand": "I need chapter1.txt moved to Work.", "why": "lost_value"}
+{"source": "please move chapter1.txt to Work", "cand": "Kindly move chapter1.txt into Work.", "why": "lost_value"}
+{"source": "please make a note titled packing checklist in Notes", "cand": "I'd like a note titled 'packing checklist' created in Notes.", "why": "lost_value"}
+{"source": "can you find something for me thanks", "cand": "please search for something for me", "why": "duplicate"}
+{"source": "can you find something for me thanks", "cand": "i need you to find something", "why": "duplicate"}
+{"source": "reminder: cancel the trial on sunday", "cand": "Remind me to cancel the trial on Sunday.", "why": "lost_value"}
+{"source": "reminder: cancel the trial on sunday", "cand": "I need a reminder to cancel the trial this Sunday.", "why": "lost_value"}
+{"source": "reminder: cancel the trial on sunday", "cand": "Please set a reminder to cancel the trial on Sunday.", "why": "lost_value"}
+{"source": "can you set a timer please", "cand": "please set a timer", "why": "duplicate"}
+{"source": "can you create an event quarterly report on thursday at 6:30pm thanks", "cand": "I'd appreciate it if you could create an event for the quarterly report on Thursday at 6:30pm.", "why": "lost_value"}
+{"source": "can you create an event quarterly report on thursday at 6:30pm thanks", "cand": "Please create an event for the quarterly report on Thursday at 6:30pm.", "why": "lost_value"}
+{"source": "hey turn the volume to 60", "cand": "could you please set the volume to 60?", "why": "duplicate"}
+{"source": "hey turn the volume to 60", "cand": "turn the volume up to 60.", "why": "lost_value"}
+{"source": "hey turn the volume to 60", "cand": "can you adjust the volume to 60?", "why": "duplicate"}
+{"source": "hey turn the volume to 60", "cand": "make the volume 60.", "why": "lost_value"}
+{"source": "hey turn the volume to 60", "cand": "please set volume to 60.", "why": "lost_value"}
+{"source": "can you new note hackathon kickoff in Backup", "cand": "Please make a new note named \"hackathon kickoff\" inside Backup.", "why": "lost_value"}
+{"source": "can you new note hackathon kickoff in Backup", "cand": "New note with the title \"hackathon kickoff\" should be created in Backup.", "why": "lost_value"}
+{"source": "can you new note hackathon kickoff in Backup", "cand": "New note titled \"hackathon kickoff\" needs to be added to Backup.", "why": "lost_value"}
+{"source": "please schedule wine tasting on thursday", "cand": "I'd like to schedule a wine tasting on Thursday.", "why": "lost_value"}
+{"source": "please schedule wine tasting on thursday", "cand": "Please arrange a wine tasting for Thursday.", "why": "lost_value"}
+{"source": "please schedule wine tasting on thursday", "cand": "I want to schedule a wine tasting on Thursday.", "why": "lost_value"}
+{"source": "please show me packing_list.png please", "cand": "Please display packing_list.png.", "why": "lost_value"}
+{"source": "please on friday at 5pm thanks", "cand": "I\u2019d appreciate it if you could do that by Friday at 5pm.", "why": "non_ascii"}
+{"source": "please on friday at 5pm thanks", "cand": "Please make sure it\u2019s ready by Friday at 5pm.", "why": "non_ascii"}
+{"source": "can you move proposal.md to Work", "cand": "I need proposal.md moved to Work.", "why": "lost_value"}
+{"source": "can you move proposal.md to Work", "cand": "Please relocate proposal.md to Work.", "why": "lost_value"}
+{"source": "please add vet checkup to my calendar on tuesday", "cand": "Add the vet checkup to my calendar for Tuesday.", "why": "lost_value"}
+{"source": "please add vet checkup to my calendar on tuesday", "cand": "Please add the vet checkup to my calendar on Tuesday.", "why": "lost_value"}
+{"source": "please add vet checkup to my calendar on tuesday", "cand": "Add the vet checkup to my calendar for Tuesday.", "why": "lost_value"}
+{"source": "please add vet checkup to my calendar on tuesday", "cand": "Kindly add the vet checkup to my calendar on Tuesday.", "why": "lost_value"}
+{"source": "hey put wine tasting on the calendar on tuesday at noon", "cand": "Add a wine tasting to the calendar for Tuesday at noon.", "why": "lost_value"}
+{"source": "hey put wine tasting on the calendar on tuesday at noon", "cand": "Put the wine tasting event on the calendar for Tuesday at noon.", "why": "lost_value"}
+{"source": "hey put wine tasting on the calendar on tuesday at noon", "cand": "I need the wine tasting scheduled on Tuesday at noon.", "why": "lost_value"}
+{"source": "hey put wine tasting on the calendar on tuesday at noon", "cand": "Please schedule the wine tasting on Tuesday at noon.", "why": "lost_value"}
+{"source": "please add farewell party to my calendar on monday", "cand": "Add the farewell party event to my calendar on Monday.", "why": "lost_value"}
+{"source": "please add farewell party to my calendar on monday", "cand": "I would appreciate it if you could add the farewell party to my calendar for Monday.", "why": "lost_value"}
+{"source": "please add farewell party to my calendar on monday", "cand": "Please put the farewell party on my calendar for Monday.", "why": "lost_value"}
+{"source": "please add farewell party to my calendar on monday", "cand": "Kindly add the farewell party event to my calendar for Monday.", "why": "lost_value"}
+{"source": "please set a reminder to order printer ink on saturday at 9:15pm please", "cand": "set a reminder for printer ink order on saturday at 9:15pm", "why": "lost_value"}
+{"source": "make a note titled farewell party in Recipes", "cand": "Add a note titled \"farewall party\" to the Recipes section", "why": "lost_value"}
+{"source": "please launch Obsidian thanks", "cand": "Kindly launch Obsidian.", "why": "lost_value"}
+{"source": "open up wedding_list.md thanks", "cand": "I need you to open wedding_list.md.", "why": "lost_value"}
+{"source": "open up wedding_list.md thanks", "cand": "Open the file wedding_list.md.", "why": "lost_value"}
+{"source": "remind me to check the mail tomorrow", "cand": "Please remind me to check the mail tomorrow.", "why": "lost_value"}
+{"source": "remind me to check the mail tomorrow", "cand": "I need to be reminded to check the mail tomorrow.", "why": "lost_value"}
+{"source": "remind me to check the mail tomorrow", "cand": "Remind me tomorrow to check the mail.", "why": "lost_value"}
+{"source": "hey create an event movie night on sunday", "cand": "Create an event for movie night on Sunday.", "why": "lost_value"}
+{"source": "hey create an event movie night on sunday", "cand": "I\u2019d like you to create an event for movie night on Sunday.", "why": "non_ascii"}
+{"source": "hey create an event movie night on sunday", "cand": "Make sure to create an event for movie night on Sunday.", "why": "lost_value"}
+{"source": "hey create an event movie night on sunday", "cand": "Please create an event for movie night on Sunday.", "why": "lost_value"}
+{"source": "display song_ideas.pdf", "cand": "Show me the contents of song_ideas.pdf.", "why": "lost_value"}
+{"source": "display song_ideas.pdf", "cand": "I need to view song_ideas.pdf.", "why": "lost_value"}
+{"source": "display song_ideas.pdf", "cand": "Display the contents of song_ideas.pdf.", "why": "lost_value"}
+{"source": "can you start Figma thanks", "cand": "I'd like you to open Figma.", "why": "lost_value"}
+{"source": "can you start Figma thanks", "cand": "Please start Figma.", "why": "lost_value"}
+{"source": "find files about camera raws in Shared thanks", "cand": "Could you look for camera raw files in the Shared thanks directory?", "why": "lost_value"}
+{"source": "find files about camera raws in Shared thanks", "cand": "I need to find camera raw files in the Shared thanks folder.", "why": "lost_value"}
+{"source": "find files about camera raws in Shared thanks", "cand": "Check Shared thanks for any files related to camera raws.", "why": "lost_value"}
+{"source": "find files about camera raws in Shared thanks", "cand": "Do you have any camera raw files in the Shared thanks folder?", "why": "lost_value"}
+{"source": "find files about camera raws in Shared thanks", "cand": "Please locate camera raw files within the Shared thanks directory.", "why": "lost_value"}
+{"source": "turn the volume to 10", "cand": "Could you please set the volume to 10?", "why": "duplicate"}
+{"source": "turn the volume to 10", "cand": "Adjust the volume to 10.", "why": "lost_value"}
+{"source": "turn the volume to 10", "cand": "Turn the volume up to 10.", "why": "lost_value"}
+{"source": "turn the volume to 10", "cand": "Please change the volume to 10.", "why": "lost_value"}
+{"source": "turn the volume to 10", "cand": "Make the volume 10.", "why": "lost_value"}
+{"source": "please schedule haircut on wednesday thanks", "cand": "Please arrange for my haircut to be scheduled on Wednesday.", "why": "lost_value"}
+{"source": "put movie night on the calendar on monday at 8:20am", "cand": "Please add movie night to the calendar for Monday at 8:20am.", "why": "lost_value"}
+{"source": "put movie night on the calendar on monday at 8:20am", "cand": "Add movie night to the calendar for Monday at 8:20 AM.", "why": "lost_value"}
+{"source": "put movie night on the calendar on monday at 8:20am", "cand": "Put movie night on the calendar for Monday at 8:20am.", "why": "lost_value"}
+{"source": "put movie night on the calendar on monday at 8:20am", "cand": "I need to schedule movie night on the calendar for Monday at 8:20am.", "why": "lost_value"}
+{"source": "put movie night on the calendar on monday at 8:20am", "cand": "Schedule movie night on the calendar for Monday at 8:20am.", "why": "lost_value"}
+{"source": "look for invoices from may in Photos", "cand": "Check Photos for invoices dated in May.", "why": "lost_value"}
+{"source": "look for invoices from may in Photos", "cand": "Look through Photos to find invoices from May.", "why": "lost_value"}
+{"source": "look for invoices from may in Photos", "cand": "Search Photos for any invoices from the month of May.", "why": "lost_value"}

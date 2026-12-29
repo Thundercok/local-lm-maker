@@ -1,0 +1,152 @@
+{
+  "checkpoint": "runs/distill_s2_try/D_rand_s44/best.pt",
+  "device": "mps",
+  "mode": "raw_greedy_unconstrained",
+  "splits": {
+    "test_id": {
+      "n": 300,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 100.0,
+      "action_accuracy_pct": 97.33,
+      "tier_accuracy_pct": 99.33,
+      "lane_accuracy_pct": 98.67,
+      "command_accuracy_pct": 77.78,
+      "exact_match_pct": 92.67,
+      "escalation_precision": 0.94,
+      "escalation_recall": 0.9792,
+      "escalation_f1": 0.9592,
+      "false_action_rate_pct": 2.08,
+      "false_abstain_rate_pct": 1.19,
+      "latency_median_ms": 568.44,
+      "latency_p95_ms": 756.76,
+      "mean_logprob_correct": -0.0005,
+      "mean_logprob_incorrect": -0.0065,
+      "error_counts": {
+        "false_action": 1,
+        "wrong_command": 12,
+        "wrong_action": 4,
+        "false_abstain": 3,
+        "wrong_tier": 2
+      }
+    },
+    "test_ood": {
+      "n": 300,
+      "json_validity_pct": 99.67,
+      "schema_validity_pct": 99.33,
+      "action_accuracy_pct": 62.33,
+      "tier_accuracy_pct": 75.33,
+      "lane_accuracy_pct": 71.33,
+      "command_accuracy_pct": 35.0,
+      "exact_match_pct": 44.33,
+      "escalation_precision": 0.5873,
+      "escalation_recall": 0.6167,
+      "escalation_f1": 0.6016,
+      "false_action_rate_pct": 36.67,
+      "false_abstain_rate_pct": 10.83,
+      "latency_median_ms": 573.8,
+      "latency_p95_ms": 708.39,
+      "mean_logprob_correct": -0.0012,
+      "mean_logprob_incorrect": -0.0061,
+      "error_counts": {
+        "wrong_lane": 8,
+        "wrong_command": 28,
+        "false_action": 22,
+        "wrong_action": 63,
+        "false_abstain": 26,
+        "wrong_tier": 18,
+        "invalid_json": 1,
+        "wrong_schema": 1
+      }
+    },
+    "test_ood_strict": {
+      "n": 157,
+      "json_validity_pct": 99.36,
+      "schema_validity_pct": 99.36,
+      "action_accuracy_pct": 71.34,
+      "tier_accuracy_pct": 75.16,
+      "lane_accuracy_pct": 71.97,
+      "command_accuracy_pct": 35.14,
+      "exact_match_pct": 50.96,
+      "escalation_precision": 0.4583,
+      "escalation_recall": 0.55,
+      "escalation_f1": 0.5,
+      "false_action_rate_pct": 40.0,
+      "false_abstain_rate_pct": 9.49,
+      "latency_median_ms": 568.27,
+      "latency_p95_ms": 706.18,
+      "mean_logprob_correct": -0.0013,
+      "mean_logprob_incorrect": -0.0064,
+      "error_counts": {
+        "wrong_lane": 7,
+        "wrong_command": 18,
+        "false_abstain": 13,
+        "wrong_tier": 7,
+        "wrong_action": 23,
+        "false_action": 8,
+        "invalid_json": 1
+      }
+    }
+  },
+  "gates": {
+    "test_id": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 100.0,
+          "target": 99.0,
+          "pass": true
+        },
+        "exact_match_pct": {
+          "actual": 92.67,
+          "target": 95.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 99.33,
+          "target": 96.0,
+          "pass": true
+        },
+        "escalation_precision": {
+          "actual": 0.94,
+          "target": 0.9,
+          "pass": true
+        },
+        "escalation_recall": {
+          "actual": 0.9792,
+          "target": 0.88,
+          "pass": true
+        }
+      }
+    },
+    "test_ood": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 99.33,
+          "target": 95.0,
+          "pass": true
+        },
+        "exact_match_pct": {
+          "actual": 44.33,
+          "target": 85.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 75.33,
+          "target": 90.0,
+          "pass": false
+        },
+        "escalation_precision": {
+          "actual": 0.5873,
+          "target": 0.9,
+          "pass": false
+        },
+        "escalation_recall": {
+          "actual": 0.6167,
+          "target": 0.88,
+          "pass": false
+        }
+      }
+    }
+  }
+}

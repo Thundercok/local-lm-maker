@@ -97,3 +97,6 @@ archive/h1_h7_20261221/docs/paper/*.blg
 archive/h1_h7_20261221/docs/paper/*.out
 archive/h1_h7_20261221/docs/repository_migration.md
 archive/h1_h7_20261221/audit/repository_migration_*/
+
+# CPU re-runs of the students (python -m tool_lm.distill.reproduce)
+repro/

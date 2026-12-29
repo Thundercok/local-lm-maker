@@ -1,0 +1,17 @@
+{
+  "n": 2670,
+  "seed": 1,
+  "val_hard": {
+    "n": 300,
+    "exact": 46.67,
+    "valid_json": 100.0,
+    "valid_schema": 92.67,
+    "tool_acc": 62.33,
+    "arg_exact": 45.16,
+    "per_slot": 52.83,
+    "n_calls": 217,
+    "n_slots": 371
+  },
+  "best_epoch": 13,
+  "fit_s": 211.5
+}

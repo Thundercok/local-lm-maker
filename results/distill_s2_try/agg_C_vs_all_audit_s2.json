@@ -1,0 +1,124 @@
+{
+  "arms": {
+    "C": [
+      "runs/distill_s1_qwen3_8b/C_teacher",
+      "runs/distill_s1_qwen3_8b/C_teacher_s43",
+      "runs/distill_s1_qwen3_8b/C_teacher_s44"
+    ],
+    "all": [
+      "runs/distill_s2_try/D_all_s42",
+      "runs/distill_s2_try/D_all_s43",
+      "runs/distill_s2_try/D_all_s44"
+    ]
+  },
+  "subsets": {
+    "test_id": {
+      "n": 300,
+      "C": {
+        "seed_acc": [
+          92.67,
+          90.33,
+          91.67
+        ],
+        "mean": 91.56,
+        "sd": 1.17
+      },
+      "all": {
+        "seed_acc": [
+          91.0,
+          92.67,
+          92.0
+        ],
+        "mean": 91.89,
+        "sd": 0.84
+      },
+      "diff_all_minus_C": 0.33,
+      "ci95": [
+        -1.33,
+        2.0
+      ],
+      "p_boot_two_sided": 0.7272
+    },
+    "test_ood": {
+      "n": 300,
+      "C": {
+        "seed_acc": [
+          45.33,
+          45.33,
+          31.33
+        ],
+        "mean": 40.67,
+        "sd": 8.08
+      },
+      "all": {
+        "seed_acc": [
+          41.33,
+          46.0,
+          42.0
+        ],
+        "mean": 43.11,
+        "sd": 2.52
+      },
+      "diff_all_minus_C": 2.44,
+      "ci95": [
+        -1.22,
+        6.11
+      ],
+      "p_boot_two_sided": 0.1726
+    },
+    "test_ood_strict": {
+      "n": 69,
+      "C": {
+        "seed_acc": [
+          59.42,
+          52.17,
+          49.28
+        ],
+        "mean": 53.62,
+        "sd": 5.23
+      },
+      "all": {
+        "seed_acc": [
+          53.62,
+          59.42,
+          50.72
+        ],
+        "mean": 54.59,
+        "sd": 4.43
+      },
+      "diff_all_minus_C": 0.97,
+      "ci95": [
+        -7.25,
+        9.18
+      ],
+      "p_boot_two_sided": 0.8378
+    },
+    "test_ood_covered": {
+      "n": 231,
+      "C": {
+        "seed_acc": [
+          41.13,
+          43.29,
+          25.97
+        ],
+        "mean": 36.8,
+        "sd": 9.43
+      },
+      "all": {
+        "seed_acc": [
+          37.66,
+          41.99,
+          39.39
+        ],
+        "mean": 39.68,
+        "sd": 2.18
+      },
+      "diff_all_minus_C": 2.89,
+      "ci95": [
+        -1.01,
+        6.93
+      ],
+      "p_boot_two_sided": 0.1432
+    }
+  }
+}

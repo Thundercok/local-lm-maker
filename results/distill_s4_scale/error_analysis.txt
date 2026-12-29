@@ -1,0 +1,65 @@
+OOD acc 74.0
+route_complex                42/42 correct
+command                      48/60 correct
+route_routine                16/48 correct
+abstain:needs_cloud_tools    11/15 correct
+route_cheap                  37/42 correct
+abstain:unsupported_task     14/15 correct
+abstain:ambiguous_request    10/15 correct
+route_local                  41/48 correct
+abstain:missing_argument     3/15 correct
+top confusions:
+  route_routine -> route_complex 14
+  route_routine -> abstain:needs_cloud_tools 8
+  route_routine -> route_cheap 6
+  abstain:missing_argument -> abstain:ambiguous_request 5
+  route_local -> route_complex 5
+  abstain:ambiguous_request -> abstain:missing_argument 4
+  route_routine -> /why 3
+  route_cheap -> route_complex 2
+  abstain:missing_argument -> abstain:unsupported_task 2
+  abstain:needs_cloud_tools -> route_complex 2
+  /cost -> route_local 1
+  /why -> route_cheap 1
+  abstain:missing_argument -> route_local 1
+  /help -> route_local 1
+  /cancel -> route_local 1
+sample errors:
+  /cost -> route_local | dollar usage breakdown
+  /why -> route_cheap | inspect unsupported statements
+  route_routine -> route_complex | write test coverage for audit logger
+  route_routine -> route_complex | update return type in internal/metrics.go
+  route_routine -> abstain:needs_cloud_tools | repair assertion error inside services/billing.ts
+  route_routine -> route_complex | extend pkg/scheduler.py to accept optional flag
+  route_routine -> /why | check why the rate governor fails on nil
+  abstain:missing_argument -> route_local | inspect
+  abstain:ambiguous_request -> abstain:missing_argument | patch that part somehow
+  abstain:missing_argument -> abstain:ambiguous_request | delete that route quickly
+  abstain:ambiguous_request -> abstain:missing_argument | resolve the other piece somehow
+  route_local -> route_complex | compare raft consensus and copy on write
+  /help -> route_local | show keyboard shortcuts and help
+  abstain:missing_argument -> abstain:ambiguous_request | kindly debug the class quickly
+  route_local -> route_complex | compare rope embedding and zero copy io
+  /cancel -> route_local | halt in-flight generation
+  route_local -> route_complex | compare consistent hashing and trie lookup
+  route_routine -> abstain:needs_cloud_tools | write test coverage for quota tracker
+  route_routine -> /why | check why the event dispatcher fails on nil
+  abstain:missing_argument -> abstain:ambiguous_request | inspect the helper quickly
+  abstain:missing_argument -> /log | could you view the helper
+  route_cheap -> abstain:needs_cloud_tools | list services/billing.ts
+  route_routine -> route_cheap | update return type in tests/test_scheduler.py
+  route_routine -> route_cheap | update return type in rat/watcher.py
+  route_cheap -> route_local | view modules/indexer.rs
+
+== teacher vs student on test_ood (diagnostic only) ==
+teacher 79.66666666666667 student 74.0 both right 193 student only 29 teacher only 46 both wrong 32
+student agrees with teacher 68.0
+route_complex                teacher 42/42  student 42/42
+command                      teacher 51/60  student 48/60
+route_routine                teacher 14/48  student 16/48
+abstain:needs_cloud_tools    teacher 15/15  student 11/15
+route_cheap                  teacher 38/42  student 37/42
+abstain:unsupported_task     teacher 12/15  student 14/15
+abstain:ambiguous_request    teacher 15/15  student 10/15
+route_local                  teacher 48/48  student 41/48
+abstain:missing_argument     teacher 4/15  student 3/15

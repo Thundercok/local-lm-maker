@@ -92,12 +92,10 @@ def test_loop_report_plus_minus_is_sample_sd_over_seeds(tmp_path: Path):
     assert "| 56.3 (n=1) |" in row8 + " "
 
 
-@pytest.mark.xfail(strict=True, reason="TL-03: raw distill/loop results live in git-ignored runs/; needs a committed results/ snapshot")
 def test_headline_numbers_have_committed_raw_results():
-    """REPORT.md says every number is copied from git-ignored runs/. A claim needs its raw file in git
-    (finding TL-03). Fails until a results/ snapshot (per-arm result.json + sha256) is committed."""
-    text = Path("docs/REPORT.md").read_text(encoding="utf-8")
-    cited = sorted(set(re.findall(r"`(runs/[^`]+)`", text)))
-    assert cited, "expected the report to cite runs/ files"
-    missing = [c for c in cited if not Path(c).exists() and not Path(c.replace("runs/", "results/", 1)).exists()]
+    """REPORT.md and RECIPE.md cite git-ignored runs/ files. Each claim needs its file in the committed results/
+    snapshot (finding TL-03; `python -m tool_lm.distill.snapshot`). A local runs/ copy does not count."""
+    cited = sorted({c for doc in DOCS for c in re.findall(r"`(runs/[^`]+)`", doc.read_text(encoding="utf-8"))})
+    assert cited, "expected the docs to cite runs/ files"
+    missing = [c for c in cited if not Path(c.replace("runs/", "results/", 1)).exists()]
     assert not missing, f"{len(missing)} cited result files are not in the repo: {missing[:5]}"

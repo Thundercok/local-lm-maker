@@ -1,0 +1,10 @@
+{
+ "k": 5,
+ "temp": 0.7,
+ "top_p": 0.95,
+ "seed": 12,
+ "batch": 8,
+ "spec": "spec.py spec_text() (current)",
+ "per_label": 2,
+ "gpu_seconds_this_run": 696.9
+}

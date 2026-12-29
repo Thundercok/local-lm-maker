@@ -1,0 +1,19 @@
+{"source": "put a retry with backoff around the pdf exporter", "cand": "implement retry logic with backoff for the pdf export process", "why": "lost_module"}
+{"source": "put a retry with backoff around the pdf exporter", "cand": "introduce retry mechanism with backoff for the pdf export task", "why": "lost_module"}
+{"source": "figure out why the playlist shuffler sometimes gives back None", "cand": "The playlist shuffler sometimes gives None\u2014why is that happening?", "why": "non_ascii"}
+{"source": "the weather fetcher times out too early, lengthen the timeout and fix it", "cand": "The weather fetcher is timing out prematurely\u2014can you increase the timeout value and correct the behavior?", "why": "non_ascii"}
+{"source": "fix the off by one error in the loyalty points calculator", "cand": "Fix the off-by-one error in the loyalty points calculation function.", "why": "lost_module"}
+{"source": "fix the off by one error in the sitemap builder", "cand": "I'm encountering an off-by-one error in the sitemap builder\u2014how do I fix it?", "why": "non_ascii"}
+{"source": "fix the broken assertion inside cmd/exporter/run.go", "cand": "I'm seeing a broken assertion in cmd/exporter/run.go\u2014can you fix it?", "why": "non_ascii"}
+{"source": "add paging support to lib/shipping/rates.py", "cand": "I need to add pagination support to the rates.py file in the shipping lib", "why": "lost_path"}
+{"source": "hunt down the deadlock between the loyalty points calculator and tests/test_rates.py", "cand": "I'm encountering a deadlock between the loyalty points calculator and tests/test_rates.py\u2014how can I fix it?", "why": "non_ascii"}
+{"source": "hunt down the deadlock between the loyalty points calculator and tests/test_rates.py", "cand": "I'm stuck with a deadlock between the loyalty points calculator and tests/test_rates.py\u2014can you assist?", "why": "non_ascii"}
+{"source": "split the weather fetcher out into a separate service", "cand": "I need the weather fetching logic moved to a separate service.", "why": "lost_module"}
+{"source": "investigate the latency regression in the pdf exporter", "cand": "I'm noticing higher latency in the pdf exporter\u2014can you check what's causing it?", "why": "non_ascii"}
+{"source": "debug the race condition in the receipt scanner", "cand": "I'm encountering a race condition in the receipt scanner\u2014how do I debug it?", "why": "non_ascii"}
+{"source": "open api/v3/receipts.py", "cand": "Can you open the receipts.py file located in the api/v3 directory?", "why": "lost_path"}
+{"source": "open api/v3/receipts.py", "cand": "Please open the receipts.py file in the api/v3 directory.", "why": "lost_path"}
+{"source": "open api/v3/receipts.py", "cand": "Could you open the receipts.py file from the api/v3 folder?", "why": "lost_path"}
+{"source": "open api/v3/receipts.py", "cand": "I need you to open the receipts.py file in the api/v3 directory.", "why": "lost_path"}
+{"source": "fix whatever is wrong there", "cand": "There's something wrong there\u2014fix it.", "why": "non_ascii"}
+{"source": "improve that thing", "cand": "make that better", "why": "test_duplicate"}

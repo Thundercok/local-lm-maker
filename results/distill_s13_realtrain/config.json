@@ -1,0 +1,16 @@
+{
+ "stage": 13,
+ "fixed_before_training": "Stage 13: train the student on REAL RAT traffic, labelled automatically (logged outcomes, then teacher votes).\n\nPrivate data: reads RAT's logs read-only; writes only under the git-ignored runs/distill_s13_realtrain/; prints counts\nonly. No human labels of any kind.\n\nFixed before training (written with the split, before any teacher run or fit):\n  items     every distinct typed prompt in routing.jsonl (stage-12 filters and redaction, real_v1 prompts included),\n            plus prompts longer than RAT's 200-char snippet recovered in full from sessions/*.jsonl, plus distinct slash\n            inputs from wakeup_input_history whose command is one of the spec's 30. Deduplicated on key(), first time wins.\n  split     by time of first occurrence: oldest 70% train, next 10% val, newest 20% test. Stage-12 frozen prompts are\n            dropped from train and val (kept if in test). Test sha256 frozen at split time.\n  labels    outcome first: slash input -> its command; agent diff (stage-12 rule: 1 file & <=10 lines cheap, >=4 files or\n            >=100 lines complex, else routine); RAT escalated the turn (\"[Escalated from ...]\" resend) -> at least\n            route_routine. No outcome -> teacher (Qwen3-8B-4bit, label.py prompt, 5 samples, temp 0.7) majority if >=4/5.\n            Else unlabelled (not used).\n  offered   a reply that is word for word one of the options RAT just offered is handled by a rule (route as a\n            continuation of the previous turn); kept out of student train/test, reported separately.\n  arms      a0 (base), final (stage-11 recipe), real (real train only), real_syn (final's data + real train).\n            wd picked on real val for real/real_syn, on synthetic val for a0/final (as before).\n  tau       per arm on real val: the lowest max-prob threshold whose covered val items are >= 90% correct (ties: most\n            coverage); none if no threshold reaches it.\n  scoring   once on test (non-offered, labelled): exact accuracy (primary, McNemar vs final); repo recall and exact tier\n            on outcome-labelled; slash accuracy; agreement with teacher-labelled; tau coverage and covered accuracy;\n            full vs truncated text for prompts > 200 chars.\n\n  python -m tool_lm.distill.stage13 split\n  python -m tool_lm.distill.stage13 teacher        # GPU, resumable\n  python -m tool_lm.distill.stage13 run\n",
+ "test_sha256": "9f245b8c0eb054dbf62a96bcbef8d228157b0711be5de0b894c9b85954d9109d",
+ "teacher": {
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "k": 5,
+  "temp": 0.7,
+  "top_p": 0.95,
+  "seed": 13,
+  "min_votes": 4,
+  "input_chars_cap": 2000
+ },
+ "tau_rule": "lowest max-prob threshold with >=90% accuracy on covered real-val items",
+ "note": "teacher input cap added after a GPU OOM at sample 568, before any fit or score"
+}

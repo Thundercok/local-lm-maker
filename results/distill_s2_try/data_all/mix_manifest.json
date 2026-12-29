@@ -1,0 +1,7 @@
+{
+  "base": "runs/distill_s1_qwen3_8b/data_mix",
+  "teacher_file": "runs/distill_s2_try/select/pool_scored.jsonl",
+  "n_orig": 7122,
+  "n_teacher": 1439,
+  "seed": 42
+}

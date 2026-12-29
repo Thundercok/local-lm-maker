@@ -1,0 +1,34 @@
+{
+  "args": {
+    "data_dir": "tool_lm/data/splits_v2",
+    "out_dir": "runs/distill_s1_qwen3_8b/teacher",
+    "teacher": "mlx-community/Qwen3-8B-4bit",
+    "k": 6,
+    "limit": 800,
+    "batch": 16,
+    "temp": 0.8,
+    "max_tokens": 160,
+    "seed": 42
+  },
+  "git_sha": "d24912b",
+  "n_sources": 800,
+  "n_kept": 4722,
+  "reject_reasons": {
+    "non_ascii": 2,
+    "duplicate": 47,
+    "copy": 4,
+    "lost_path": 8,
+    "new_path": 1
+  },
+  "teacher_prompt_tokens": 93167,
+  "teacher_generated_tokens": 54008,
+  "teacher_gpu_seconds": 3365.4,
+  "kept_by_bucket": {
+    "command": 899,
+    "route_local": 696,
+    "route_routine": 814,
+    "route_cheap": 606,
+    "route_complex": 645,
+    "abstain": 1062
+  }
+}

@@ -1,0 +1,300 @@
+{"input": "create a note called date night in School", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"School\",\"title\":\"date night\"}}", "kind": "create_note+opt"}
+{"input": "book a flight to Berlin", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hey turn the volume to 25", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "put sprint planning on the calendar today", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"sprint planning\"}}", "kind": "create_event"}
+{"input": "volume 95", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":95}}", "kind": "set_volume"}
+{"input": "timer for 48 min", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":48}}", "kind": "set_timer"}
+{"input": "hey on tuesday at 4pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "make a note titled sprint planning", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"sprint planning\"}}", "kind": "create_note"}
+{"input": "display slides_final.txt please", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"slides_final.txt\"}}", "kind": "open_file"}
+{"input": "open the Mail app", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Mail\"}}", "kind": "open_app"}
+{"input": "hey remind me to back up the laptop please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "can you move roadmap.csv into the School folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"School\",\"path\":\"roadmap.csv\"}}", "kind": "move_file"}
+{"input": "hey pull up readme.pdf please", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"readme.pdf\"}}", "kind": "open_file"}
+{"input": "reminder: email the landlord on saturday thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"email the landlord\"}}", "kind": "set_reminder"}
+{"input": "open contacts.txt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"contacts.txt\"}}", "kind": "open_file"}
+{"input": "hey volume 5", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":5}}", "kind": "set_volume"}
+{"input": "open the Zoom app", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zoom\"}}", "kind": "open_app"}
+{"input": "52 pounds in kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":52}}", "kind": "convert_units"}
+{"input": "please open readme.pdf please", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"readme.pdf\"}}", "kind": "open_file"}
+{"input": "search for insurance papers", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"insurance papers\"}}", "kind": "search_files"}
+{"input": "can you put essay.csv in Documents", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"essay.csv\"}}", "kind": "move_file"}
+{"input": "convert 51 miles", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "hey show me essay.txt please", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"essay.txt\"}}", "kind": "open_file"}
+{"input": "can you start a note named sprint planning thanks", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"sprint planning\"}}", "kind": "create_note"}
+{"input": "on sunday at 7:45am", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "hey open Mail", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Mail\"}}", "kind": "open_app"}
+{"input": "hey turn the volume to 35 thanks", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "hey schedule piano lesson on sunday please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"piano lesson\"}}", "kind": "create_event"}
+{"input": "remind me to renew my passport", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "42 minute timer for pizza please", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pizza\",\"minutes\":42}}", "kind": "set_timer+opt"}
+{"input": "create an event grocery run on tuesday thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"title\":\"grocery run\"}}", "kind": "create_event"}
+{"input": "hey start a 52 minute timer for nap", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"nap\",\"minutes\":52}}", "kind": "set_timer+opt"}
+{"input": "hey on wednesday at 8pm", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "change the volume to 25 percent", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "can you remind me to charge the scooter", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "start a 48 minute timer for workout", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":48}}", "kind": "set_timer+opt"}
+{"input": "launch Mail", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Mail\"}}", "kind": "open_app"}
+{"input": "please set a timer for 50 minutes for nap", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"nap\",\"minutes\":50}}", "kind": "set_timer+opt"}
+{"input": "make a new note in Documents", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "convert that to km", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "please move contacts.pdf into the Downloads folder please", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"contacts.pdf\"}}", "kind": "move_file"}
+{"input": "please set a reminder to renew my passport tomorrow please", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tomorrow\",\"text\":\"renew my passport\"}}", "kind": "set_reminder"}
+{"input": "can you do it again thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "55 pounds in kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":55}}", "kind": "convert_units"}
+{"input": "can you put pitch_deck.pdf in Documents thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"pitch_deck.pdf\"}}", "kind": "move_file"}
+{"input": "remind me in 44 minutes to pizza thanks", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pizza\",\"minutes\":44}}", "kind": "set_timer+opt"}
+{"input": "please 49 miles in km please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":49}}", "kind": "convert_units"}
+{"input": "find files about vacation videos inside the Downloads folder", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Downloads\",\"query\":\"vacation videos\"}}", "kind": "search_files+opt"}
+{"input": "please can you sort that out please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "can you remind me to charge the scooter on friday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"charge the scooter\"}}", "kind": "set_reminder"}
+{"input": "can you remind me to renew my passport", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "can you move slides_final.csv", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "please start Preview please", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Preview\"}}", "kind": "open_app"}
+{"input": "book a flight to Lima please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "remind me in 43 minutes to nap", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"nap\",\"minutes\":43}}", "kind": "set_timer+opt"}
+{"input": "can you book a flight to Lima", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "find files about old resumes inside the School folder", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"School\",\"query\":\"old resumes\"}}", "kind": "search_files+opt"}
+{"input": "add piano lesson to my calendar on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"piano lesson\"}}", "kind": "create_event"}
+{"input": "can you put slides_final.pdf in Documents thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"slides_final.pdf\"}}", "kind": "move_file"}
+{"input": "date night on thursday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "find files about gym schedule please", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"gym schedule\"}}", "kind": "search_files"}
+{"input": "hey open the document please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "please set volume to 75", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":75}}", "kind": "set_volume"}
+{"input": "can you create a note called piano lesson", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"piano lesson\"}}", "kind": "create_note"}
+{"input": "53 pounds in kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":53}}", "kind": "convert_units"}
+{"input": "tomorrow at 8pm please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "book a flight to Lima thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "start Zoom thanks", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zoom\"}}", "kind": "open_app"}
+{"input": "hey move it to Documents", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "move it to School thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "convert 35 pounds to kg thanks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":35}}", "kind": "convert_units"}
+{"input": "find files about gym schedule thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"gym schedule\"}}", "kind": "search_files"}
+{"input": "please set a timer for 50 minutes please", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":50}}", "kind": "set_timer"}
+{"input": "hey move playlist.csv to Downloads please", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"playlist.csv\"}}", "kind": "move_file"}
+{"input": "hey put sprint planning on the calendar on sunday at 7:45am thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"time\":\"7:45am\",\"title\":\"sprint planning\"}}", "kind": "create_event+opt"}
+{"input": "please open contacts.txt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"contacts.txt\"}}", "kind": "open_file"}
+{"input": "find files about old resumes", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"old resumes\"}}", "kind": "search_files"}
+{"input": "41 miles in km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":41}}", "kind": "convert_units"}
+{"input": "convert 33 pounds to kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":33}}", "kind": "convert_units"}
+{"input": "reminder: email the landlord on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"email the landlord\"}}", "kind": "set_reminder"}
+{"input": "how many kg is 37 pounds please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":37}}", "kind": "convert_units"}
+{"input": "set a timer for 44 minutes called workout", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":44}}", "kind": "set_timer+opt"}
+{"input": "move pitch_deck.pdf into the Downloads folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"pitch_deck.pdf\"}}", "kind": "move_file"}
+{"input": "please look for old resumes", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"old resumes\"}}", "kind": "search_files"}
+{"input": "open pitch_deck.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"pitch_deck.pdf\"}}", "kind": "open_file"}
+{"input": "hey open Mail thanks", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Mail\"}}", "kind": "open_app"}
+{"input": "can you call Sara", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "please pull up notes_week3.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_week3.pdf\"}}", "kind": "open_file"}
+{"input": "hey make a note titled grocery run in Downloads", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Downloads\",\"title\":\"grocery run\"}}", "kind": "create_note+opt"}
+{"input": "remind me to charge the scooter on tuesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"charge the scooter\"}}", "kind": "set_reminder"}
+{"input": "can you set a reminder to charge the scooter on saturday at 8pm thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"charge the scooter\",\"time\":\"8pm\"}}", "kind": "set_reminder+opt"}
+{"input": "please what's the weather on tuesday thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "please create an event date night on thursday thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"title\":\"date night\"}}", "kind": "create_event"}
+{"input": "33 pounds in kg", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":33}}", "kind": "convert_units"}
+{"input": "create an event grocery run on tuesday at 4pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"time\":\"4pm\",\"title\":\"grocery run\"}}", "kind": "create_event+opt"}
+{"input": "schedule piano lesson on friday at 7:45am", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"7:45am\",\"title\":\"piano lesson\"}}", "kind": "create_event+opt"}
+{"input": "hey put roadmap.pdf in Documents", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"roadmap.pdf\"}}", "kind": "move_file"}
+{"input": "book a flight to Lima", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "display contacts.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"contacts.csv\"}}", "kind": "open_file"}
+{"input": "hey new note interview prep", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"interview prep\"}}", "kind": "create_note"}
+{"input": "start Zoom please", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zoom\"}}", "kind": "open_app"}
+{"input": "please timer for 43 min thanks", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":43}}", "kind": "set_timer"}
+{"input": "please start a 41 minute timer", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":41}}", "kind": "set_timer"}
+{"input": "reminder: renew my passport on sunday at 4pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"renew my passport\",\"time\":\"4pm\"}}", "kind": "set_reminder+opt"}
+{"input": "46 minute timer", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":46}}", "kind": "set_timer"}
+{"input": "hey show me notes_week3.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_week3.csv\"}}", "kind": "open_file"}
+{"input": "remind me to renew my passport on saturday at 4pm thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"renew my passport\",\"time\":\"4pm\"}}", "kind": "set_reminder+opt"}
+{"input": "can you open notes_week3.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_week3.pdf\"}}", "kind": "open_file"}
+{"input": "convert 55 pounds to kg please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":55}}", "kind": "convert_units"}
+{"input": "can you set volume to 75", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":75}}", "kind": "set_volume"}
+{"input": "create an event doctor visit on saturday please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"title\":\"doctor visit\"}}", "kind": "create_event"}
+{"input": "open Slack", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}", "kind": "open_app"}
+{"input": "schedule interview prep tomorrow at 8pm thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"time\":\"8pm\",\"title\":\"interview prep\"}}", "kind": "create_event+opt"}
+{"input": "set a timer for 52 minutes for pizza please", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pizza\",\"minutes\":52}}", "kind": "set_timer+opt"}
+{"input": "please create an event piano lesson on wednesday at 4pm please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"4pm\",\"title\":\"piano lesson\"}}", "kind": "create_event+opt"}
+{"input": "can you remind me in 53 minutes to workout", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":53}}", "kind": "set_timer+opt"}
+{"input": "hey convert 34 miles", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "search my files for gym schedule thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"gym schedule\"}}", "kind": "search_files"}
+{"input": "start a 49 minute timer called nap", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"nap\",\"minutes\":49}}", "kind": "set_timer+opt"}
+{"input": "60 pounds in kg please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":60}}", "kind": "convert_units"}
+{"input": "open the Preview app thanks", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Preview\"}}", "kind": "open_app"}
+{"input": "please schedule grocery run on monday thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"grocery run\"}}", "kind": "create_event"}
+{"input": "email Sara the report", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hey set volume to 45 please", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":45}}", "kind": "set_volume"}
+{"input": "hey how many km is 54 miles please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":54}}", "kind": "convert_units"}
+{"input": "launch Slack", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}", "kind": "open_app"}
+{"input": "remind me to renew my passport on sunday at 4pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"renew my passport\",\"time\":\"4pm\"}}", "kind": "set_reminder+opt"}
+{"input": "can you open Zoom", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zoom\"}}", "kind": "open_app"}
+{"input": "add doctor visit to my calendar on wednesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"doctor visit\"}}", "kind": "create_event"}
+{"input": "hey open notes_week3.pdf please", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_week3.pdf\"}}", "kind": "open_file"}
+{"input": "hey email Sara the report", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "can you new note piano lesson thanks", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"piano lesson\"}}", "kind": "create_note"}
+{"input": "hey how many kg is 54 pounds", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":54}}", "kind": "convert_units"}
+{"input": "can you move readme.txt to Documents please", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"readme.txt\"}}", "kind": "move_file"}
+{"input": "hey make a note titled interview prep thanks", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"interview prep\"}}", "kind": "create_note"}
+{"input": "hey 57 pounds in kg please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":57}}", "kind": "convert_units"}
+{"input": "add date night to my calendar tomorrow thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"date night\"}}", "kind": "create_event"}
+{"input": "open that file thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:open_file"}
+{"input": "hey pull up roadmap.pdf thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"roadmap.pdf\"}}", "kind": "open_file"}
+{"input": "make a new note in School please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "email Marco the report", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "create an event piano lesson tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"piano lesson\"}}", "kind": "create_event"}
+{"input": "please open Slack", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}", "kind": "open_app"}
+{"input": "please remind me to email the landlord on sunday thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"sunday\",\"text\":\"email the landlord\"}}", "kind": "set_reminder"}
+{"input": "please move slides_final.pdf", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "hey look for vacation videos thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"vacation videos\"}}", "kind": "search_files"}
+{"input": "create a note called doctor visit thanks", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"doctor visit\"}}", "kind": "create_note"}
+{"input": "put notes_week3.pdf in School please", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"School\",\"path\":\"notes_week3.pdf\"}}", "kind": "move_file"}
+{"input": "move pitch_deck.csv to School", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"School\",\"path\":\"pitch_deck.csv\"}}", "kind": "move_file"}
+{"input": "can you search for old resumes", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"old resumes\"}}", "kind": "search_files"}
+{"input": "new note sprint planning please", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"sprint planning\"}}", "kind": "create_note"}
+{"input": "can you create an event piano lesson on monday at 4pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"4pm\",\"title\":\"piano lesson\"}}", "kind": "create_event+opt"}
+{"input": "reminder: email the landlord on monday at 7:45am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"email the landlord\",\"time\":\"7:45am\"}}", "kind": "set_reminder+opt"}
+{"input": "can you reminder: book a haircut on tuesday at 7:45am please", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"book a haircut\",\"time\":\"7:45am\"}}", "kind": "set_reminder+opt"}
+{"input": "can you schedule grocery run on friday at 8pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"friday\",\"time\":\"8pm\",\"title\":\"grocery run\"}}", "kind": "create_event+opt"}
+{"input": "convert that to kg thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "search for gym schedule inside the Downloads folder thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Downloads\",\"query\":\"gym schedule\"}}", "kind": "search_files+opt"}
+{"input": "36 miles in km please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":36}}", "kind": "convert_units"}
+{"input": "please convert 33 miles to km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":33}}", "kind": "convert_units"}
+{"input": "hey search for old resumes", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"old resumes\"}}", "kind": "search_files"}
+{"input": "hey search for vacation videos please", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"vacation videos\"}}", "kind": "search_files"}
+{"input": "pull up playlist.pdf thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"playlist.pdf\"}}", "kind": "open_file"}
+{"input": "hey put interview prep on the calendar on sunday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"sunday\",\"title\":\"interview prep\"}}", "kind": "create_event"}
+{"input": "new note grocery run inside the Documents folder", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Documents\",\"title\":\"grocery run\"}}", "kind": "create_note+opt"}
+{"input": "can you what's the weather on monday please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "hey display essay.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"essay.pdf\"}}", "kind": "open_file"}
+{"input": "can you set a timer for 51 minutes for workout thanks", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":51}}", "kind": "set_timer+opt"}
+{"input": "set volume to 65 thanks", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":65}}", "kind": "set_volume"}
+{"input": "reminder: charge the scooter on thursday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"thursday\",\"text\":\"charge the scooter\"}}", "kind": "set_reminder"}
+{"input": "remind me to back up the laptop on tuesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"back up the laptop\"}}", "kind": "set_reminder"}
+{"input": "put roadmap.pdf in Downloads", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"roadmap.pdf\"}}", "kind": "move_file"}
+{"input": "put pitch_deck.txt in Documents", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"pitch_deck.txt\"}}", "kind": "move_file"}
+{"input": "please move slides_final.csv", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:move_file"}
+{"input": "hey move playlist.pdf into the Documents folder", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"playlist.pdf\"}}", "kind": "move_file"}
+{"input": "hey pull up readme.pdf thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"readme.pdf\"}}", "kind": "open_file"}
+{"input": "hey change the volume to 5 percent", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":5}}", "kind": "set_volume"}
+{"input": "set volume to 95", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":95}}", "kind": "set_volume"}
+{"input": "set a timer for 47 minutes for pizza thanks", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"pizza\",\"minutes\":47}}", "kind": "set_timer+opt"}
+{"input": "volume 35 please", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "hey remind me on thursday", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "make a new note in School", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "create an event sprint planning on wednesday at 4pm please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"time\":\"4pm\",\"title\":\"sprint planning\"}}", "kind": "create_event+opt"}
+{"input": "remind me to email the landlord on tuesday at 7:45am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"email the landlord\",\"time\":\"7:45am\"}}", "kind": "set_reminder+opt"}
+{"input": "call Sara", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "how many km is 45 miles please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":45}}", "kind": "convert_units"}
+{"input": "please how many km is 59 miles thanks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":59}}", "kind": "convert_units"}
+{"input": "please create an event date night", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "hey find files about old resumes inside the School folder thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"School\",\"query\":\"old resumes\"}}", "kind": "search_files+opt"}
+{"input": "hey start Preview", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Preview\"}}", "kind": "open_app"}
+{"input": "create a note called piano lesson please", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"piano lesson\"}}", "kind": "create_note"}
+{"input": "can you set a reminder to book a haircut today", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"book a haircut\"}}", "kind": "set_reminder"}
+{"input": "please reminder: back up the laptop on monday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"back up the laptop\"}}", "kind": "set_reminder"}
+{"input": "turn the volume to 25", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "how many kg is 43 pounds please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":43}}", "kind": "convert_units"}
+{"input": "search my files for logo files", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"logo files\"}}", "kind": "search_files"}
+{"input": "please volume 65 thanks", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":65}}", "kind": "set_volume"}
+{"input": "look for logo files", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"logo files\"}}", "kind": "search_files"}
+{"input": "42 miles in km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":42}}", "kind": "convert_units"}
+{"input": "43 minute timer", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":43}}", "kind": "set_timer"}
+{"input": "look for vacation videos in Downloads", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Downloads\",\"query\":\"vacation videos\"}}", "kind": "search_files+opt"}
+{"input": "set a reminder to charge the scooter on friday please", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"friday\",\"text\":\"charge the scooter\"}}", "kind": "set_reminder"}
+{"input": "hey search for vacation videos inside the Downloads folder", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Downloads\",\"query\":\"vacation videos\"}}", "kind": "search_files+opt"}
+{"input": "hey post this on twitter please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "change the volume to 65 percent please", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":65}}", "kind": "set_volume"}
+{"input": "hey start a note named piano lesson please", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"piano lesson\"}}", "kind": "create_note"}
+{"input": "look for insurance papers inside the School folder please", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"School\",\"query\":\"insurance papers\"}}", "kind": "search_files+opt"}
+{"input": "remind me in 47 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":47}}", "kind": "set_timer"}
+{"input": "search for insurance papers inside the Documents folder please", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Documents\",\"query\":\"insurance papers\"}}", "kind": "search_files+opt"}
+{"input": "timer for 54 min", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":54}}", "kind": "set_timer"}
+{"input": "hey how many km is 60 miles please", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":60}}", "kind": "convert_units"}
+{"input": "please reminder: renew my passport on saturday at 8pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"renew my passport\",\"time\":\"8pm\"}}", "kind": "set_reminder+opt"}
+{"input": "hey remind me in 49 minutes to workout", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":49}}", "kind": "set_timer+opt"}
+{"input": "put pitch_deck.csv in Downloads thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"pitch_deck.csv\"}}", "kind": "move_file"}
+{"input": "reminder: book a haircut on saturday at 4pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"saturday\",\"text\":\"book a haircut\",\"time\":\"4pm\"}}", "kind": "set_reminder+opt"}
+{"input": "add sprint planning to my calendar on monday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"title\":\"sprint planning\"}}", "kind": "create_event"}
+{"input": "remind me to book a haircut", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "volume 55", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":55}}", "kind": "set_volume"}
+{"input": "remind me on thursday thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "can you put grocery run on the calendar on tuesday at 8pm", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tuesday\",\"time\":\"8pm\",\"title\":\"grocery run\"}}", "kind": "create_event+opt"}
+{"input": "hey convert 54 miles to km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":54}}", "kind": "convert_units"}
+{"input": "please create a note called piano lesson", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"piano lesson\"}}", "kind": "create_note"}
+{"input": "timer for 53 min", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":53}}", "kind": "set_timer"}
+{"input": "set a timer for 44 minutes for workout", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":44}}", "kind": "set_timer+opt"}
+{"input": "can you do the usual please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"ambiguous_request\"}}", "kind": "ambiguous"}
+{"input": "can you open up essay.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"essay.csv\"}}", "kind": "open_file"}
+{"input": "can you create an event interview prep thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "put grocery run on the calendar today", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"today\",\"title\":\"grocery run\"}}", "kind": "create_event"}
+{"input": "reminder: back up the laptop on tuesday at 7:45am", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"tuesday\",\"text\":\"back up the laptop\",\"time\":\"7:45am\"}}", "kind": "set_reminder+opt"}
+{"input": "can you make a new note in School", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_note"}
+{"input": "convert that to km thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:convert_units"}
+{"input": "remind me to charge the scooter on monday thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"charge the scooter\"}}", "kind": "set_reminder"}
+{"input": "please move readme.csv into the Downloads folder thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Downloads\",\"path\":\"readme.csv\"}}", "kind": "move_file"}
+{"input": "please open the Preview app", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Preview\"}}", "kind": "open_app"}
+{"input": "set a timer for 42 minutes", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":42}}", "kind": "set_timer"}
+{"input": "search in School", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:search_files"}
+{"input": "hey put doctor visit on the calendar on wednesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"doctor visit\"}}", "kind": "create_event"}
+{"input": "hey email Marco the report", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "please new note date night inside the Downloads folder thanks", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"Downloads\",\"title\":\"date night\"}}", "kind": "create_note+opt"}
+{"input": "remind me to back up the laptop", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_reminder"}
+{"input": "book a flight to Berlin thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "please schedule an event today", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "look for insurance papers in School", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"School\",\"query\":\"insurance papers\"}}", "kind": "search_files+opt"}
+{"input": "please change the volume to 5 percent", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":5}}", "kind": "set_volume"}
+{"input": "find files about gym schedule in Documents", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"Documents\",\"query\":\"gym schedule\"}}", "kind": "search_files+opt"}
+{"input": "please set volume to 25", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":25}}", "kind": "set_volume"}
+{"input": "change the volume to 15 percent please", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":15}}", "kind": "set_volume"}
+{"input": "can you convert 31 miles to km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":31}}", "kind": "convert_units"}
+{"input": "please pull up playlist.csv thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"playlist.csv\"}}", "kind": "open_file"}
+{"input": "create an event doctor visit on thursday at 4pm thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"thursday\",\"time\":\"4pm\",\"title\":\"doctor visit\"}}", "kind": "create_event+opt"}
+{"input": "can you start Preview", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Preview\"}}", "kind": "open_app"}
+{"input": "convert 44 pounds to kg thanks", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"pounds\",\"to_unit\":\"kg\",\"value\":44}}", "kind": "convert_units"}
+{"input": "email Sara the report please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "start a timer for nap", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "please put contacts.txt in Documents thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"Documents\",\"path\":\"contacts.txt\"}}", "kind": "move_file"}
+{"input": "start a 50 minute timer thanks", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":50}}", "kind": "set_timer"}
+{"input": "can you search for logo files", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"logo files\"}}", "kind": "search_files"}
+{"input": "show me readme.txt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"readme.txt\"}}", "kind": "open_file"}
+{"input": "please set a reminder to back up the laptop on wednesday", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"back up the laptop\"}}", "kind": "set_reminder"}
+{"input": "open notes_week3.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"notes_week3.pdf\"}}", "kind": "open_file"}
+{"input": "hey schedule sprint planning on saturday at 7:45am thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"time\":\"7:45am\",\"title\":\"sprint planning\"}}", "kind": "create_event+opt"}
+{"input": "open Mail please", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Mail\"}}", "kind": "open_app"}
+{"input": "search my files for vacation videos", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"vacation videos\"}}", "kind": "search_files"}
+{"input": "please show me pitch_deck.pdf", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"pitch_deck.pdf\"}}", "kind": "open_file"}
+{"input": "reminder: email the landlord on wednesday at 8pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"wednesday\",\"text\":\"email the landlord\",\"time\":\"8pm\"}}", "kind": "set_reminder+opt"}
+{"input": "pull up essay.csv thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"essay.csv\"}}", "kind": "open_file"}
+{"input": "make a note titled doctor visit", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"doctor visit\"}}", "kind": "create_note"}
+{"input": "please timer for 45 min for nap", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"nap\",\"minutes\":45}}", "kind": "set_timer+opt"}
+{"input": "open the Slack app please", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Slack\"}}", "kind": "open_app"}
+{"input": "pull up roadmap.txt", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"roadmap.txt\"}}", "kind": "open_file"}
+{"input": "put sprint planning on the calendar on monday at 8pm thanks", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"monday\",\"time\":\"8pm\",\"title\":\"sprint planning\"}}", "kind": "create_event+opt"}
+{"input": "hey open playlist.csv thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"playlist.csv\"}}", "kind": "open_file"}
+{"input": "put date night on the calendar tomorrow", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"date night\"}}", "kind": "create_event"}
+{"input": "hey put interview prep on the calendar on saturday at 7:45am please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"saturday\",\"time\":\"7:45am\",\"title\":\"interview prep\"}}", "kind": "create_event+opt"}
+{"input": "can you set the volume please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_volume"}
+{"input": "turn the volume to 35", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":35}}", "kind": "set_volume"}
+{"input": "can you reminder: email the landlord today thanks", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"today\",\"text\":\"email the landlord\"}}", "kind": "set_reminder"}
+{"input": "search for old resumes please", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"old resumes\"}}", "kind": "search_files"}
+{"input": "put interview prep on the calendar on wednesday", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"wednesday\",\"title\":\"interview prep\"}}", "kind": "create_event"}
+{"input": "new note interview prep inside the School folder", "target": "{\"tool\":\"create_note\",\"args\":{\"folder\":\"School\",\"title\":\"interview prep\"}}", "kind": "create_note+opt"}
+{"input": "can you start a timer for workout thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:set_timer"}
+{"input": "please start Zoom", "target": "{\"tool\":\"open_app\",\"args\":{\"app\":\"Zoom\"}}", "kind": "open_app"}
+{"input": "book a flight to Berlin please", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "put interview prep on the calendar tomorrow please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"interview prep\"}}", "kind": "create_event"}
+{"input": "reminder: charge the scooter on monday at 4pm", "target": "{\"tool\":\"set_reminder\",\"args\":{\"day\":\"monday\",\"text\":\"charge the scooter\",\"time\":\"4pm\"}}", "kind": "set_reminder+opt"}
+{"input": "please 33 miles in km", "target": "{\"tool\":\"convert_units\",\"args\":{\"from_unit\":\"miles\",\"to_unit\":\"km\",\"value\":33}}", "kind": "convert_units"}
+{"input": "new note date night please", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"date night\"}}", "kind": "create_note"}
+{"input": "start a 44 minute timer please", "target": "{\"tool\":\"set_timer\",\"args\":{\"minutes\":44}}", "kind": "set_timer"}
+{"input": "hey create an event doctor visit", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "can you look for vacation videos please", "target": "{\"tool\":\"search_files\",\"args\":{\"query\":\"vacation videos\"}}", "kind": "search_files"}
+{"input": "set volume to 65", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":65}}", "kind": "set_volume"}
+{"input": "create an event grocery run", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"missing_argument\"}}", "kind": "missing:create_event"}
+{"input": "please look for vacation videos inside the School folder thanks", "target": "{\"tool\":\"search_files\",\"args\":{\"folder\":\"School\",\"query\":\"vacation videos\"}}", "kind": "search_files+opt"}
+{"input": "set volume to 75 thanks", "target": "{\"tool\":\"set_volume\",\"args\":{\"level\":75}}", "kind": "set_volume"}
+{"input": "hey show me pitch_deck.csv", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"pitch_deck.csv\"}}", "kind": "open_file"}
+{"input": "timer for 53 min called workout please", "target": "{\"tool\":\"set_timer\",\"args\":{\"label\":\"workout\",\"minutes\":53}}", "kind": "set_timer+opt"}
+{"input": "open up contacts.pdf thanks", "target": "{\"tool\":\"open_file\",\"args\":{\"path\":\"contacts.pdf\"}}", "kind": "open_file"}
+{"input": "create an event date night tomorrow please", "target": "{\"tool\":\"create_event\",\"args\":{\"day\":\"tomorrow\",\"title\":\"date night\"}}", "kind": "create_event"}
+{"input": "can you make a note titled interview prep please", "target": "{\"tool\":\"create_note\",\"args\":{\"title\":\"interview prep\"}}", "kind": "create_note"}
+{"input": "call Sara thanks", "target": "{\"tool\":\"abstain\",\"args\":{\"reason\":\"out_of_scope\"}}", "kind": "out_of_scope"}
+{"input": "move notes_week3.txt to School thanks", "target": "{\"tool\":\"move_file\",\"args\":{\"folder\":\"School\",\"path\":\"notes_week3.txt\"}}", "kind": "move_file"}

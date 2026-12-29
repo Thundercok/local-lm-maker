@@ -1,0 +1,75 @@
+{
+  "wall_s": 14528.9,
+  "jobs": {
+    "r00_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r00_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r01_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r01_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r02_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r02_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r03_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r03_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r04_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r04_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r05_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r05_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r06_para": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    },
+    "r06_new": {
+      "ok": true,
+      "attempts": 1,
+      "rc": 0
+    }
+  }
+}

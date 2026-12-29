@@ -1,0 +1,15 @@
+{
+  "n": 400,
+  "seed": 21,
+  "sha256": "d164ce446cbbe3e9ca359dc7238658d6ddbf753a99dec3a22b2bc69b909e9784",
+  "git": "a30a8a53",
+  "frozen_at": "2026-12-27T16:34:10",
+  "first_words_shared": {
+    "test": [],
+    "train": [],
+    "val_hard": []
+  },
+  "levels_note": "volume levels: non-multiples of 5 unused by the old test (all 0..100 values are taken by some split)",
+  "old_test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "val_hard_sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c"
+}

@@ -1,0 +1,39 @@
+{
+  "n_pool": 2670,
+  "n_s16": 1340,
+  "n_s19": 1330,
+  "shuffle_seed": 19,
+  "arms": [
+    0,
+    170,
+    335,
+    670,
+    1340,
+    2670
+  ],
+  "teacher_secs": {
+    "s16": 3469.8,
+    "s19": 4561.8
+  },
+  "teacher_secs_per_item": 3.008,
+  "s19_teacher_cmds": [
+    "t2_teacher para --seed 19 --shuffle-seed 42 --offset 220 --n-sources 220",
+    "t2_teacher new --seed 19 --offset 7 --per-kind 7"
+  ],
+  "pool_sha256": "c7d8984a28c0ed5185e996ad11d1c2dbceb8883404051a5532bfa9ef76aadced",
+  "test_sha256": "d81a6eac983c9a6ad1ec56259d3a2968e38ad6518e9e6eb705594c46de002a35",
+  "val_hard_sha256": "2e6f0f1289b3741f3a5350ef00d3e0ca2a009a5501c7217d48256084acc9960c",
+  "git": "a0248b71",
+  "config": {
+    "hid": 256,
+    "word_drop": 0.25,
+    "epochs": 40,
+    "patience": 6
+  },
+  "seeds": [
+    42,
+    1,
+    2
+  ],
+  "made_at": "2026-12-26T19:43:32"
+}

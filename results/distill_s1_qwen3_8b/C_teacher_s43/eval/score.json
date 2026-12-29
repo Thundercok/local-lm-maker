@@ -1,0 +1,154 @@
+{
+  "checkpoint": "runs/distill_s1_qwen3_8b/C_teacher_s43/best.pt",
+  "device": "mps",
+  "mode": "raw_greedy_unconstrained",
+  "splits": {
+    "test_id": {
+      "n": 300,
+      "json_validity_pct": 100.0,
+      "schema_validity_pct": 100.0,
+      "action_accuracy_pct": 95.67,
+      "tier_accuracy_pct": 98.67,
+      "lane_accuracy_pct": 96.33,
+      "command_accuracy_pct": 71.43,
+      "exact_match_pct": 90.33,
+      "escalation_precision": 0.8491,
+      "escalation_recall": 0.9375,
+      "escalation_f1": 0.8911,
+      "false_action_rate_pct": 6.25,
+      "false_abstain_rate_pct": 3.17,
+      "latency_median_ms": 823.25,
+      "latency_p95_ms": 2162.45,
+      "mean_logprob_correct": -0.0004,
+      "mean_logprob_incorrect": -0.0066,
+      "error_counts": {
+        "false_action": 3,
+        "wrong_command": 12,
+        "wrong_tier": 3,
+        "wrong_reason": 1,
+        "false_abstain": 8,
+        "wrong_action": 2
+      }
+    },
+    "test_ood": {
+      "n": 300,
+      "json_validity_pct": 99.67,
+      "schema_validity_pct": 99.33,
+      "action_accuracy_pct": 65.33,
+      "tier_accuracy_pct": 79.0,
+      "lane_accuracy_pct": 71.0,
+      "command_accuracy_pct": 26.67,
+      "exact_match_pct": 45.33,
+      "escalation_precision": 0.4521,
+      "escalation_recall": 0.55,
+      "escalation_f1": 0.4962,
+      "false_action_rate_pct": 45.0,
+      "false_abstain_rate_pct": 16.67,
+      "latency_median_ms": 706.47,
+      "latency_p95_ms": 1918.28,
+      "mean_logprob_correct": -0.0012,
+      "mean_logprob_incorrect": -0.0046,
+      "error_counts": {
+        "wrong_tier": 20,
+        "wrong_command": 31,
+        "false_abstain": 40,
+        "false_action": 27,
+        "wrong_lane": 9,
+        "wrong_action": 35,
+        "wrong_schema": 1,
+        "invalid_json": 1
+      }
+    },
+    "test_ood_strict": {
+      "n": 157,
+      "json_validity_pct": 99.36,
+      "schema_validity_pct": 98.73,
+      "action_accuracy_pct": 78.34,
+      "tier_accuracy_pct": 80.89,
+      "lane_accuracy_pct": 79.62,
+      "command_accuracy_pct": 21.62,
+      "exact_match_pct": 53.5,
+      "escalation_precision": 0.4783,
+      "escalation_recall": 0.55,
+      "escalation_f1": 0.5116,
+      "false_action_rate_pct": 45.0,
+      "false_abstain_rate_pct": 8.76,
+      "latency_median_ms": 690.92,
+      "latency_p95_ms": 1918.28,
+      "mean_logprob_correct": -0.0009,
+      "mean_logprob_incorrect": -0.0047,
+      "error_counts": {
+        "wrong_tier": 13,
+        "wrong_command": 21,
+        "false_abstain": 12,
+        "false_action": 9,
+        "wrong_lane": 5,
+        "wrong_schema": 1,
+        "wrong_action": 11,
+        "invalid_json": 1
+      }
+    }
+  },
+  "gates": {
+    "test_id": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 100.0,
+          "target": 99.0,
+          "pass": true
+        },
+        "exact_match_pct": {
+          "actual": 90.33,
+          "target": 95.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 98.67,
+          "target": 96.0,
+          "pass": true
+        },
+        "escalation_precision": {
+          "actual": 0.8491,
+          "target": 0.9,
+          "pass": false
+        },
+        "escalation_recall": {
+          "actual": 0.9375,
+          "target": 0.88,
+          "pass": true
+        }
+      }
+    },
+    "test_ood": {
+      "pass": false,
+      "checks": {
+        "schema_validity_pct": {
+          "actual": 99.33,
+          "target": 95.0,
+          "pass": true
+        },
+        "exact_match_pct": {
+          "actual": 45.33,
+          "target": 85.0,
+          "pass": false
+        },
+        "tier_accuracy_pct": {
+          "actual": 79.0,
+          "target": 90.0,
+          "pass": false
+        },
+        "escalation_precision": {
+          "actual": 0.4521,
+          "target": 0.9,
+          "pass": false
+        },
+        "escalation_recall": {
+          "actual": 0.55,
+          "target": 0.88,
+          "pass": false
+        }
+      }
+    }
+  }
+}

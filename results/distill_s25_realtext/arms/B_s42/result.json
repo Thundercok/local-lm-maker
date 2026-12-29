@@ -1,0 +1,19 @@
+{
+  "n_rule": 2400,
+  "n_s21_pool": 2670,
+  "n_massive_teacher": 1323,
+  "seed": 42,
+  "val_hard": {
+    "n": 300,
+    "exact": 47.33,
+    "valid_json": 100.0,
+    "valid_schema": 95.0,
+    "tool_acc": 60.67,
+    "arg_exact": 41.47,
+    "per_slot": 54.72,
+    "n_calls": 217,
+    "n_slots": 371
+  },
+  "best_epoch": 5,
+  "fit_s": 127.8
+}

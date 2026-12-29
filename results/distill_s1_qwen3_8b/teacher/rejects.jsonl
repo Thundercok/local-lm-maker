@@ -1,0 +1,62 @@
+{"source": "help investigate slowdown in src/router.py carefully", "cand": "I'm experiencing a slowdown in src/router.py\u2014could you help investigate?", "why": "non_ascii"}
+{"source": "optimize memory usage across files in job runner", "cand": "I'm trying to reduce memory usage in the job runner across all files\u2014any ideas?", "why": "non_ascii"}
+{"source": "delete last turn", "cand": "Remove the last turn", "why": "duplicate"}
+{"source": "can you remove unused import in tests/test_auth.py now", "cand": "please remove the unused import from tests/test_auth.py", "why": "duplicate"}
+{"source": "approve what agy blocked", "cand": "Unblock the file agy blocked.", "why": "duplicate"}
+{"source": "set a reminder for friday evening asap", "cand": "Set a reminder for Friday evening asap", "why": "copy"}
+{"source": "check context usage", "cand": "please check how context is being used", "why": "duplicate"}
+{"source": "run pytest on src/utils.py please", "cand": "Execute pytest for the utils module in src.", "why": "lost_path"}
+{"source": "design architecture for job runner", "cand": "Can you help me design an architecture for a job runner system?", "why": "duplicate"}
+{"source": "patch the script", "cand": "patch the script", "why": "copy"}
+{"source": "add error logging to lib/client.go", "cand": "Add error logging to the client.go file in the lib directory", "why": "lost_path"}
+{"source": "fix whitespace in src/parser.py", "cand": "Fix the whitespace formatting in src/parser.py.", "why": "duplicate"}
+{"source": "create a new chat for me", "cand": "start a new chat session", "why": "duplicate"}
+{"source": "create a new chat for me", "cand": "initiate a fresh conversation", "why": "duplicate"}
+{"source": "please what commands exist for me", "cand": "show me all available commands", "why": "duplicate"}
+{"source": "restore previous files", "cand": "restore previous files", "why": "copy"}
+{"source": "please fix the failing test in rat/engine.py now", "cand": "fix the failing test in rat/engine.py", "why": "duplicate"}
+{"source": "permit blocked tool now", "cand": "Please unblock the tool located at /tools/blocked_tool_now.", "why": "new_path"}
+{"source": "add error logging to src/db.py", "cand": "Please implement error logging in src/db.py.", "why": "duplicate"}
+{"source": "please play jazz music on spotify", "cand": "Would you mind playing jazz music on Spotify?", "why": "duplicate"}
+{"source": "please add unit tests for rat/lanes.py", "cand": "Can you add unit tests for the rat/lanes.py file?", "why": "duplicate"}
+{"source": "thx!", "cand": "You're welcome!", "why": "duplicate"}
+{"source": "thx!", "cand": "Glad to help!", "why": "duplicate"}
+{"source": "thx!", "cand": "Thanks for the thanks!", "why": "duplicate"}
+{"source": "thx!", "cand": "Happy to assist!", "why": "duplicate"}
+{"source": "add unit tests for src/auth.py", "cand": "I need to create unit tests for the auth.py file located in the src directory.", "why": "lost_path"}
+{"source": "add unit tests for src/auth.py", "cand": "Could you add unit tests for the auth.py source file?", "why": "lost_path"}
+{"source": "add unit tests for src/auth.py", "cand": "Write unit tests for the auth module in the src directory.", "why": "lost_path"}
+{"source": "please implement validation in the job runner please", "cand": "Can you add validation to the job runner please?", "why": "duplicate"}
+{"source": "print help menu", "cand": "show me the help menu", "why": "duplicate"}
+{"source": "print help menu", "cand": "display the help options", "why": "duplicate"}
+{"source": "help me add unit tests for src/cache.py", "cand": "Please help me add unit tests for the cache.py module in src.", "why": "lost_path"}
+{"source": "please run pytest on src/utils.py", "cand": "I need to run pytest on src/utils.py.", "why": "duplicate"}
+{"source": "can you run pytest on tests/test_parser.py", "cand": "i need to run pytest for the test_parser.py file in tests", "why": "lost_path"}
+{"source": "open that file asap", "cand": "could you open the file right away?", "why": "duplicate"}
+{"source": "pin the script", "cand": "please pin the script", "why": "duplicate"}
+{"source": "add error logging to src/auth.py now", "cand": "Add logging for errors in the auth.py file located in the src directory.", "why": "lost_path"}
+{"source": "please add error logging to core/worker.rs", "cand": "Could you please implement error logging in core/worker.rs?", "why": "duplicate"}
+{"source": "order sushi for delivery", "cand": "Could you please order sushi for delivery?", "why": "duplicate"}
+{"source": "please exit the shell please", "cand": "Could you exit the shell?", "why": "duplicate"}
+{"source": "new chat for me", "cand": "start a new chat session", "why": "duplicate"}
+{"source": "new chat for me", "cand": "create a new chat for me", "why": "duplicate"}
+{"source": "new chat for me", "cand": "start a new chat dialogue", "why": "duplicate"}
+{"source": "open the other file", "cand": "open the other file for me", "why": "duplicate"}
+{"source": "fix the failing test in src/config.py now", "cand": "Fix the failing test in src/config.py now", "why": "copy"}
+{"source": "please call my boss right now please", "cand": "could you please call my boss immediately?", "why": "duplicate"}
+{"source": "pin that file", "cand": "pin the file", "why": "duplicate"}
+{"source": "help me add error logging to rat/engine.py", "cand": "Can you help me add error logging to rat/engine.py?", "why": "duplicate"}
+{"source": "help me add error logging to rat/engine.py", "cand": "I need help implementing error logging in rat/engine.py.", "why": "duplicate"}
+{"source": "help me add error logging to rat/engine.py", "cand": "Show me how to add error logging to rat/engine.py.", "why": "duplicate"}
+{"source": "please how much quota is left please", "cand": "Could you check my remaining quota?", "why": "duplicate"}
+{"source": "one-line comment fix in rat/shell.py", "cand": "Can you fix the one-line comment in rat/shell.py?", "why": "duplicate"}
+{"source": "one-line comment fix in rat/shell.py", "cand": "Could you address the one-line comment issue in rat/shell.py?", "why": "duplicate"}
+{"source": "format for me", "cand": "can you format this for me?", "why": "duplicate"}
+{"source": "difference between recursion and event loop", "cand": "How does recursion work compared to an event loop?", "why": "duplicate"}
+{"source": "difference between recursion and event loop", "cand": "What are the key differences between recursion and an event loop?", "why": "duplicate"}
+{"source": "just fix spelling in src/db.py for me", "cand": "fix the spelling errors in src/db.py", "why": "duplicate"}
+{"source": "send an email to my boss please", "cand": "Can you send an email to my boss?", "why": "duplicate"}
+{"source": "run pytest on src/utils.py", "cand": "please run pytest on src/utils.py", "why": "duplicate"}
+{"source": "run pytest on src/utils.py", "cand": "can you run pytest for src/utils.py?", "why": "duplicate"}
+{"source": "rat close rat", "cand": "End the rat session as soon as possible.", "why": "duplicate"}
+{"source": "call HR right now asap", "cand": "Could you please call HR right away?", "why": "duplicate"}

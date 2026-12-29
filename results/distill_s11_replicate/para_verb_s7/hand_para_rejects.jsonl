@@ -1,0 +1,5 @@
+{"source": "show me the class", "cand": "display the class", "why": "duplicate"}
+{"source": "show me the class", "cand": "present the class", "why": "duplicate"}
+{"source": "delete the helper file", "cand": "delete the helper file", "why": "copy"}
+{"source": "delete the helper file", "cand": "remove the helper file", "why": "duplicate"}
+{"source": "delete the helper file", "cand": "delete the helper file", "why": "copy"}

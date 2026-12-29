@@ -1,0 +1,28 @@
+{
+  "args": {
+    "out": "runs/distill_s10_amplify/hand_para.jsonl",
+    "teacher": "mlx-community/Qwen3-8B-4bit",
+    "k": 6,
+    "batch": 8,
+    "temp": 0.8,
+    "max_tokens": 200,
+    "seed": 42
+  },
+  "n_sources": 90,
+  "n_kept": 533,
+  "reject_reasons": {
+    "copy": 3,
+    "lost_module": 1,
+    "duplicate": 3
+  },
+  "kept_by_kind": {
+    "routine_module": 178,
+    "routine_file": 36,
+    "complex": 72,
+    "cheap": 70,
+    "missing": 88,
+    "ambiguous": 89
+  },
+  "teacher_generated_tokens": 5794,
+  "teacher_gpu_seconds": 621.8
+}

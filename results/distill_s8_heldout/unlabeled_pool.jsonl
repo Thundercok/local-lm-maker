@@ -1,0 +1,516 @@
+{"input": "add a --json flag to tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the oauth bridge returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the oauth bridge handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the badge issuer returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the cart merger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the route planner returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the log shipper returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "write tests for the route planner", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the cart merger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the order router returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the stock ticker drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the image cropper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the image cropper returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the oauth bridge", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the email templater returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the quiz grader with api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the image cropper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the quiz grader", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the password hasher handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the log shipper handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the image cropper handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the oauth bridge", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the order router handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the badge issuer handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the email templater with src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the shift roster", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the shift roster", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the image cropper drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "write tests for the shift roster", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the log shipper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the order router", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the oauth bridge drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the quiz grader with tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the cart merger handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the route planner with tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the password hasher drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the order router", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the badge issuer with tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the badge issuer drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the shift roster returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the shift roster drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the email templater", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the log shipper with cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the log shipper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the cart merger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "write tests for the cart merger", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the badge issuer", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the shift roster", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the email templater", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the shift roster with api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the log shipper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the email templater handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the stock ticker handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the shift roster handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "write tests for the log shipper", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "check why the log shipper drops the last item", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the quiz grader with svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add validation to the route planner", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "make the quiz grader handle a timeout", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "write tests for the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the route planner", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the quiz grader returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the failing test in tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add logging to the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add type hints and tests to tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add a --json flag to svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "handle None input in api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the route planner with crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the quiz grader", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the password hasher returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "connect the quiz grader with crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "add retry logic to the password hasher", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "fix the bug where the stock ticker returns an empty dict", "target": "{\"action\":\"route\",\"tier\":\"routine\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_routine"}
+{"input": "redesign the cart merger architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the email templater", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the quiz grader", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in jobs/reindex.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the order router architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in tests/test_roster.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the image cropper", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the quiz grader across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the stock ticker to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the order router as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the route planner", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the shift roster to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the email templater as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the quiz grader architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the oauth bridge as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the image cropper", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the shift roster architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the route planner to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the shift roster", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in tests/test_cart.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the order router to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in lib/quiz/grade.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the stock ticker as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the password hasher", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the cart merger as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in svc/cart.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the oauth bridge architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the badge issuer architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the badge issuer to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the oauth bridge to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the route planner", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the cart merger to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the password hasher to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the shift roster", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the log shipper across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the route planner as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the image cropper", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the stock ticker architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the stock ticker", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the log shipper to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the image cropper across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the badge issuer", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the image cropper as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the shift roster", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the route planner", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the order router", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the password hasher as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the cart merger", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the oauth bridge", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the stock ticker across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in tools/route_plan.pl under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in app/badge.dart under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in crates/crop/lib.rs under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the badge issuer", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the badge issuer across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the password hasher architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the quiz grader to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "migrate the image cropper to a message queue", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the password hasher across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the password hasher", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the route planner architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the shift roster across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the shift roster as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the image cropper architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the log shipper", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "do a security review of the cart merger", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "debug the race in api/v1/orders_admin.py under load", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the email templater across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the order router across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the oauth bridge", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the quiz grader", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "investigate the latency spike in the quiz grader", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "refactor the route planner across all services", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the password hasher", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "rewrite the log shipper as an async service end to end", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the order router", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "redesign the email templater architecture", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "track down the memory leak across modules using the log shipper", "target": "{\"action\":\"route\",\"tier\":\"complex\",\"lane\":\"cloud\",\"command\":null,\"reason\":null}", "label": "route_complex"}
+{"input": "add a docstring to jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to api/v1/orders_admin.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show ui/stock_ticker.jsx", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in tools/route_plan.pl", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a docstring to crates/crop/lib.rs", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format cmd/shipper/main.go", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "add a comment at the top of svc/cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "lint tests/test_cart.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "format tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in app/badge.dart", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "remove the unused import in tests/test_roster.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "strip trailing spaces in jobs/reindex.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "show src/hasher.c", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "fix the typo in lib/quiz/grade.py", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"cheap\",\"command\":null,\"reason\":null}", "label": "route_cheap"}
+{"input": "how do I say thanks in Hebrew", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "say hello in Czech", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "many thanks", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "hello again", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "thanks so much", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is bloom counter", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does rendezvous hashing work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does fenwick heap work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is huffman coding", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "hey hey", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how do I say thanks in Greek", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "say hello in Hebrew", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "saga pattern vs lamport timestamp?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain saga pattern simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain crdt simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is lamport timestamp", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does mvcc work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is rendezvous hashing", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how do I say thanks in Ukrainian", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "say hello in Swahili", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "good evening", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "say hello in Ukrainian", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "yo!", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how do I say thanks in Malay", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is paxos", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does lamport timestamp work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is saga pattern", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "mvcc vs paxos?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does sharding work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain paxos simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain mvcc simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "mvcc vs bloom counter?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain fenwick heap simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is dijkstra's algorithm", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain dijkstra's algorithm simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does a star search work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "say hello in Malay", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is crdt", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "a star search vs crdt?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does crdt work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does huffman coding work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does dijkstra's algorithm work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how do I say thanks in Swahili", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "lamport timestamp vs mvcc?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how does paxos work", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "dijkstra's algorithm vs a star search?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "dijkstra's algorithm vs sharding?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is sharding", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "dijkstra's algorithm vs paxos?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is fenwick heap", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "dijkstra's algorithm vs fenwick heap?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is a star search", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "bloom counter vs sharding?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "bloom counter vs fenwick heap?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain rendezvous hashing simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "crdt vs bloom counter?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "paxos vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "paxos vs fenwick heap?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain sharding simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "crdt vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "a star search vs fenwick heap?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "saga pattern vs paxos?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "lamport timestamp vs paxos?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "what is mvcc", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain a star search simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "fenwick heap vs lamport timestamp?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "paxos vs sharding?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain bloom counter simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "fenwick heap vs dijkstra's algorithm?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "mvcc vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "explain huffman coding simply", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "huffman coding vs bloom counter?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "crdt vs paxos?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "fenwick heap vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "sharding vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "sharding vs dijkstra's algorithm?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "a star search vs rendezvous hashing?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "dijkstra's algorithm vs crdt?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "how do I say thanks in Czech", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "rendezvous hashing vs sharding?", "target": "{\"action\":\"route\",\"tier\":\"light\",\"lane\":\"local\",\"command\":null,\"reason\":null}", "label": "route_local"}
+{"input": "rename the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "delete the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "delete the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "debug that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "debug the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "lint the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "format the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "lint the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "lint that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "rename the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "delete that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "debug the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "delete the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "debug the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open that file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "update the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "debug the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "rename the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "format the config", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "open the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "rename the function", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "format the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "format the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "format the test", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "rename the file", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "edit the module", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"missing_argument\"}", "label": "abstain:missing_argument"}
+{"input": "clean up that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "change that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "clean up it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "improve this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "fix this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "redo the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "sort out the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "fix the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "change the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "handle it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "clean up this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "fix that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "improve the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "tweak it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "sort out that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "clean up the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "change it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "handle that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "handle the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "improve the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "handle the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "redo this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "improve that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "improve it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "sort out it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "sort out the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "sort out this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "clean up the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "redo that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "change this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "fix the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "tweak this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "redo the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "tweak the thing from before", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "fix it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "handle this mess", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "tweak that", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "redo it", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "tweak the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "change the broken part", "target": "{\"action\":\"abstain\",\"tier\":\"routine\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"ambiguous_request\"}", "label": "abstain:ambiguous_request"}
+{"input": "email the landlord about the invoice", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "order pizza tonight", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "call the landlord tomorrow", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "reserve a hotel in Hanoi", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "remind me to stretch at 5", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "email Ana about the invoice", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "email my boss about the invoice", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "call Ana tomorrow", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "play podcasts", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "buy a new phone", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "book a flight to Lima", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "book a flight to Cairo", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "call my boss tomorrow", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "book a flight to Hanoi", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "reserve a hotel in Lima", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "reserve a hotel in Cairo", "target": "{\"action\":\"abstain\",\"tier\":\"light\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"unsupported_task\"}", "label": "abstain:unsupported_task"}
+{"input": "check live alerts in production", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "download release notes from the internet", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "run browser tests against staging", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "download user churn from the internet", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "push the the api image to the registry", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "deploy the api to prod", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "deploy main to prod", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "query the prod database for new CVEs", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "push the hotfix-3 image to the registry", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "fetch live ci logs for main", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "push the main image to the registry", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "deploy hotfix-3 to prod", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "search the web for user churn", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "fetch live ci logs for the api", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "search the web for new CVEs", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "fetch live ci logs for hotfix-3", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "query the prod database for release notes", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "download new CVEs from the internet", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "query the prod database for user churn", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "search the web for release notes", "target": "{\"action\":\"abstain\",\"tier\":\"complex\",\"lane\":\"escalate\",\"command\":null,\"reason\":\"needs_cloud_tools\"}", "label": "abstain:needs_cloud_tools"}
+{"input": "session status", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "label": "/status"}
+{"input": "show me the agents and runtime", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/status\",\"reason\":null}", "label": "/status"}
+{"input": "show my changes", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "label": "/diff"}
+{"input": "git diff please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diff\",\"reason\":null}", "label": "/diff"}
+{"input": "undo that edit", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/undo\",\"reason\":null}", "label": "/undo"}
+{"input": "revert your last change", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/undo\",\"reason\":null}", "label": "/undo"}
+{"input": "review my diff", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "label": "/review"}
+{"input": "any bugs in my changes?", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/review\",\"reason\":null}", "label": "/review"}
+{"input": "commit message for staged files", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/commit\",\"reason\":null}", "label": "/commit"}
+{"input": "write the commit message", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/commit\",\"reason\":null}", "label": "/commit"}
+{"input": "draft the pr", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "label": "/prdraft"}
+{"input": "pull request text please", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/prdraft\",\"reason\":null}", "label": "/prdraft"}
+{"input": "context health", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/health\",\"reason\":null}", "label": "/health"}
+{"input": "how full is the context", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/health\",\"reason\":null}", "label": "/health"}
+{"input": "trim tool output", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/trim\",\"reason\":null}", "label": "/trim"}
+{"input": "compact the old logs in chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/trim\",\"reason\":null}", "label": "/trim"}
+{"input": "undo the last turn in chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/rewind\",\"reason\":null}", "label": "/rewind"}
+{"input": "rewind one turn", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/rewind\",\"reason\":null}", "label": "/rewind"}
+{"input": "hand off to a fresh chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/handoff\",\"reason\":null}", "label": "/handoff"}
+{"input": "summarize and start over in a new chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/handoff\",\"reason\":null}", "label": "/handoff"}
+{"input": "chat is stuck", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "label": "/doctor"}
+{"input": "fix this looping session", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/doctor\",\"reason\":null}", "label": "/doctor"}
+{"input": "verify that answer", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/verify\",\"reason\":null}", "label": "/verify"}
+{"input": "double-check that", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/verify\",\"reason\":null}", "label": "/verify"}
+{"input": "quota left?", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "label": "/quota"}
+{"input": "when does my quota reset", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quota\",\"reason\":null}", "label": "/quota"}
+{"input": "running jobs", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "label": "/ps"}
+{"input": "what agents are running", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/ps\",\"reason\":null}", "label": "/ps"}
+{"input": "show the chat log", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/log\",\"reason\":null}", "label": "/log"}
+{"input": "transcript of this chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/log\",\"reason\":null}", "label": "/log"}
+{"input": "run history", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "label": "/history"}
+{"input": "past runs across projects", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/history\",\"reason\":null}", "label": "/history"}
+{"input": "cost today", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cost\",\"reason\":null}", "label": "/cost"}
+{"input": "how much did I spend", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cost\",\"reason\":null}", "label": "/cost"}
+{"input": "cancel this", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "label": "/cancel"}
+{"input": "stop the turn", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/cancel\",\"reason\":null}", "label": "/cancel"}
+{"input": "retry that", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "label": "/retry"}
+{"input": "try the last prompt again", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/retry\",\"reason\":null}", "label": "/retry"}
+{"input": "new chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "label": "/new"}
+{"input": "start over with an empty chat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/new\",\"reason\":null}", "label": "/new"}
+{"input": "clear screen", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "label": "/clear"}
+{"input": "clear the terminal", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/clear\",\"reason\":null}", "label": "/clear"}
+{"input": "help", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/help\",\"reason\":null}", "label": "/help"}
+{"input": "show the commands", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/help\",\"reason\":null}", "label": "/help"}
+{"input": "quit", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "label": "/quit"}
+{"input": "exit rat", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/quit\",\"reason\":null}", "label": "/quit"}
+{"input": "open the changed file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/open\",\"reason\":null}", "label": "/open"}
+{"input": "show the edited file in the editor", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/open\",\"reason\":null}", "label": "/open"}
+{"input": "find file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "label": "/f"}
+{"input": "fuzzy find a file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/f\",\"reason\":null}", "label": "/f"}
+{"input": "pin this file", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "label": "/pin"}
+{"input": "pin a note to the next prompt", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/pin\",\"reason\":null}", "label": "/pin"}
+{"input": "token savings", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diet\",\"reason\":null}", "label": "/diet"}
+{"input": "diet stats", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/diet\",\"reason\":null}", "label": "/diet"}
+{"input": "allow it", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "label": "/allow"}
+{"input": "approve the blocked tool", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/allow\",\"reason\":null}", "label": "/allow"}
+{"input": "why unverified?", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/why\",\"reason\":null}", "label": "/why"}
+{"input": "why was that claim flagged", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/why\",\"reason\":null}", "label": "/why"}
+{"input": "run the check", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/check\",\"reason\":null}", "label": "/check"}
+{"input": "post build check result", "target": "{\"action\":\"command\",\"tier\":\"light\",\"lane\":\"local\",\"command\":\"/check\",\"reason\":null}", "label": "/check"}

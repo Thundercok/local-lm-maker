@@ -1,0 +1,15 @@
+{
+  "best_val_loss": 0.0041,
+  "final_step": 2230,
+  "last_log": {
+    "step": 2230,
+    "train_loss": 0.0034,
+    "val_loss": 0.0046,
+    "tok_per_s": 10549.7,
+    "lr": 8e-05,
+    "val_json_pct": 100.0,
+    "val_exact_pct": 100.0,
+    "val_tier_pct": 100.0,
+    "val_esc_f1": 1.0
+  }
+}

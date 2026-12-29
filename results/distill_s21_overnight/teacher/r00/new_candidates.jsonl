@@ -1,0 +1,321 @@
+{"input": "Can you please open the data.xlsx spreadsheet for me?", "asked": "open_file"}
+{"input": "I need to view the notes.txt document that's on my desktop.", "asked": "open_file"}
+{"input": "Open the presentation.pptx file from the Projects directory.", "asked": "open_file"}
+{"input": "Could you open the invoice.docx that's in the client folder?", "asked": "open_file"}
+{"input": "I want to open the log.csv file from the Logs folder.", "asked": "open_file"}
+{"input": "Open the design.fig file that's saved in the Artwork directory.", "asked": "open_file"}
+{"input": "Please open the manual.pdf file from the Help section.", "asked": "open_file"}
+{"input": "Can you open the project plan.docx document for me?", "asked": "open_file"}
+{"input": "Open the image.png file from the Images directory.", "asked": "open_file"}
+{"input": "I need to open the invoice.txt file that's on my desktop.", "asked": "open_file"}
+{"input": "Open the presentation.pptx file I created yesterday.", "asked": "open_file"}
+{"input": "Could you open the settings.json configuration file?", "asked": "open_file"}
+{"input": "Open the log.file from the System Logs folder.", "asked": "open_file"}
+{"input": "Open the report_final_data.xlsx file.", "asked": "open_file"}
+{"input": "Can you open the project_plan_v2.docx for me?", "asked": "open_file"}
+{"input": "Please open the invoice_20231015.pdf.", "asked": "open_file"}
+{"input": "I need to open the design_mockup_v3.png.", "asked": "open_file"}
+{"input": "Open the presentation_slides.pptx right now.", "asked": "open_file"}
+{"input": "Could you open the log_file_2023-10-15.txt?", "asked": "open_file"}
+{"input": "Open the spreadsheet_budget.xlsx immediately.", "asked": "open_file"}
+{"input": "Please open the user_manual_v1.2.pdf.", "asked": "open_file"}
+{"input": "Launch the design_document_v3.docx file.", "asked": "open_file"}
+{"input": "Please open the project_plan_2024.pdf document.", "asked": "open_file"}
+{"input": "Can you open the data_export_2023.csv file?", "asked": "open_file"}
+{"input": "Open the presentation_slides_2024.pptx.", "asked": "open_file"}
+{"input": "Open the notes_from_meeting_2023.txt file.", "asked": "open_file"}
+{"input": "Please open the research_paper_2024.docx.", "asked": "open_file"}
+{"input": "Open the invoice_12345.pdf for review.", "asked": "open_file"}
+{"input": "Search for files containing the word \"budget\" in the Financials directory.", "asked": "search_files"}
+{"input": "Look through my files for any mentions of the client's new website requirements.", "asked": "search_files"}
+{"input": "Check the Projects folder for files about the March 2023 event planning.", "asked": "search_files"}
+{"input": "Search my computer for any files with the keyword \"inventory\" in the Warehouse folder.", "asked": "search_files"}
+{"input": "Find files related to the customer service feedback in the Support folder.", "asked": "search_files"}
+{"input": "Search for presentations about the latest product launch in the Presentations folder.", "asked": "search_files"}
+{"input": "Look through the Research folder for files containing information on climate change.", "asked": "search_files"}
+{"input": "Find all documents related to the client meeting in the project files folder.", "asked": "search_files"}
+{"input": "Search for files containing the word \"budget\" in the 2023 reports directory.", "asked": "search_files"}
+{"input": "Look through my finance folder for any spreadsheets mentioning quarterly results.", "asked": "search_files"}
+{"input": "Check the research folder for PDFs about renewable energy sources.", "asked": "search_files"}
+{"input": "Can you locate the presentation on market trends inside the strategy folder?", "asked": "search_files"}
+{"input": "Search my desktop folder for notes about the upcoming product launch.", "asked": "search_files"}
+{"input": "Find any images of the team from the events folder.", "asked": "search_files"}
+{"input": "Look in the old projects directory for files related to the summer 2022 campaign.", "asked": "search_files"}
+{"input": "Find the document I saved in the \"Project Reports\" folder about the quarterly sales.", "asked": "search_files"}
+{"input": "Search my files for any notes related to the client meeting on Friday.", "asked": "search_files"}
+{"input": "Look through the \"Research Papers\" folder for information on climate change effects.", "asked": "search_files"}
+{"input": "Can you help me locate the spreadsheet I kept in the \"Finance\" folder?", "asked": "search_files"}
+{"input": "Check the \"Design Files\" directory for the latest version of the logo file.", "asked": "search_files"}
+{"input": "Is there a presentation on the \"Team Updates\" folder that covers the new project timeline?", "asked": "search_files"}
+{"input": "Search for images of the product in the \"Media Library\" folder.", "asked": "search_files"}
+{"input": "Find the email thread about the event planning inside the \"Communications\" folder.", "asked": "search_files"}
+{"input": "Find the document titled \"project_update_q3\" in the \"2023_reports\" folder.", "asked": "search_files"}
+{"input": "Search for all files containing the word \"budget\" in the \"financial_data\" directory.", "asked": "search_files"}
+{"input": "Look through the \"client_emails\" folder for any messages mentioning \"contract renewal\".", "asked": "search_files"}
+{"input": "Can you help me locate the \"annual_review_2023\" file inside the \"performance_evaluations\" folder?", "asked": "search_files"}
+{"input": "Search my files for \"travel itineraries\" specifically in the \"2024_plans\" folder.", "asked": "search_files"}
+{"input": "Is there a file named \"meeting_notes_oct20\" in the \"team_meetings\" directory?", "asked": "search_files"}
+{"input": "Check the \"design_assets\" folder for any files related to \"logo_rebrand\".", "asked": "search_files"}
+{"input": "Find the \"inventory_report\" in the \"warehouse\" folder.", "asked": "search_files"}
+{"input": "Set a countdown timer for 15 minutes to finish my presentation.", "asked": "set_timer"}
+{"input": "Start a 10-minute countdown for my yoga session.", "asked": "set_timer"}
+{"input": "Begin a 7-minute timer labeled \"Morning Coffee Break.", "asked": "set_timer"}
+{"input": "Set a 3-minute countdown for the next meeting.", "asked": "set_timer"}
+{"input": "Create a 5-minute timer to remind me to take a break.", "asked": "set_timer"}
+{"input": "Start a 20-minute countdown for my workout routine.", "asked": "set_timer"}
+{"input": "Set a 12-minute timer labeled \"Laundry Time.", "asked": "set_timer"}
+{"input": "Begin a 1-minute countdown to signal the end of the task.", "asked": "set_timer"}
+{"input": "Start a 5-minute timer labeled \"Quick Nap Time\".", "asked": "set_timer"}
+{"input": "Begin a countdown of 15 minutes for my yoga session.", "asked": "set_timer"}
+{"input": "Set a 7-minute timer with the label \"Coffee Break\".", "asked": "set_timer"}
+{"input": "Create a countdown for 3 minutes to finish this task.", "asked": "set_timer"}
+{"input": "Launch a 2-minute timer marked \"Brush Teeth\".", "asked": "set_timer"}
+{"input": "Initiate a 12-minute countdown for the meeting call.", "asked": "set_timer"}
+{"input": "Set a 4-minute timer named \"Quick Walk Break\".", "asked": "set_timer"}
+{"input": "Start a 10-minute countdown labeled \"Study Session End\".", "asked": "set_timer"}
+{"input": "Begin a 7-minute timer for my morning meditation.", "asked": "set_timer"}
+{"input": "Activate a 5-minute countdown to signal the end of my task.", "asked": "set_timer"}
+{"input": "Launch a 12-minute timer with the label \"Project Deadline\".", "asked": "set_timer"}
+{"input": "Initiate a 3-minute countdown for my short break.", "asked": "set_timer"}
+{"input": "Set a 9-minute timer labeled \"Lunch Break Time\".", "asked": "set_timer"}
+{"input": "Start a 20-minute countdown to prepare for the meeting.", "asked": "set_timer"}
+{"input": "Start a 10-minute timer labeled \"Study Break.", "asked": "set_timer"}
+{"input": "Count down from 20 minutes for my lunch break.", "asked": "set_timer"}
+{"input": "Set a timer for 7 minutes with the label \"Exercise Break.", "asked": "set_timer"}
+{"input": "Start a 12-minute countdown for the next task.", "asked": "set_timer"}
+{"input": "Count down 3 minutes for the printer to finish.", "asked": "set_timer"}
+{"input": "Create a 1-minute timer labeled \"Quick Check.", "asked": "set_timer"}
+{"input": "Schedule a doctor's appointment named \"Annual Checkup\" on Wednesday.", "asked": "create_event"}
+{"input": "Add a calendar event named \"Family Dinner\" for Friday.", "asked": "create_event"}
+{"input": "Set a reminder for \"Team Lunch\" on Saturday.", "asked": "create_event"}
+{"input": "Book a meeting called \"Strategy Session\" for today at 2 PM.", "asked": "create_event"}
+{"input": "Add a calendar event titled \"Birthday Party\" for tomorrow evening.", "asked": "create_event"}
+{"input": "Remind me to book a meeting with Sarah today at 3 PM.", "asked": "create_event"}
+{"input": "Add a calendar event for the team briefing on Wednesday.", "asked": "create_event"}
+{"input": "Create an event called \"Project Update\" for today from 2 to 4 PM.", "asked": "create_event"}
+{"input": "Set a reminder for the client call on Friday at 1 PM.", "asked": "create_event"}
+{"input": "Add a calendar event titled \"Team Lunch\" for tomorrow.", "asked": "create_event"}
+{"input": "Book a dentist appointment for today at 11 AM.", "asked": "create_event"}
+{"input": "Schedule a webinar titled \"Marketing Strategies\" for Wednesday.", "asked": "create_event"}
+{"input": "Remind me to schedule a team meeting titled \"Project Update\" for today at 3 PM.", "asked": "create_event"}
+{"input": "Add a calendar event called \"Client Review\" on Wednesday.", "asked": "create_event"}
+{"input": "Set up a calendar event named \"Weekly Sync\" for tomorrow at 10 AM.", "asked": "create_event"}
+{"input": "Please add an event titled \"Doctor's Appointment\" for today.", "asked": "create_event"}
+{"input": "Schedule an event named \"Team Building\" on Friday.", "asked": "create_event"}
+{"input": "Add a calendar entry for \"Birthday Party\" on Thursday.", "asked": "create_event"}
+{"input": "Create a calendar event called \"Workshop Registration\" for tomorrow.", "asked": "create_event"}
+{"input": "Put an event titled \"Parent-Teacher Conference\" on today's schedule.", "asked": "create_event"}
+{"input": "Add a calendar event titled 'Client Update' for tomorrow.", "asked": "create_event"}
+{"input": "Set a reminder for 'Project Kickoff' on Wednesday.", "asked": "create_event"}
+{"input": "Schedule 'Weekly Staff Meeting' for today at 10 AM.", "asked": "create_event"}
+{"input": "Create an event called 'Birthday Party' for next Friday.", "asked": "create_event"}
+{"input": "Add 'Doctor's Appointment' to the calendar for today.", "asked": "create_event"}
+{"input": "Book a meeting titled 'Strategy Session' for tomorrow at 2 PM.", "asked": "create_event"}
+{"input": "Put 'Team Building Event' on the calendar for Wednesday.", "asked": "create_event"}
+{"input": "Remind me to take my medication every day at 8 AM.", "asked": "set_reminder"}
+{"input": "I should be reminded to water the plants today before work.", "asked": "set_reminder"}
+{"input": "Please remind me to send the email by Friday at 5 PM.", "asked": "set_reminder"}
+{"input": "Set a reminder to pick up my sister from the airport on Thursday.", "asked": "set_reminder"}
+{"input": "Remember to call my mom after lunch today.", "asked": "set_reminder"}
+{"input": "Set a reminder to submit the report by 3 PM tomorrow.", "asked": "set_reminder"}
+{"input": "Don't forget to pick up the groceries on Wednesday.", "asked": "set_reminder"}
+{"input": "Remind me to water the plants at 10 AM today.", "asked": "set_reminder"}
+{"input": "Set a reminder to send the email today before 5 PM.", "asked": "set_reminder"}
+{"input": "Can you remind me to study for the test on Friday?", "asked": "set_reminder"}
+{"input": "I should remember to buy the ingredients for dinner today.", "asked": "set_reminder"}
+{"input": "Remind me to take my dog for a walk on Wednesday at 4 PM.", "asked": "set_reminder"}
+{"input": "I should be reminded to water the plants on Friday morning.", "asked": "set_reminder"}
+{"input": "Can you remind me to pick up my sister from the airport tomorrow at 2 PM?", "asked": "set_reminder"}
+{"input": "Set a reminder to finish the report by tomorrow evening.", "asked": "set_reminder"}
+{"input": "I need to remember to submit the report by tomorrow noon.", "asked": "set_reminder"}
+{"input": "Set a reminder for me to water the plants on Wednesday.", "asked": "set_reminder"}
+{"input": "Don't forget to pick up the kids from school today at 4 PM.", "asked": "set_reminder"}
+{"input": "Remind me to take the dog for a walk tomorrow afternoon.", "asked": "set_reminder"}
+{"input": "I should be reminded to finish the project by Friday.", "asked": "set_reminder"}
+{"input": "Set a reminder to attend the team meeting at 10 AM today.", "asked": "set_reminder"}
+{"input": "I need to remember to buy groceries before 6 PM today.", "asked": "set_reminder"}
+{"input": "Make a note called \"Weekly Summary\" and save it to the \"Reports\" folder.", "asked": "create_note"}
+{"input": "Create a note titled \"Shopping List\" inside the \"Personal\" folder.", "asked": "create_note"}
+{"input": "Add a note named \"Client Feedback\" to the \"Client Files\" folder.", "asked": "create_note"}
+{"input": "Write a new note titled \"Travel Itinerary\" and place it in the \"Trip Planning\" folder.", "asked": "create_note"}
+{"input": "Generate a note with the title \"Budget Update\" in the \"Finance\" folder.", "asked": "create_note"}
+{"input": "Create a note titled \"Team Agenda\" and store it in the \"Meetings\" folder.", "asked": "create_note"}
+{"input": "Make a note called \"Weekly Goals\" and put it in the \"Personal\" folder.", "asked": "create_note"}
+{"input": "Add a new note titled \"Client Feedback\" to the \"Business\" folder.", "asked": "create_note"}
+{"input": "Write a note titled \"Shopping List\" and store it in the \"Utilities\" folder.", "asked": "create_note"}
+{"input": "Generate a note with the title \"Recipe Ideas\" under the \"Cooking\" folder.", "asked": "create_note"}
+{"input": "Create a note named \"Home Repair Tasks\" in the \"Home\" folder.", "asked": "create_note"}
+{"input": "New note with the title \"Client Meeting Notes\" should go into the \"Business\" folder.", "asked": "create_note"}
+{"input": "Can I create a note named \"Shopping List\" in the \"Kitchen\" folder?", "asked": "create_note"}
+{"input": "Add a note titled \"Travel Itinerary\" to the \"Vacations\" folder.", "asked": "create_note"}
+{"input": "Create a note with the title \"Meeting Minutes\" inside the \"Office\" folder.", "asked": "create_note"}
+{"input": "Please make a new note titled \"Home Renovation\" in the \"Home Projects\" folder.", "asked": "create_note"}
+{"input": "New note titled \"Recipe Ideas\" should be saved in the \"Cooking\" folder.", "asked": "create_note"}
+{"input": "Create a note titled \"Travel Itinerary\" and store it in the \"Vacation Plans\" folder.", "asked": "create_note"}
+{"input": "Add a note named \"Recipe Book\" to the \"Cooking Notes\" folder.", "asked": "create_note"}
+{"input": "Generate a new note titled \"Meeting Minutes\" and put it in the \"Meeting Records\" folder.", "asked": "create_note"}
+{"input": "Write a note with the title \"Home Improvement List\" inside the \"Home Projects\" folder.", "asked": "create_note"}
+{"input": "Create a note titled \"Book Review\" and save it to the \"Reading Notes\" folder.", "asked": "create_note"}
+{"input": "Launch the Chrome browser.", "asked": "open_app"}
+{"input": "Start the Slack program.", "asked": "open_app"}
+{"input": "Run the Notepad application.", "asked": "open_app"}
+{"input": "Open the Word document editor.", "asked": "open_app"}
+{"input": "Activate the Excel spreadsheet program.", "asked": "open_app"}
+{"input": "Launch the Visual Studio Code editor.", "asked": "open_app"}
+{"input": "Open the Visual Studio Code app", "asked": "open_app"}
+{"input": "Launch the Adobe Illustrator program", "asked": "open_app"}
+{"input": "Start the Firefox web browser", "asked": "open_app"}
+{"input": "Launch the Photoshop application.", "asked": "open_app"}
+{"input": "Open the Slack program please.", "asked": "open_app"}
+{"input": "Start the Visual Studio Code app.", "asked": "open_app"}
+{"input": "Can you open the Chrome browser for me?", "asked": "open_app"}
+{"input": "Launch the Spotify music player.", "asked": "open_app"}
+{"input": "Open the Microsoft Word application.", "asked": "open_app"}
+{"input": "Start the Firefox web browser.", "asked": "open_app"}
+{"input": "Please open the Teamviewer program.", "asked": "open_app"}
+{"input": "Launch the Adobe Premiere Pro app", "asked": "open_app"}
+{"input": "Set the volume level to 100.", "asked": "set_volume"}
+{"input": "Update the audio level to 90.", "asked": "set_volume"}
+{"input": "Change the audio output to 60.", "asked": "set_volume"}
+{"input": "Set the volume level to 20.", "asked": "set_volume"}
+{"input": "Raise the sound to 90.", "asked": "set_volume"}
+{"input": "Transfer the image.jpg file into the media folder on the C drive.", "asked": "move_file"}
+{"input": "Put the presentation.pptx into the project files folder.", "asked": "move_file"}
+{"input": "Move the document.txt from the downloads directory to the notes folder.", "asked": "move_file"}
+{"input": "Shift the photo.png from the images folder to the backup directory.", "asked": "move_file"}
+{"input": "Place the spreadsheet.xlsx into the finance folder.", "asked": "move_file"}
+{"input": "Move the script.py file from the code folder to the utilities directory.", "asked": "move_file"}
+{"input": "Transfer the log.txt from the temp folder to the logs folder.", "asked": "move_file"}
+{"input": "Transfer the image.jpg file into the photos folder on the C drive.", "asked": "move_file"}
+{"input": "Can you relocate the presentation.pptx from the temporary files to the projects folder?", "asked": "move_file"}
+{"input": "Move the spreadsheet.xlsx file from the home directory to the finance folder.", "asked": "move_file"}
+{"input": "Move the video.mp4 from the media folder to the entertainment directory.", "asked": "move_file"}
+{"input": "Please move the notes.docx from the old files to the archive folder.", "asked": "move_file"}
+{"input": "Move the audio.wav file into the music folder on the local drive.", "asked": "move_file"}
+{"input": "Please move the document.txt file into the projects folder.", "asked": "move_file"}
+{"input": "Can you relocate the backup.zip file to the archives folder?", "asked": "move_file"}
+{"input": "Move the spreadsheet.xlsx file from the downloads folder to the work folder.", "asked": "move_file"}
+{"input": "Move the presentation.pptx file into the presentations folder.", "asked": "move_file"}
+{"input": "Transfer the notes.docx file to the study_materials folder.", "asked": "move_file"}
+{"input": "Please move the log.txt file into the system_logs folder.", "asked": "move_file"}
+{"input": "Transfer the image.jpg file to the pictures folder on the main drive.", "asked": "move_file"}
+{"input": "Please move the document.txt from the downloads directory into the work folder.", "asked": "move_file"}
+{"input": "Move the video.mp4 file from the temp folder to the media folder.", "asked": "move_file"}
+{"input": "Can you relocate the backup.sql file into the database folder?", "asked": "move_file"}
+{"input": "Move the presentation.pptx from the projects folder to the shared folder.", "asked": "move_file"}
+{"input": "I need to move the notes.txt file into the research folder.", "asked": "move_file"}
+{"input": "Move the audio.wav file from the audio folder to the audio library folder.", "asked": "move_file"}
+{"input": "Convert 25 inches to centimeters.", "asked": "convert_units"}
+{"input": "How many kilometers is 150 miles?", "asked": "convert_units"}
+{"input": "Convert 500 grams to pounds.", "asked": "convert_units"}
+{"input": "Change 100 fluid ounces to liters.", "asked": "convert_units"}
+{"input": "Convert 30 degrees Celsius to Fahrenheit.", "asked": "convert_units"}
+{"input": "How do I convert 500 millimeters to inches?", "asked": "convert_units"}
+{"input": "Convert 2000 meters to feet.", "asked": "convert_units"}
+{"input": "Change 1000 kilograms to tons.", "asked": "convert_units"}
+{"input": "How many grams are in 3 kilograms?", "asked": "convert_units"}
+{"input": "Change 150 pounds to kilograms.", "asked": "convert_units"}
+{"input": "Convert 85 degrees Fahrenheit to Celsius.", "asked": "convert_units"}
+{"input": "What is 1000 milliliters in liters?", "asked": "convert_units"}
+{"input": "Convert 5 hours to minutes.", "asked": "convert_units"}
+{"input": "How many meters are in 10 kilometers?", "asked": "convert_units"}
+{"input": "Change 2500 milligrams to grams.", "asked": "convert_units"}
+{"input": "Convert 2.5 kilograms to grams.", "asked": "convert_units"}
+{"input": "How many inches are in 15 centimeters?", "asked": "convert_units"}
+{"input": "Change 100 miles to kilometers.", "asked": "convert_units"}
+{"input": "Convert 500 milliliters to liters.", "asked": "convert_units"}
+{"input": "What is 100 degrees Fahrenheit in Celsius?", "asked": "convert_units"}
+{"input": "Change 500 meters to feet.", "asked": "convert_units"}
+{"input": "Convert 2.5 kilometers to miles.", "asked": "convert_units"}
+{"input": "Change 3.75 gallons to liters.", "asked": "convert_units"}
+{"input": "Convert 100 pounds to kilograms.", "asked": "convert_units"}
+{"input": "What is 500 millimeters in inches?", "asked": "convert_units"}
+{"input": "How many fluid ounces are in 1 liter?", "asked": "convert_units"}
+{"input": "Set a timer for 25 minutes but don't let it go off.", "asked": "missing_argument"}
+{"input": "Schedule a calendar event for next Tuesday but I need the date.", "asked": "missing_argument"}
+{"input": "Remind me to call my mom at 3 PM but don't include the day.", "asked": "missing_argument"}
+{"input": "Create a note about the project meeting but don't mention the time.", "asked": "missing_argument"}
+{"input": "Launch the spreadsheet application but I can't remember the name.", "asked": "missing_argument"}
+{"input": "Move the report from my desktop to the work folder but I don't know the path.", "asked": "missing_argument"}
+{"input": "Convert 100 kilometers to miles but I forgot the unit.", "asked": "missing_argument"}
+{"input": "Open the spreadsheet but I don't know which one.", "asked": "missing_argument"}
+{"input": "Set a timer for 10 minutes but I forgot how long.", "asked": "missing_argument"}
+{"input": "Add a calendar event for next Tuesday but I don't know the time.", "asked": "missing_argument"}
+{"input": "Remind me to call my mom but I forgot the date.", "asked": "missing_argument"}
+{"input": "Search for the document in the project folder but I don't remember the name.", "asked": "missing_argument"}
+{"input": "Convert 500 grams to kilograms but I don't know the unit.", "asked": "missing_argument"}
+{"input": "Lower the volume but I don't know the level.", "asked": "missing_argument"}
+{"input": "Move the image file but I can't remember the destination folder.", "asked": "missing_argument"}
+{"input": "Set a timer for 15 minutes but I'm not sure how long.", "asked": "missing_argument"}
+{"input": "Schedule a calendar event for next Tuesday but I don't know the time.", "asked": "missing_argument"}
+{"input": "Find the report in the Documents folder but I can't remember the name.", "asked": "missing_argument"}
+{"input": "Create a reminder for 3 PM but I forgot the message.", "asked": "missing_argument"}
+{"input": "Make a note about the meeting but I didn't write down the details.", "asked": "missing_argument"}
+{"input": "Launch the design software but I'm not sure which one.", "asked": "missing_argument"}
+{"input": "Convert 200 miles to kilometers but I need to check the unit.", "asked": "missing_argument"}
+{"input": "Open the document named project report but I don't remember which folder it's in.", "asked": "missing_argument"}
+{"input": "Set a timer for 15 minutes but I'm not sure what to time it for.", "asked": "missing_argument"}
+{"input": "Schedule a calendar event for next Wednesday but I forgot the time.", "asked": "missing_argument"}
+{"input": "Create a reminder for my meeting but I don't know the date.", "asked": "missing_argument"}
+{"input": "Search for the file with my vacation photos but I can't recall the name.", "asked": "missing_argument"}
+{"input": "Convert 100 kilometers to miles but I don't know the exact unit needed.", "asked": "missing_argument"}
+{"input": "Adjust the volume but I don't know if it's for the speakers or headphones.", "asked": "missing_argument"}
+{"input": "Move the file containing my notes but I don't remember the file name.", "asked": "missing_argument"}
+{"input": "Open the usual spreadsheet for today's data.", "asked": "ambiguous_request"}
+{"input": "Generate a report for the client named Sarah.", "asked": "ambiguous_request"}
+{"input": "Schedule the next team meeting for next Tuesday.", "asked": "ambiguous_request"}
+{"input": "Review the latest project updates from John.", "asked": "ambiguous_request"}
+{"input": "Send the email that was pending last Friday.", "asked": "ambiguous_request"}
+{"input": "Prepare the presentation for the board meeting.", "asked": "ambiguous_request"}
+{"input": "Run the daily backup for the server.", "asked": "ambiguous_request"}
+{"input": "Check the status of the order placed by Mike.", "asked": "ambiguous_request"}
+{"input": "Check the status of the report due tomorrow.", "asked": "ambiguous_request"}
+{"input": "Run the default analysis on the new dataset.", "asked": "ambiguous_request"}
+{"input": "Send the monthly summary to the team.", "asked": "ambiguous_request"}
+{"input": "Review the document named \"Proposal 2023\".", "asked": "ambiguous_request"}
+{"input": "Schedule the meeting for next Friday.", "asked": "ambiguous_request"}
+{"input": "Update the inventory list from yesterday.", "asked": "ambiguous_request"}
+{"input": "Prepare the presentation for the client meeting.", "asked": "ambiguous_request"}
+{"input": "Run the daily report for Monday.", "asked": "ambiguous_request"}
+{"input": "Process the October 5th files.", "asked": "ambiguous_request"}
+{"input": "Start the standard backup procedure.", "asked": "ambiguous_request"}
+{"input": "Handle the urgent request from Alex.", "asked": "ambiguous_request"}
+{"input": "Trigger the weekly maintenance script.", "asked": "ambiguous_request"}
+{"input": "Review the data from yesterday.", "asked": "ambiguous_request"}
+{"input": "Initiate the monthly inventory check.", "asked": "ambiguous_request"}
+{"input": "Process the invoice for Sarah.", "asked": "ambiguous_request"}
+{"input": "Show me the report for October 5th.", "asked": "ambiguous_request"}
+{"input": "Run the standard analysis for the new data set.", "asked": "ambiguous_request"}
+{"input": "Generate the monthly summary for the client named Greenfield.", "asked": "ambiguous_request"}
+{"input": "Review the document from yesterday's meeting.", "asked": "ambiguous_request"}
+{"input": "Send the attached file to the team.", "asked": "ambiguous_request"}
+{"input": "Update the spreadsheet with the new figures.", "asked": "ambiguous_request"}
+{"input": "Send the attached project file to my client via email.", "asked": "out_of_scope"}
+{"input": "Look up the current exchange rate for euros to US dollars.", "asked": "out_of_scope"}
+{"input": "Reserve a table for six at The Galloway Restaurant on Friday.", "asked": "out_of_scope"}
+{"input": "Check if there are any flight delays for my trip to Montreal.", "asked": "out_of_scope"}
+{"input": "Schedule a reminder for my doctor's appointment next Tuesday.", "asked": "out_of_scope"}
+{"input": "Find a reliable online retailer that sells vintage vinyl records.", "asked": "out_of_scope"}
+{"input": "Call my mom and let her know the package arrived today.", "asked": "out_of_scope"}
+{"input": "Calculate the total cost for shipping three books to my hometown.", "asked": "out_of_scope"}
+{"input": "Send the attached resume to John Smith's email address.", "asked": "out_of_scope"}
+{"input": "Look up the current exchange rate for British pounds to Canadian dollars.", "asked": "out_of_scope"}
+{"input": "Check the weather forecast for Tokyo for the next three days.", "asked": "out_of_scope"}
+{"input": "Find the best price for a wireless noise-canceling headphones online.", "asked": "out_of_scope"}
+{"input": "Schedule a video call with my team at 10 AM tomorrow.", "asked": "out_of_scope"}
+{"input": "Calculate the total cost of shipping 5 kg of products to Germany.", "asked": "out_of_scope"}
+{"input": "Search for the nearest 24-hour pharmacy in my area.", "asked": "out_of_scope"}
+{"input": "Look up the latest news on climate change from a reputable source.", "asked": "out_of_scope"}
+{"input": "Book a flight to Barcelona for next weekend with my sister.", "asked": "out_of_scope"}
+{"input": "Find a good Italian restaurant near my apartment for dinner tonight.", "asked": "out_of_scope"}
+{"input": "Check the weather forecast for the next week in Paris.", "asked": "out_of_scope"}
+{"input": "Order groceries online that include fresh vegetables and eggs.", "asked": "out_of_scope"}
+{"input": "Can you help me draft an email to my boss about the project delay?", "asked": "out_of_scope"}
+{"input": "Set a timer for 25 minutes to help me focus on this task.", "asked": "out_of_scope"}
+{"input": "Look up the current exchange rate for Japanese Yen to US Dollars.", "asked": "out_of_scope"}
+{"input": "Book a round-trip flight from Chicago O'Hare to Tokyo Narita for next Wednesday.", "asked": "out_of_scope"}
+{"input": "Find the best time to call my mother in London without overlapping with her work hours.", "asked": "out_of_scope"}
+{"input": "Check if there are any upcoming webinars related to AI ethics this month.", "asked": "out_of_scope"}
+{"input": "Calculate the total cost of shipping 5 custom wooden boxes to a warehouse in Germany.", "asked": "out_of_scope"}
+{"input": "Set a reminder for my team meeting at 10 AM tomorrow, but only if it's not a weekend.", "asked": "out_of_scope"}
+{"input": "Search for the latest research papers on quantum computing published in the last six months.", "asked": "out_of_scope"}

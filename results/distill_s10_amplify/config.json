@@ -1,0 +1,13 @@
+{
+ "stage": 10,
+ "question": "do teacher rewrites of the 90 hand-labelled items (human label kept) add over the 90 alone?",
+ "teacher": {"model": "mlx-community/Qwen3-8B-4bit", "script": "tool_lm/distill/stage10_para.py", "prompt": "teach.py SYSTEM + BUCKET_HINT + ' Use a different main verb in each rewrite.'", "k": 6, "temp": 0.8, "top_p": 0.95, "batch": 8, "max_tokens": 200, "seed": 42,
+             "guards": ["teach.check_paraphrase (paths kept, no new paths, ascii, length, not a copy)", "named module kept verbatim, no new module/file name", "drop exact duplicates of val/test_id/test_ood/fresh/held-out v1/v2"],
+             "note": "first attempt (batch 16) crashed with Metal OOM at batch 5 and saved nothing (para_oom_attempt1.log); rerun with batch 8 and per-batch saving"},
+ "student": "LinearStudent, wd picked on val from (1e-5, 1e-4, 1e-3)",
+ "base_train": ["tool_lm/data/splits_v2/train.jsonl", "runs/distill_s1_qwen3_8b/teacher/paraphrases.jsonl", "runs/distill_s5_spec/pools_v2.jsonl"],
+ "arms": {"a0": "base", "hand90": "base + boundary set", "hand90_para": "base + boundary set + hand_para.jsonl (533)"},
+ "primary": "exact two-sided McNemar hand90_para vs hand90 on all 200 held-out-v2 items, alpha 0.05",
+ "heldout2_sha256": "fdc1625775236c6356144163bb618874e71744a5d7fc55952790926bbeae190e",
+ "command": [".venv/bin/python -m tool_lm.distill.stage10_para --out runs/distill_s10_amplify/hand_para.jsonl", ".venv/bin/python -m tool_lm.distill.stage10"]
+}
