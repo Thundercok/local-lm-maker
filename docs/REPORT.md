@@ -274,6 +274,38 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - Only the primary test was confirmatory; no correction across the other comparisons.
 - Details: `runs/distill_s23_confirm/RESULTS.md`, `report.json`, `prereg.json`. Code: `tool_lm/distill/stage23.py`.
 
+**Human-written requests (stage 24, MASSIVE en-US).** 400 crowd-written utterances (MASSIVE 1.1, CC BY 4.0), frozen with sha256; gold labels are rule proxies over MASSIVE's own intent and slot annotations (100 create_event, 100 set_reminder, 50 + 50 missing_argument, 100 out_of_scope). Existing checkpoints, no training; each predictor scored once. Primary metric: label accuracy (tool or abstain reason).
+
+| Predictor (MASSIVE, 400) | Label acc | create_event | set_reminder | missing (cal. / vol.) | out_of_scope |
+|---|---|---|---|---|---|
+| baseline (n=0, 3-seed `avg_prob`) | 58.00 | 51.0 | 72.0 | 76.0 / 76.0 | 33.0 |
+| primary (masked n=2670, 3-seed `avg_prob`) | 47.75 | 27.0 | 33.0 | 76.0 / 86.0 | 50.0 |
+| teacher | 63.25 | 65.0 | 82.0 | 20.0 / 10.0 | 91.0 |
+
+- **Teacher data hurts on human text:** primary vs baseline 43/84, p = 0.00035 (pre-registered KILL).
+- Cause: on the 200 tool items primary abstains 130 times, baseline 49 times.
+- The teacher is weak at missing_argument (20% and 10%).
+- Details: `runs/distill_s24_massive/RESULTS.md`. Code: `tool_lm/distill/stage24.py`.
+
+**Label-free fix for over-abstention (stage 25, MASSIVE en-US).** `prereg.json` was written before any split existed. en-US MASSIVE has only 84 unused tool items after stage 24 (with one pre-registered rule extension: a date slot with exactly one day word, e.g. "next sunday"). So `massive_dev` (212) and `massive_test2` (213) each hold half of every unused in-scope item, plus 25% out_of_scope: 28 create_event, 14 set_reminder, 73 + 45 missing_argument, 53 out_of_scope. `massive_test2` was frozen with sha256 and each arm scored once. Arms: A = stage 24 primary with the abstain probability scaled by `ab_scale` (chosen on dev); B = retrained on n=2670 + 1,323 teacher-labelled MASSIVE inputs (1,500-input unlabeled pool, verbatim-span filter); C = B + `ab_scale`. Baseline got its own dev-chosen `ab_scale`.
+
+| Predictor (`massive_test2`, 213) | ab_scale | Label acc | Macro | Abstain rate | create_event | set_reminder | missing (cal. / vol.) | out_of_scope |
+|---|---|---|---|---|---|---|---|---|
+| baseline (stage 24, unchanged) | 1.0 | 60.56 | 60.84 | 61.97 | 64.29 | 71.43 | 78.08 / 48.89 | 41.51 |
+| baseline_dev | 0.75 | 59.15 | 59.64 | 60.56 | 64.29 | 71.43 | 78.08 / 46.67 | 37.74 |
+| **A** (chosen on dev) = stage 24 primary | 1.0 | 60.56 | 53.91 | 80.75 | 39.29 | 28.57 | 65.75 / 75.56 | 60.38 |
+| B = C | 1.0 | 58.22 | 61.59 | 82.16 | 42.86 | 78.57 | 35.62 / 62.22 | 88.68 |
+| teacher | — | 49.30 | 60.88 | 54.93 | 75.0 | 100 | 15.07 / 20.0 | 94.34 |
+
+- **Primary test: not significant.** A vs baseline_dev: 33/30, p = 0.8; +1.41 points, 95% CI −5.63 to +8.92.
+- On dev, every `ab_scale` < 1 lost more on missing_argument than it gained on tool items, so dev chose 1.0 for A and C. A is the unchanged stage 24 primary.
+- B learned the teacher's labels: out_of_scope up (88.68), missing_calendar down (35.62), because the teacher rarely says missing_argument. B vs baseline_dev: 45/47, p = 0.92.
+- Teacher vs A: 45/69, p = 0.031 (A better at label level; the teacher fails missing_argument).
+- Cost: 38.4 min teacher GPU (pool) + 5.2 min (test2 scoring); 6.9 min student CPU (B, 3 seeds); A costs nothing.
+- Diagnostic only (test_v3 already used): A on `test_v3` is unchanged (58.50 exact).
+- Tool items are only 20% of `massive_test2` (data limit, vs 50% in stage 24), so it has little power on the over-abstention itself.
+- Details: `runs/distill_s25_realtext/RESULTS.md`, `report.json`, `prereg.json`. Code: `tool_lm/distill/stage25.py`.
+
 ## 6. Limitations
 
 - **Simulated annotator.** All "human" labels and synthetic tests were written by Claude Code from the generator's rules. Real annotators disagree and cost more.

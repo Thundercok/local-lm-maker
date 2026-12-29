@@ -158,3 +158,25 @@ def test_stage23_test_v3_disjoint_and_bootstrap():
     assert ci["diff"] == 10.0 and ci["lo"] <= 10.0 <= ci["hi"] and ci["lo"] > 0
     assert Z.paired_bootstrap(a, a, n=500) == {"diff": 0.0, "lo": 0.0, "hi": 0.0, "resamples": 500, "seed": 23}
 
+
+def test_stage24_massive_rules_and_sampling():
+    from tool_lm.distill import stage24 as M
+
+    def rec(i, intent, scen, utt, annot):
+        return {"id": str(i), "intent": intent, "scenario": scen, "utt": utt, "annot_utt": annot, "partition": "test"}
+
+    ev = rec(1, "calendar_set", "calendar", "put meeting on friday", "put [event_name : meeting] on [date : friday]")
+    rem = rec(2, "calendar_set", "calendar", "remind me to call mom tomorrow", "remind me to [event_name : call mom] [date : tomorrow]")
+    miss = rec(3, "calendar_set", "calendar", "add gym to my calendar", "add [event_name : gym] to my calendar")
+    vol = rec(4, "audio_volume_up", "audio", "turn up the volume", "turn up the volume")
+    vol_n = rec(5, "audio_volume_up", "audio", "volume to 40", "volume to [change_amount : 40]")
+    oos = rec(6, "weather_query", "weather", "is it raining", "is it raining")
+    other = rec(7, "play_music", "play", "play jazz", "play [music_genre : jazz]")
+    assert M.map_row(ev) == ("create_event", S.canon("create_event", {"title": "meeting", "day": "friday"}))
+    assert M.map_row(rem)[0] == "set_reminder" and json.loads(M.map_row(rem)[1])["args"] == {"text": "call mom", "day": "tomorrow"}
+    assert M.map_row(miss) == ("missing_calendar", S.abstain("missing_argument"))
+    assert M.map_row(vol)[0] == "missing_volume" and M.map_row(vol_n) is None
+    assert M.map_row(oos)[0] == "out_of_scope" and M.map_row(other) is None
+    q = {"create_event": 1, "set_reminder": 1, "missing_calendar": 1, "missing_volume": 1, "out_of_scope": 1}
+    s1 = M.sample([ev, rem, miss, vol, vol_n, oos, other], quota=q)
+    assert s1 == M.sample([ev, rem, miss, vol, vol_n, oos, other], quota=q) and len(s1) == 5

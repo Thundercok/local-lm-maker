@@ -235,6 +235,7 @@ Details: `runs/distill_s16_task2/RESULTS.md`.
 - The boundary set was designed after looking at the fresh-test errors (stage 6). The later tests were not, but the kinds of work they cover are the same.
 - One student family (linear n-gram) and one teacher (Qwen3-8B-4bit). Amplification costs about 1 regression item in 40 on held-out v2 (not significant; not seen on v3).
 - p-values are per comparison, with no correction across the many arms.
+- **Task 2 does not yet transfer to human text.** On MASSIVE (crowd-written, rule-proxy labels) teacher data made the student over-abstain (stage 24: 47.75 vs 58.00 baseline, 43/84, p = 0.00035). Neither abstain-probability scaling nor teacher labels on 1,500 human inputs beat baseline on a fresh test (stage 25: 60.56 vs 59.15, 33/30, p = 0.8).
 
 ## Reproduce
 
