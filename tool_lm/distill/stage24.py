@@ -259,7 +259,7 @@ def cmd_report() -> None:
     pr, te = rep["predictors"]["primary"]["label_acc"], rep["predictors"]["teacher"]["label_acc"]
     q1 = S16.mcnemar(OK["baseline"], OK["primary"])
     rep["Q1"] = {"primary": pr, "baseline": rep["predictors"]["baseline"]["label_acc"], "mcnemar_primary_vs_baseline": q1,
-                 "verdict": "GO" if pr > rep["predictors"]["baseline"]["label_acc"] and q1["p"] < 0.05
+                 "verdict": "GO" if pr > rep["predictors"]["baseline"]["label_acc"] and S16.exact_mcnemar_p(q1["fixed"], q1["broken"]) < 0.05
                  else "KILL" if pr <= rep["predictors"]["baseline"]["label_acc"] else "not significant"}
     rep["vs_unmasked_2670"] = S16.mcnemar(OK["unmasked_2670"], OK["primary"])
     rep["teacher_vs_primary"] = S16.mcnemar(OK["primary"], OK["teacher"])

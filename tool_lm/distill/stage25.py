@@ -477,7 +477,7 @@ def cmd_report() -> None:
     a_c, a_b = rep["predictors"][c]["label_acc"], rep["predictors"]["baseline_dev"]["label_acc"]
     rep["primary_test"] = {"chosen": c, "chosen_label_acc": a_c, "baseline_dev_label_acc": a_b, "mcnemar": mc,
                            "diff": round(a_c - a_b, 2), "ci95_diff": boot_ci(OK["baseline_dev"], OK[c]),
-                           "verdict": "GO" if a_c > a_b and mc["p"] < 0.05 else "KILL" if a_c <= a_b else "not significant"}
+                           "verdict": "GO" if a_c > a_b and S16.exact_mcnemar_p(mc["fixed"], mc["broken"]) < 0.05 else "KILL" if a_c <= a_b else "not significant"}
     rep["mcnemar"] = {f"{x} vs {y}": S16.mcnemar(OK[y], OK[x]) for x, y in
                       [(c, "baseline_s24"), (c, "primary_s24"), ("A", "baseline_dev"), ("B", "baseline_dev"), ("C", "baseline_dev"),
                        ("primary_s24", "baseline_s24"), ("teacher", c)]}

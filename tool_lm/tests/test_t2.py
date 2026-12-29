@@ -180,3 +180,12 @@ def test_stage24_massive_rules_and_sampling():
     q = {"create_event": 1, "set_reminder": 1, "missing_calendar": 1, "missing_volume": 1, "out_of_scope": 1}
     s1 = M.sample([ev, rem, miss, vol, vol_n, oos, other], quota=q)
     assert s1 == M.sample([ev, rem, miss, vol, vol_n, oos, other], quota=q) and len(s1) == 5
+
+
+def test_mcnemar_alpha_check_uses_unrounded_p():
+    from tool_lm.distill.stage16 import exact_mcnemar_p, mcnemar
+
+    # 42/25: exact p = 0.0498 is significant at 0.05, but the 2-significant-figure p in reports rounds to 0.05
+    assert mcnemar([False] * 42 + [True] * 25, [True] * 42 + [False] * 25)["p"] == 0.05
+    assert exact_mcnemar_p(42, 25) < 0.05
+    assert exact_mcnemar_p(0, 0) == 1.0

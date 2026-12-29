@@ -287,7 +287,7 @@ def cmd_report() -> None:
     mc["teacher"] = S16.mcnemar(teacher_ok, prim)
     ci = paired_bootstrap(oks["cmp_unmasked_2670_avg_prob"], prim)
     p = mc["cmp_unmasked_2670_avg_prob"]
-    holds = p["p"] < pre["primary_test"]["alpha"] and arms["primary"]["exact"] > arms["cmp_unmasked_2670_avg_prob"]["exact"]
+    holds = S16.exact_mcnemar_p(p["fixed"], p["broken"]) < pre["primary_test"]["alpha"] and arms["primary"]["exact"] > arms["cmp_unmasked_2670_avg_prob"]["exact"]
     recipe_avg = arms["recipe_masked_2670_vote"]["exact"] <= arms["primary"]["exact"]
     rep = {"stage": 23, "git": S16.git_hash(), "prereg_sha256": man["prereg_sha256"], "prereg_written_at": pre["written_at"],
            "test_v3_sha256": man["sha256"], "test_v3_frozen_at": man["frozen_at"], "seeds": [42, 1, 2],

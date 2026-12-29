@@ -90,13 +90,17 @@ def score(golds: list[str], preds: list[str]) -> tuple[dict[str, Any], list[bool
              "arg_exact": pct(call_ok, call_n), "per_slot": pct(slot_ok, slot_tot), "n_calls": call_n, "n_slots": slot_tot}, ex)
 
 
+def exact_mcnemar_p(fixed: int, broken: int) -> float:
+    """Unrounded exact two-sided binomial p; compare this, not mcnemar()["p"], against alpha."""
+    m = fixed + broken
+    return 1.0 if m == 0 else min(1.0, 2 * sum(comb(m, i) for i in range(min(fixed, broken) + 1)) / 2**m)
+
+
 def mcnemar(a: list[bool], b: list[bool]) -> dict[str, Any]:
     """b vs a: fixed = b right & a wrong; broken = a right & b wrong; exact two-sided binomial p."""
     fixed = sum(y and not x for x, y in zip(a, b))
     broken = sum(x and not y for x, y in zip(a, b))
-    m = fixed + broken
-    p = 1.0 if m == 0 else min(1.0, 2 * sum(comb(m, i) for i in range(min(fixed, broken) + 1)) / 2**m)
-    return {"fixed": fixed, "broken": broken, "p": float(f"{p:.2g}")}
+    return {"fixed": fixed, "broken": broken, "p": float(f"{exact_mcnemar_p(fixed, broken):.2g}")}
 
 
 # ---------------------------------------------------------------- students
